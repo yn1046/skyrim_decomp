@@ -1,4 +1,4 @@
-// Source exposure: mixed (2013 map symbol names; the pinned image listing; the public Fallout 4 sibling decompilation through the origin check).
+// Source exposure: mixed (2013 map symbol names; CrashLogger PDB names; the pinned image listing; the public Fallout 4 sibling decompilation through the origin check).
 // Code origin: the constructor, TakeNode, EnsureRoot and the destructor are written from the pinned image listing; the node layout and ClearNode are adapted from the matched 0x61a820 (reconstruction/unmapped/support/PageTree61a820.cpp).
 // Adapted bodies: BSTBTreePolicy::ClearNode from PageTree61a820::FreePage (reconstruction/unmapped/support/PageTree61a820.cpp, the matched 0x61a820)
 // SPDX-License-Identifier: CC0-1.0
