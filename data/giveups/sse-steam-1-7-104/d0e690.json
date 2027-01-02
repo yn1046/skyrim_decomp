@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd0e690",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried a switch over script value kinds, a shared counted function reference and separate text and value conversions."
+      ],
+      "still_differs": "The object path comes before the name lookup. The text conversion holds an additional string reference while copying the result.",
+      "suspected_cause": "The object case may use one local result across both return paths and construct the fallback straight from a string node.",
+      "best_similarity": 31.4,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
