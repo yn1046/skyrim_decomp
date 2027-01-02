@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?FindButtonName@ControlMap@@QEBA_NAEBUControlMapName@@HAEAU2@@Z": {
+      "rva": 13565328,
+      "size": 307
+    },
+    "??4ControlMapName@@QEAAAEAU0@AEBU0@@Z": {
+      "rva": 15405536,
+      "size": null
+    },
+    "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA": {
+      "rva": 52448048,
+      "size": null
+    },
+    "?GetButtonNameFromID@BSInputDeviceManager@@QEBA_NHIAEAUBSFixedString@@@Z": {
+      "rva": 13604544,
+      "size": null
+    },
+    "??1ControlMapName@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??1ControlMapMapping@@QEAA@XZ": {
+      "rva": 13576096,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindButtonName@ControlMap@@QEBA_NAEBUControlMapName@@HAEAU2@@Z",
+        "rva": "0xcefd90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4ControlMapName@@QEAAAEAU0@AEBU0@@Z",
+        "rva": "0xeb11e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA",
+        "rva": "0x3204b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetButtonNameFromID@BSInputDeviceManager@@QEBA_NHIAEAUBSFixedString@@@Z",
+        "rva": "0xcf96c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ControlMapName@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ControlMapMapping@@QEAA@XZ",
+        "rva": "0xcf27a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

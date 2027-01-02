@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LoadGame@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@@Z": {
+      "rva": 6548496,
+      "size": 924
+    },
+    "??$SetAtImpl@UNoOpPreviousValueFunctor@@@SavedTable_63ec10@@QEAA_NAEBUEntry_63ec10@@0AEAUNoOpPreviousValueFunctor@@@Z": {
+      "rva": 6556848,
+      "size": null
+    },
+    "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ": {
+      "rva": 13504208,
+      "size": null
+    },
+    "?NoOpFunctor@?$BSTScatterTable@_KUEntry_63ec10@@@@SAXAEB_KAEBUEntry_63ec10@@@Z": {
+      "rva": 6557984,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z": {
+      "rva": 13493920,
+      "size": null
+    },
+    "?LoadVariableSizedValue@Buffer_63ec10@@QEAAIXZ": {
+      "rva": 6520336,
+      "size": null
+    },
+    "?RestoreA@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@_N@Z": {
+      "rva": 6552144,
+      "size": null
+    },
+    "?RestoreB@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@_N@Z": {
+      "rva": 6552784,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LoadGame@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@@Z",
+        "rva": "0x63ec10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$SetAtImpl@UNoOpPreviousValueFunctor@@@SavedTable_63ec10@@QEAA_NAEBUEntry_63ec10@@0AEAUNoOpPreviousValueFunctor@@@Z",
+        "rva": "0x640cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ",
+        "rva": "0xce0ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NoOpFunctor@?$BSTScatterTable@_KUEntry_63ec10@@@@SAXAEB_KAEBUEntry_63ec10@@@Z",
+        "rva": "0x641120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "rva": "0xcde6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadVariableSizedValue@Buffer_63ec10@@QEAAIXZ",
+        "rva": "0x637e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RestoreA@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@_N@Z",
+        "rva": "0x63fa50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RestoreB@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@_N@Z",
+        "rva": "0x63fcd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

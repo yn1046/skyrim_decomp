@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d4ca7df0b52cee0431fd11b52f546b6670d055ff7d2a5c35572ecb241603ce27.json",
+  "versions": [
+    {
+      "sha256": "d4ca7df0b52cee0431fd11b52f546b6670d055ff7d2a5c35572ecb241603ce27",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function54d660@@YAXPEAVBGSSynchronizedAnimationInstance@@PEAV?$BSTArray@V?$BSPointerHandle@VTESObjectREFR@@@@VBSScrapArrayAllocator@@@@@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

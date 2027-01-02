@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@000000003f8000003f80000000000000": {
+      "rva": 26297856,
+      "size": null
+    },
+    "__real@3b2b92a6": {
+      "rva": 26756080,
+      "size": null
+    },
+    "__real@3f400000": {
+      "rva": 25351716,
+      "size": null
+    },
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__real@bf800000": {
+      "rva": 25045024,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Init@UI3DSceneManager_9894d0@@QEAAXXZ": {
+      "rva": 9999568,
+      "size": 1256
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0NiCamera_9894d0@@QEAA@XZ": {
+      "rva": 15661472,
+      "size": null
+    },
+    "?g_defaultFOV20d6b88@@3MA": {
+      "rva": 34433928,
+      "size": null
+    },
+    "??0NiFrustum_9894d0@@QEAA@_N@Z": {
+      "rva": 15698384,
+      "size": null
+    },
+    "?g_farClip20bbe30@@3MA": {
+      "rva": 34324016,
+      "size": null
+    },
+    "?g_nearClip20bbe18@@3MA": {
+      "rva": 34323992,
+      "size": null
+    },
+    "?g_screenHeight33363c8@@3IA": {
+      "rva": 53699528,
+      "size": null
+    },
+    "?g_screenWidth33363c4@@3IA": {
+      "rva": 53699524,
+      "size": null
+    },
+    "tanf": {
+      "rva": 22714690,
+      "size": null
+    },
+    "?SetViewFrustum@NiCamera_9894d0@@QEAAXAEBUNiFrustum_9894d0@@@Z": {
+      "rva": 15661792,
+      "size": null
+    },
+    "?LookAtWorldPoint@NiCamera_9894d0@@QEAAXAEBUNiPoint3_9894d0@@0@Z": {
+      "rva": 15662288,
+      "size": null
+    },
+    "?UpdateObjectUpwards@NiCamera_9894d0@@QEAAXAEAUNiUpdateData_9894d0@@@Z": {
+      "rva": 15599920,
+      "size": null
+    },
+    "??0BSCullingProcess_9894d0@@QEAA@PEAX@Z": {
+      "rva": 16701152,
+      "size": null
+    },
+    "??0BSShaderAccumulator_9894d0@@QEAA@I@Z": {
+      "rva": 22142624,
+      "size": null
+    },
+    "??0ShadowSceneNode_9894d0@@QEAA@IIIIII@Z": {
+      "rva": 22067792,
+      "size": null
+    },
+    "?SetShadowSceneNode_9894d0@@YAXHPEAVShadowSceneNode_9894d0@@@Z": {
+      "rva": 21938176,
+      "size": null
+    },
+    "??0NiNode_9894d0@@QEAA@G@Z": {
+      "rva": 15604032,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@000000003f8000003f80000000000000",
+        "rva": "0x1914600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3b2b92a6",
+        "rva": "0x19843f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f400000",
+        "rva": "0x182d624",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@bf800000",
+        "rva": "0x17e2820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@UI3DSceneManager_9894d0@@QEAAXXZ",
+        "rva": "0x9894d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiCamera_9894d0@@QEAA@XZ",
+        "rva": "0xeef9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_defaultFOV20d6b88@@3MA",
+        "rva": "0x20d6b88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiFrustum_9894d0@@QEAA@_N@Z",
+        "rva": "0xef89d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_farClip20bbe30@@3MA",
+        "rva": "0x20bbe30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nearClip20bbe18@@3MA",
+        "rva": "0x20bbe18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_screenHeight33363c8@@3IA",
+        "rva": "0x33363c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_screenWidth33363c4@@3IA",
+        "rva": "0x33363c4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "tanf",
+        "rva": "0x15a9942",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetViewFrustum@NiCamera_9894d0@@QEAAXAEBUNiFrustum_9894d0@@@Z",
+        "rva": "0xeefae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LookAtWorldPoint@NiCamera_9894d0@@QEAAXAEBUNiPoint3_9894d0@@0@Z",
+        "rva": "0xeefcd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateObjectUpwards@NiCamera_9894d0@@QEAAXAEAUNiUpdateData_9894d0@@@Z",
+        "rva": "0xee0930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSCullingProcess_9894d0@@QEAA@PEAX@Z",
+        "rva": "0xfed6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSShaderAccumulator_9894d0@@QEAA@I@Z",
+        "rva": "0x151dea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ShadowSceneNode_9894d0@@QEAA@IIIIII@Z",
+        "rva": "0x150ba50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetShadowSceneNode_9894d0@@YAXHPEAVShadowSceneNode_9894d0@@@Z",
+        "rva": "0x14ec000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiNode_9894d0@@QEAA@G@Z",
+        "rva": "0xee1940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

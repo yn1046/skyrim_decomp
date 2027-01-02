@@ -28,6 +28,10 @@ void CombatPathingGoalPolicySearchWander::Init(CombatNavmeshSearch_8c9eb0* a_sea
     const float y = Function1d6e40(low, high);
     const float x = Function1d6e40(low, high);
     const NiPoint3& center = a_search->request->startPosition;
-    position = NiPoint3(x + center.x, y + center.y, center.z);
+    NiPoint3 start;
+    start.x = x + center.x;
+    start.y = y + center.y;
+    start.z = center.z;
+    position = start;
     search = a_search;
 }

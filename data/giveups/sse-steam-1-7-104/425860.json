@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x425860",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Expanded the rotation transpose and used independent bounds checks on the angular limit with fast floating point."
+      ],
+      "still_differs": "The angle computation preserves an extra floating value and initializes several fields from live values instead of reloading them.",
+      "suspected_cause": "The arrangement of paired angle fields may change the lifetime of the angle and rate intermediates.",
+      "best_similarity": 75.49,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

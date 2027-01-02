@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/381cf507909abf80a026950272ef8e06aeb7957b06bf7901f3cd07cce1276432.json",
+  "versions": [
+    {
+      "sha256": "381cf507909abf80a026950272ef8e06aeb7957b06bf7901f3cd07cce1276432",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetPropertyCount@MergedBoundScript@BSScript@@QEBAIXZ",
+        "??0BSTObjectArenaScrapAlloc@@QEAA@XZ",
+        "?Allocate@BSTObjectArenaScrapAlloc@@QEAAPEAX_K@Z",
+        "?GetEmptyString@@YAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?InsertEntry14991b0@@YA_NAEAV?$BSTBTreePolicy@VBSFixedString@@V1@UEntry@?$BSTScrapSet@VBSFixedString@@@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@PEAUNode@1@AEAIAEAUStringSplit14991b0@@AEBVBSFixedString@@4AEAUInsertResult14991b0@@_N@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1?$BSTBTreePolicy@VBSFixedString@@V1@UEntry@?$BSTScrapSet@VBSFixedString@@@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@QEAA@XZ",
+        "??1NameSet1498c90@@QEAA@XZ",
+        "??1BSTObjectArenaScrapAlloc@@QEAA@XZ",
+        "??1StringSplit14991b0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

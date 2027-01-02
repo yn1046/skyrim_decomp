@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d706caa200b26169d3383b6b4244a276fb689a25a353a93c813eb0ddb48a5f61.json",
+  "versions": [
+    {
+      "sha256": "d706caa200b26169d3383b6b4244a276fb689a25a353a93c813eb0ddb48a5f61",
+      "base": null,
+      "added": [
+        "__xmm@41a0000041a0000041a0000041a00000",
+        "?View_OnLineFormat@GFxEditTextCharacter@@UEAA_NAEAVDocView@Text@Render@Scaleform@@AEAUDocViewLineFormat@@@Z",
+        "?Release@GRefCountImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

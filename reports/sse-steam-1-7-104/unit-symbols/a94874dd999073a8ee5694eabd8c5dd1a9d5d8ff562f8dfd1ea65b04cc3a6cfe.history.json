@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a94874dd999073a8ee5694eabd8c5dd1a9d5d8ff562f8dfd1ea65b04cc3a6cfe.json",
+  "versions": [
+    {
+      "sha256": "a94874dd999073a8ee5694eabd8c5dd1a9d5d8ff562f8dfd1ea65b04cc3a6cfe",
+      "base": null,
+      "added": [
+        "__imp_DefWindowProcA",
+        "__imp_MulDiv",
+        "__imp_SetWindowPos",
+        "?Function65f270@@YA_JPEAXI_K_J@Z",
+        "?g_target3210e38@@3PEAUTargetB65f270@@EA",
+        "?Helper117a5e0@@YAXPEAUTargetB65f270@@_N@Z",
+        "?g_target3331f40@@3UTargetA65f270@@A",
+        "?Helper1008b10@@YAXPEAUTargetA65f270@@HHH@Z",
+        "?Helper1008ba0@@YAXPEAUTargetA65f270@@HH@Z",
+        "?g_state3230530@@3PEAUGlobalState65f270@@EA",
+        "?Helper65c310@@YAXPEAUGlobalState65f270@@_N@Z",
+        "?Helper1008be0@@YAXPEAUTargetA65f270@@_N@Z",
+        "?g_target3204b30@@3PEAUTargetC65f270@@EA",
+        "?Helpercf9790@@YAXPEAUTargetC65f270@@_N@Z",
+        "?g_flag3230780@@3_KA",
+        "?g_flag32307d0@@3EA",
+        "?g_value20b6384@@3HA",
+        "?g_value20b6380@@3HA",
+        "?Helpercf9840@@YA_NPEAUTargetC65f270@@@Z"
+      ]
+    }
+  ]
+}

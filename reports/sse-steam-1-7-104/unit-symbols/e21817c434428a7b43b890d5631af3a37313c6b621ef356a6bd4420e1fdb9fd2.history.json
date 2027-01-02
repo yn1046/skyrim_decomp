@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e21817c434428a7b43b890d5631af3a37313c6b621ef356a6bd4420e1fdb9fd2.json",
+  "versions": [
+    {
+      "sha256": "e21817c434428a7b43b890d5631af3a37313c6b621ef356a6bd4420e1fdb9fd2",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?Function14a0ac0@@YAXPEBUVMStack_14a0ac0@@PEAVErrorLogger@BSScript@@@Z",
+        "?g_dumpStackFmt_14a0ac0@@3QBDB",
+        "?BSsprintf@@YAHPEAD_KPEBDZZ",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "?g_frameCountFmt_14a0ac0@@3QBDB",
+        "?g_freezeInvalid_14a0ac0@@3PEBDEB",
+        "?g_freezeFrozen_14a0ac0@@3PEBDEB",
+        "?g_freezeFreezing_14a0ac0@@3PEBDEB",
+        "?g_freezeUnfrozen_14a0ac0@@3PEBDEB",
+        "?g_stateInvalid_14a0ac0@@3PEBDEB",
+        "?g_state0_14a0ac0@@3PEBDEB",
+        "?g_state1_14a0ac0@@3PEBDEB",
+        "?g_state2_14a0ac0@@3PEBDEB",
+        "?g_state3_14a0ac0@@3PEBDEB",
+        "?g_state4_14a0ac0@@3PEBDEB",
+        "?g_state5_14a0ac0@@3PEBDEB",
+        "?g_state6_14a0ac0@@3PEBDEB",
+        "?g_state7_14a0ac0@@3PEBDEB",
+        "?g_state8_14a0ac0@@3PEBDEB",
+        "?g_stateFmt_14a0ac0@@3QBDB",
+        "?g_typeInvalid_14a0ac0@@3PEBDEB",
+        "?g_typeInitEvent_14a0ac0@@3PEBDEB",
+        "?g_typePropInit_14a0ac0@@3PEBDEB",
+        "?g_typeNormal_14a0ac0@@3PEBDEB",
+        "?g_typeFmt_14a0ac0@@3QBDB",
+        "?g_retRegFmt_14a0ac0@@3QBDB",
+        "?CastToString@Variable@BSScript@@QEBAXPEADI_N1@Z",
+        "?g_yesStr_14a0ac0@@3QBDB",
+        "?g_noStr_14a0ac0@@3QBDB",
+        "?g_hasCallbackFmt_14a0ac0@@3QBDB",
+        "?g_stackTraceHdr_14a0ac0@@3QBDB"
+      ]
+    }
+  ]
+}

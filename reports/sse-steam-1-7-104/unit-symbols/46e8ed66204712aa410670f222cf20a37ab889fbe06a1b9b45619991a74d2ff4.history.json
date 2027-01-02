@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46e8ed66204712aa410670f222cf20a37ab889fbe06a1b9b45619991a74d2ff4.json",
+  "versions": [
+    {
+      "sha256": "46e8ed66204712aa410670f222cf20a37ab889fbe06a1b9b45619991a74d2ff4",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function77d350@@YAXPEAUProcessLists_77d350@@M@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor_77d350@@@@SA_NAEBV?$BSPointerHandle@VActor_77d350@@@@AEAV?$NiPointer@VActor_77d350@@@@@Z",
+        "?Function6af250@Actor_77d350@@QEAAHXZ",
+        "?GetFadeState@ActorProcess_77d350@@QEBAIXZ",
+        "?Function2e5a50@Actor_77d350@@QEBA_NXZ",
+        "?HasQuestObject@Actor_77d350@@QEBA_NXZ",
+        "?GetActorBase@Actor_77d350@@QEAAPEAVActorBase_77d350@@XZ",
+        "?HasExtraData@ExtraDataList_77d350@@QEBA_NI@Z",
+        "?Function2e3c90@Actor_77d350@@QEBA_NXZ",
+        "?Function6f6fa0@ActorProcess_77d350@@QEBAMXZ",
+        "?GetEnableStateChildren@Actor_77d350@@QEAAPEAV?$SimpleList_77d350@ULinkedRefHandle_77d350@@@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_count_323042c@@3IA",
+        "?g_crowdRemoveDeadTime_20a9bc0@@3MA",
+        "?g_removeDeadTime_20a9b78@@3MA",
+        "?g_removeDeadCount_20a9b90@@3IA",
+        "?g_crowdRemoveDeadCount_20a9bd8@@3IA",
+        "?g_removeDeadActors_20a9ba8@@3IA",
+        "?g_crowdRemoveDeadActors_20a9bf0@@3IA",
+        "?Function1e6b60@Actor_77d350@@QEAAXG_N@Z",
+        "?Function6fe110@ActorProcess_77d350@@QEAAXPEAVActor_77d350@@@Z",
+        "??1?$SimpleList_77d350@PEAVActor_77d350@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor_77d350@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor_77d350@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

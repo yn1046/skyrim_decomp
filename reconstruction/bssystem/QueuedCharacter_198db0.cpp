@@ -7,7 +7,6 @@
 #include "QueuedCharacter_198db0.h"
 
 constexpr std::uint32_t kBipedContext = 0x68;
-constexpr std::uint32_t kHeadContext = 0x53;
 
 // Not compared here: this body stands inside the compared one. Every queued actor has the actor's permanent magic preloaded, then queues the models of the reference.
 inline void QueuedActor::QueueModels()

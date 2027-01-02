@@ -10,20 +10,5 @@
 // the way it moves, else the default ones. Says whether there were any.
 bool Character::Function6ae740(Movement::MaxSpeeds* a_speeds)
 {
-    Movement::TypeData current;
-    bool               found = Function6ae5c0(current);
-    if (found) {
-        *a_speeds = current.defaultData;
-    } else {
-        const std::uint32_t index = Function6a6dd0();
-        BGSMovementType*    movementType = race ? race->GetMovementType(index) : nullptr;
-        if (!movementType) {
-            movementType = BGSDefaultObjectManager::GetDefaultMovementType(index);
-        }
-        found = movementType != nullptr;
-        if (movementType) {
-            *a_speeds = movementType->movementTypeData.defaultData;
-        }
-    }
-    return found;
+    return FindMaxSpeeds(*a_speeds);
 }

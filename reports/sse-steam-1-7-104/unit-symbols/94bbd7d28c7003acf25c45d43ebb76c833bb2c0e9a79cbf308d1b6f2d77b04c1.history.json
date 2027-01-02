@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/94bbd7d28c7003acf25c45d43ebb76c833bb2c0e9a79cbf308d1b6f2d77b04c1.json",
+  "versions": [
+    {
+      "sha256": "94bbd7d28c7003acf25c45d43ebb76c833bb2c0e9a79cbf308d1b6f2d77b04c1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?FindButtonName@ControlMap@@QEBA_NAEBUControlMapName@@HAEAU2@@Z",
+        "??4ControlMapName@@QEAAAEAU0@AEBU0@@Z",
+        "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA",
+        "?GetButtonNameFromID@BSInputDeviceManager@@QEBA_NHIAEAUBSFixedString@@@Z",
+        "??1ControlMapName@@QEAA@XZ",
+        "??1ControlMapMapping@@QEAA@XZ"
+      ]
+    }
+  ]
+}

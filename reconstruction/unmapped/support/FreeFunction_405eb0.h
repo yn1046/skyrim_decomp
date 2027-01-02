@@ -14,7 +14,9 @@
 // GetScriptEventSourceHolder, QueryPerformanceCounterTicks: CRASHLOGGER_PDB(59818@2026.10.24)
 // m_pObject, Acquire, Release, apObject, arPtr: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSHandleRefObject, BSHandleRefObject::IncRefCount, BSHandleRefObject::DecRefCount, BSHandleRefObject::refCount: from skyrim_shared/refs/BSHandleRefObject.h, labelled there
-// Function405eb0, TrapEntry405eb0, TrapHitInfo405eb0, EventSinkAlloc405eb0, EventSinkArray405eb0, EventSpinLock405eb0, ObjectRefHandle, ObjectRefHandlePtr, BSPointerHandleSmartPointer, HandleEntry, g_handleTable, BSPointerHandleLookup, Lookup, Function4062b0, AddByteOffset, GetRigidBody, trapHitSource, g_millisecondsPerTick20ccad8, g_trapHitCooldown209e468, kRigidBody, kIndexMask, kAgeMask, kInUseBit, kIndexShift, flags08, trapHandle, unk50, lastHitTime, collidable, targetHandle, target, caster, eventType, vec1, vec2, unk40, motionType, unk48, flags, ptr, handle, data, capacity, size, owningThread, lockCount, a_self, a_info, a_outFlag, a_object, a_distance, a_outVec1, a_outVec2, a_out, a_trap, unk00, unk04, unk08, unk09, unk10, unk24, unk54, unk000, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, Slot1A, Slot1B, Slot1C, Slot1D, Slot1E, Slot1F, Slot20, Slot21, Slot22, Slot23, Slot24, Slot25, Slot26, Slot27, Slot28, Slot29, Slot2A, Slot2B, Slot2C, Slot2D, Slot2E, Slot2F, Slot30, Slot31, Slot32, Slot33, Slot34, Slot35, Slot36, Slot37, Slot38, Slot39, Slot3A, Slot3B, Slot3C, Slot3D, Slot3E, Slot3F, Slot40, Slot41, Slot42, Slot43, Slot44, Slot45, Slot46, Slot47, Slot48, Slot49, Slot4A, Slot4B, Slot4C, Slot4D, Slot4E, Slot4F, Slot50, Slot51, Slot52, Slot53, Slot54, Slot55, Slot56, Slot57, Slot58, Slot59, old, index, age, entry, trapRef, body, hitVec1, hitVec2, invFreq, elapsedTicks, targetRef, flag, value50, events, event: GUESS(low)
+// Function405eb0, TrapEntry405eb0, TrapHitInfo405eb0, EventSinkAlloc405eb0, EventSinkArray405eb0, EventSpinLock405eb0, ObjectRefHandle, ObjectRefHandlePtr, BSPointerHandleSmartPointer, HandleEntry, g_handleTable, BSPointerHandleLookup, Lookup, Function4062b0, AddByteOffset, GetRigidBody, trapHitSource, g_millisecondsPerTick20ccad8, g_trapHitCooldown209e468, kRigidBody, kIndexMask, kAgeMask, kInUseBit, kIndexShift, flags08, trapHandle, unk50, lastHitTime, collidable, targetHandle, flags, ptr, handle, data, capacity, size, owningThread, lockCount, a_self, a_info, a_outFlag, a_object, a_distance, a_outVec1, a_outVec2, a_out, a_trap, unk00, unk04, unk08, unk09, unk10, unk24, unk54, unk000, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, Slot1A, Slot1B, Slot1C, Slot1D, Slot1E, Slot1F, Slot20, Slot21, Slot22, Slot23, Slot24, Slot25, Slot26, Slot27, Slot28, Slot29, Slot2A, Slot2B, Slot2C, Slot2D, Slot2E, Slot2F, Slot30, Slot31, Slot32, Slot33, Slot34, Slot35, Slot36, Slot37, Slot38, Slot39, Slot3A, Slot3B, Slot3C, Slot3D, Slot3E, Slot3F, Slot40, Slot41, Slot42, Slot43, Slot44, Slot45, Slot46, Slot47, Slot48, Slot49, Slot4A, Slot4B, Slot4C, Slot4D, Slot4E, Slot4F, Slot50, Slot51, Slot52, Slot53, Slot54, Slot55, Slot56, Slot57, Slot58, Slot59, old, index, age, entry, trapRef, body, hitVec1, hitVec2, invFreq, elapsedTicks, targetRef, flag, value50, events, event: GUESS(low)
+// hkpMotion::kInvalid: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// trap, target, phase, kStart, velocity, position, material, motionType, initialHit: GUESS(low); members of TESTrapHitEvent, its phases as in bsscript/SkyrimVM_9dfc80.h, the others after the parameters of the Papyrus event OnTrapHitStart
 #pragma once
 
 #include <cstddef>
@@ -187,6 +189,8 @@ inline void* AddByteOffset(const void* a_object, std::int32_t a_distance)
 // Partial view of a Havok motion subobject.
 struct hkpMotion
 {
+    static constexpr int kInvalid = 0;  // no motion type, as in skyrim_shared/refs/FlameProjectile_802310.h
+
     std::uint8_t unk00[0x10];  // 00
     std::uint8_t type;         // 10
 };
@@ -353,19 +357,22 @@ using ObjectRefHandle = BSPointerHandle<TESObjectREFR>;
 using ObjectRefHandlePtr = BSPointerHandleSmartPointer<BSPointerHandleManagerInterface<TESObjectREFR>>;
 
 // Event payload sent when a trap strikes a target reference.
+// FreeFunction_405eb0.cpp names its two handles the other way round: its trapHandle is the target's, as in TrapTargetEntry.
 struct TESTrapHitEvent
 {
-    NiPointer<TESObjectREFR> target;      // 00
-    NiPointer<TESObjectREFR> caster;      // 08
-    std::uint32_t            eventType;   // 10
-    hkVector4                vec1;        // 20
-    hkVector4                vec2;        // 30
-    std::uint32_t            unk40;       // 40
+    static constexpr std::uint32_t kStart = 0;  // the phase in which the trap begins to touch the target
+
+    NiPointer<TESObjectREFR> trap;        // 00
+    NiPointer<TESObjectREFR> target;      // 08
+    std::uint32_t            phase;       // 10
+    hkVector4                velocity;    // 20
+    hkVector4                position;    // 30
+    std::uint32_t            material;    // 40
     std::uint32_t            motionType;  // 44
-    bool                     unk48;       // 48
+    bool                     initialHit;  // 48
 };
-static_assert(offsetof(TESTrapHitEvent, vec1) == 0x20, "TESTrapHitEvent::vec1 offset");
-static_assert(offsetof(TESTrapHitEvent, unk48) == 0x48, "TESTrapHitEvent::unk48 offset");
+static_assert(offsetof(TESTrapHitEvent, velocity) == 0x20, "TESTrapHitEvent::velocity offset");
+static_assert(offsetof(TESTrapHitEvent, initialHit) == 0x48, "TESTrapHitEvent::initialHit offset");
 
 // Partial view of BSTArrayHeapAllocator embedded in BSTEventSource sink arrays.
 struct EventSinkAlloc405eb0

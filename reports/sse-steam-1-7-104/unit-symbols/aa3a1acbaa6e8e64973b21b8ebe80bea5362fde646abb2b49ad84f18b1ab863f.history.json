@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa3a1acbaa6e8e64973b21b8ebe80bea5362fde646abb2b49ad84f18b1ab863f.json",
+  "versions": [
+    {
+      "sha256": "aa3a1acbaa6e8e64973b21b8ebe80bea5362fde646abb2b49ad84f18b1ab863f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Reset@Object@UnlinkedTypes@BSScript@@QEAAXXZ",
+        "?QClassType@ClassTypeLeaf545380@@SAAEBVBSFixedString@@XZ",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ",
+        "?DestroyValue_14a8760@VariableEntry14db7c0@UnlinkedTypes@BSScript@@QEAAXPEAUVariableData@23@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "??_GProperty@UnlinkedTypes@BSScript@@QEAAPEAXI@Z",
+        "?Clear@?$ScrapTable14db7c0@U?$PointerEntry14db7c0@UFunction@UnlinkedTypes@BSScript@@@UnlinkedTypes@BSScript@@@UnlinkedTypes@BSScript@@QEAAX_N@Z",
+        "??1?$TableStorage14db7c0@U?$PointerEntry14db7c0@UFunction@UnlinkedTypes@BSScript@@@UnlinkedTypes@BSScript@@@UnlinkedTypes@BSScript@@QEAA@XZ",
+        "?DestroyValue_14dcc50@InitialValueEntry14db7c0@UnlinkedTypes@BSScript@@QEAAXPEAUScriptValue@@@Z",
+        "??1ScopedCtx_147420@@QEAA@XZ",
+        "?g_tlsMemCtx@@3IA"
+      ]
+    }
+  ]
+}

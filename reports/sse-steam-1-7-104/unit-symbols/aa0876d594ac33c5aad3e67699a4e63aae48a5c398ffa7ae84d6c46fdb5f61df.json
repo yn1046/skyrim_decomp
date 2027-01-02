@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@40490fdb": {
+      "rva": 28687972,
+      "size": null
+    },
+    "__real@c0490fdb": {
+      "rva": 25089712,
+      "size": null
+    },
+    "__real@40c90fdb": {
+      "rva": 25089696,
+      "size": null
+    },
+    "?Function1235850@@YA_NPEAUOwner_1235850@@PEAUSelector_1235850@@PEAUSource_1235850@@PEAX@Z": {
+      "rva": 19093584,
+      "size": 967
+    },
+    "?ConvertDirection_1235850@@YAXPEBUVec3_1235850@@PEAU1@@Z": {
+      "rva": 18932496,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3UVec3_1235850@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "fmodf": {
+      "rva": 22714510,
+      "size": null
+    },
+    "?GetFilter_1235850@@YAPEAUFilter_1235850@@XZ": {
+      "rva": 19098832,
+      "size": null
+    },
+    "?GetRotationMatrix_1235850@@YAXPEAUActorMover_1235850@@PEAUMat3_1235850@@@Z": {
+      "rva": 18704032,
+      "size": null
+    },
+    "?CommitSelection_1235850@@YAXPEAXPEBUSource_1235850@@PEBUVec3_1235850@@222@Z": {
+      "rva": 18975296,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@40490fdb",
+        "rva": "0x1b5be64",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@c0490fdb",
+        "rva": "0x17ed6b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@40c90fdb",
+        "rva": "0x17ed6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1235850@@YA_NPEAUOwner_1235850@@PEAUSelector_1235850@@PEAUSource_1235850@@PEAX@Z",
+        "rva": "0x1235850",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertDirection_1235850@@YAXPEBUVec3_1235850@@PEAU1@@Z",
+        "rva": "0x120e310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3UVec3_1235850@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "fmodf",
+        "rva": "0x15a988e",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFilter_1235850@@YAPEAUFilter_1235850@@XZ",
+        "rva": "0x1236cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRotationMatrix_1235850@@YAXPEAUActorMover_1235850@@PEAUMat3_1235850@@@Z",
+        "rva": "0x11d66a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CommitSelection_1235850@@YAXPEAXPEBUSource_1235850@@PEBUVec3_1235850@@222@Z",
+        "rva": "0x1218a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

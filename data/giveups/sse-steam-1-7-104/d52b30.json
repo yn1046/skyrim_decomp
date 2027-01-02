@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd52b30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Adapted the array-size setter with six typed loops, scoped script values and a shared or local index."
+      ],
+      "still_differs": "The length matches at 1068. At offset 0x240 the value loop walks a pointer instead of scaling a 32-bit index by 24.",
+      "suspected_cause": "Loop strength reduction on the value case differs. The alignment metric stops at the jump table before any of the case bodies.",
+      "best_similarity": 29.63,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

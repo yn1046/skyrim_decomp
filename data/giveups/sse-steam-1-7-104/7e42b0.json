@@ -21,6 +21,26 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "own DecRefCount in TESObjectREFR (exact, refused as a second body)",
+        "shared release unchanged",
+        "the count masked inside a named local",
+        "the reference taken from the smart pointer",
+        "named count or exchange-add in the shared release"
+      ],
+      "still_differs": "With the merged BSHandleRefObject::DecRefCount no instruction is missing, but 20 registers differ. With a named count in that helper it is exact, and then the merged 0x80c980 is not.",
+      "suspected_cause": "The shared release probably keeps its result in a named local. 0x80c980 was matched with the other form and may compensate for it; correct that unit first.",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the exact form that was refused",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

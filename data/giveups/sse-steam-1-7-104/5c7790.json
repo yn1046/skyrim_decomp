@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5c7790",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the three coordinates through one conversion helper, in about 20 forms of that helper",
+        "the operators and the dot product of the point class",
+        "about 6000 combinations of the conditions, the order of the locals, the way the result is kept and the way the position is read"
+      ],
+      "still_differs": "three saved registers change places: the effect itself, the result and the offset of the memory context",
+      "suspected_cause": "a tie between saved registers; reading the third coordinate with one vector step less gives the original order, but nothing in the source explains that",
+      "best_similarity": 92.9,
+      "similarity_basis": "instructions that agree, 130 of 140",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/5c7790.cpp"
+      }
+    }
+  ]
+}

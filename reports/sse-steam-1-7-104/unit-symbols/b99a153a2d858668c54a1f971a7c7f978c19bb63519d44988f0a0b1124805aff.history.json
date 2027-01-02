@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b99a153a2d858668c54a1f971a7c7f978c19bb63519d44988f0a0b1124805aff.json",
+  "versions": [
+    {
+      "sha256": "b99a153a2d858668c54a1f971a7c7f978c19bb63519d44988f0a0b1124805aff",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadThread873750@@YAXPEAVCombatBehaviorThread@@PEAVBGSLoadGameBuffer@@@Z",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "_Init_thread_epoch",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?LoadPackedSize@BGSLoadGameBuffer@@QEAAIXZ",
+        "?g_mapSentinel20b3f78@@3IA",
+        "?ReadName873750@@YAXPEAVBGSLoadGameBuffer@@PEAVBSFixedString@@@Z",
+        "?FindChild873750@@YAPEBVCombatBehaviorTreeNode@@PEBV1@AEBVBSFixedString@@@Z",
+        "?$TSS0@?1??GetSingleton@?$BSTSingletonImplicit_564db0@VCombatBehaviorTreeManager_564db0@@@@SAPEAVCombatBehaviorTreeManager_564db0@@XZ@4HA",
+        "?instance@?1??GetSingleton@?$BSTSingletonImplicit_564db0@VCombatBehaviorTreeManager_564db0@@@@SAPEAVCombatBehaviorTreeManager_564db0@@XZ@4V3@A",
+        "?FindRootNode873750@@YAPEBVCombatBehaviorTreeNode@@PEBVCombatBehaviorTreeManager_564db0@@AEBVBSFixedString@@@Z",
+        "??_7FrameFunctor873750@@6B@",
+        "?AddUninitialized873750@@YAIAEAIAEBVIAllocatorFunctor873750@@II@Z",
+        "??_7IAllocatorFunctor873750@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_noParentName_873750@@3QBDB",
+        "?g_missingNodeFormat_873750@@3QBDB",
+        "?LogLoadGameError@@YAXPEBDZZ",
+        "?GetSingleton@?$BSTSingletonImplicit_564db0@VCombatBehaviorTreeManager_564db0@@@@SAPEAVCombatBehaviorTreeManager_564db0@@XZ",
+        "?QueueThread873750@@YAXPEAVCombatBehaviorController@@PEAVCombatBehaviorThread@@@Z",
+        "?RemoveThread873750@@YAXPEAVCombatBehaviorController@@PEAVCombatBehaviorThread@@@Z",
+        "_Init_thread_header",
+        "??__Finstance@?1??GetSingleton@?$BSTSingletonImplicit_564db0@VCombatBehaviorTreeManager_564db0@@@@SAPEAVCombatBehaviorTreeManager_564db0@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1FrameFunctor873750@@UEAA@XZ"
+      ]
+    }
+  ]
+}

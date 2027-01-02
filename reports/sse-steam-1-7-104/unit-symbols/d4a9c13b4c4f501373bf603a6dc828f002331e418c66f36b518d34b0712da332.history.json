@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d4a9c13b4c4f501373bf603a6dc828f002331e418c66f36b518d34b0712da332.json",
+  "versions": [
+    {
+      "sha256": "d4a9c13b4c4f501373bf603a6dc828f002331e418c66f36b518d34b0712da332",
+      "base": null,
+      "added": [
+        "??0ClosestQuery@@QEAA@XZ",
+        "_Init_thread_epoch",
+        "?g_vector19ba670@@3UhkVector4@@B",
+        "?$TSS0@?1??null@Edge@hkgpMeshBase@@SAAEBU23@XZ@4HA",
+        "_Init_thread_header",
+        "?edge@?1??null@Edge@hkgpMeshBase@@SAAEBU23@XZ@4U23@A",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

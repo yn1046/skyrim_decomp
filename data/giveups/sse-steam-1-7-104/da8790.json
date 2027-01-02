@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xda8790",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two point helpers",
+        "other orders of the corners"
+      ],
+      "still_differs": "the rectangle and the value have each other s place on the stack in one branch, so ours merges two branches",
+      "suspected_cause": "scopes of the locals",
+      "best_similarity": 80.88,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a virtual Rectangle member, shared point owners and short property comparisons after extern names failed."
+      ],
+      "still_differs": "At 901/1114 the first number and rectangle share the same stack order as later edges, merging an extra assignment tail.",
+      "suspected_cause": "Different temporary lifetimes may separate the first scalar result from the next three, which share a return path.",
+      "best_similarity": 80.88,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

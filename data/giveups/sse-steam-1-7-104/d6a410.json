@@ -34,6 +34,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "one draft that started from a function of the Fallout 4 decompilation that looks the same",
+        "renaming and rewording that draft; compare then passes, but the code is still close to the same passage"
+      ],
+      "still_differs": "Nothing in the bytes. The draft was withdrawn because of its source, before any pull request.",
+      "suspected_cause": "A second copy of that function in the Fallout 4 decompilation is marked as taken from a library header, which this project excludes. Rewording does not change the source. A new attempt has to start from the function itself, not from that decompilation.",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the draft that was withdrawn",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "826ace048afe0e1850edbb481fab92ae073d94392896f34c27668371bb4b374e",
+        "object_sha256": "528eda3febaa12dc325c5e613e658480d1e5a08a72e3e106efccb2fc63cd862d",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSFixedString.h",
@@ -41,7 +41,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "89ad3f3965b4b0037591169738770bef1d5df89e",
+    "base_sha": "b92c2bbdfe38a6d13c1461855fcced8fdf46ae2b",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -52,7 +52,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "5d74503c7ca513c1489289286ac0481a6e4bb08e",
+    "head_sha": "abf9277f60f0064f42177b686cfb4f89fbf219b4",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -65,10 +65,10 @@
     "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53104017107,
+    "run_id": 53337229966,
     "rva": "0x52c760",
     "schema": 2,
-    "source_sha256": "622822ea5665ad49deff43530d729dfa48da01e5f2884c6e177ee2e4288e75a2",
+    "source_sha256": "9df2b12bdb6462e59188dd20b6ac4ec1fa9896d0cd64b97158f1d3ae80eba705",
     "status": "pass",
     "symbols": [
       "?ComputeWaterVisibility@TESWaterSystem@@QEAA_NPEAVTESWaterObject@@AEBVNiPoint3@@PEAVBSCullingProcess@@@Z"
@@ -104,7 +104,7 @@
         "candidate": {
           "code_section_sha256": "bf9ad804d799c26fea6a4e4b55a9e26ddf91a740a613187119b8619df4f64c37",
           "code_sections": 1,
-          "object_sha256": "826ace048afe0e1850edbb481fab92ae073d94392896f34c27668371bb4b374e"
+          "object_sha256": "528eda3febaa12dc325c5e613e658480d1e5a08a72e3e106efccb2fc63cd862d"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -168,7 +168,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/world/TESWaterSystem_52c760.cpp",
-          "source_revision": "622822ea5665ad49deff43530d729dfa48da01e5f2884c6e177ee2e4288e75a2"
+          "source_revision": "9df2b12bdb6462e59188dd20b6ac4ec1fa9896d0cd64b97158f1d3ae80eba705"
         },
         "symbol_map_sha256": "b31baae8de7ec696a215856981bb75f0e9f2f6a160eb17b63e3cfc1b073f178b",
         "target": {
@@ -181,7 +181,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/world/TESWaterSystem_52c760.cpp",
-    "digest": "622822ea5665ad49deff43530d729dfa48da01e5f2884c6e177ee2e4288e75a2",
+    "digest": "9df2b12bdb6462e59188dd20b6ac4ec1fa9896d0cd64b97158f1d3ae80eba705",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSFixedString.h",

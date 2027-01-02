@@ -25,7 +25,7 @@ std::int32_t PlayerCharacter::GetCurrentShoutLevel()
     } else if (TESShout* const shout = GetCurrentShout()) {
         result = shout->Function387df0();
         while (result > -1) {
-            SpellItem* const spell = shout->GetVariationSpell7580c0(result);
+            SpellItem* const spell = shout->GetVariationSpell(static_cast<std::size_t>(result));
             if (spell && GetMagicCaster(MagicSystem::CastingSource::kOther)
                              ->CheckCast(spell, false, nullptr, nullptr, false)) {
                 break;

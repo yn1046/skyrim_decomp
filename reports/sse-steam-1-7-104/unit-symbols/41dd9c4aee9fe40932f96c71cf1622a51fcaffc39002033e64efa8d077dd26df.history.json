@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/41dd9c4aee9fe40932f96c71cf1622a51fcaffc39002033e64efa8d077dd26df.json",
+  "versions": [
+    {
+      "sha256": "41dd9c4aee9fe40932f96c71cf1622a51fcaffc39002033e64efa8d077dd26df",
+      "base": null,
+      "added": [
+        "?SwapTexturesRecurse@TESModelTextureSwap@@SA_NPEAVNiAVObject@@PEAV?$BSMapBase@HPEAUTEX_SWAP@@@@AEAI@Z",
+        "?GetEmptyTextureSet@BGSTextureSet@@SAPEAV1@XZ",
+        "?NiRTTI_BSLightingShaderProperty@@3VNiRTTI@@B",
+        "?NiRTTI_BSGrassShaderProperty@@3VNiRTTI@@B",
+        "?ToShaderTextureSet@BGSTextureSet@@QEAAPEAVBSTextureSet@@XZ",
+        "?LinkMaterial@BSShaderProperty@@QEAAXPEAVBSShaderMaterial@@_N@Z",
+        "?OnLoadTextureSet@BSLightingShaderProperty@@QEAAX_K@Z",
+        "?ValidateGeometryFlags@BSLightingShaderProperty@@QEAAXPEAVBSGeometry@@@Z",
+        "?InitializeShader@BSLightingShaderProperty@@QEAAXPEAVBSGeometry@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x65a400",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the request for the direction left out"
+      ],
+      "still_differs": "nothing in the bytes; the original asks for the direction in which the player moves and never uses the answer",
+      "suspected_cause": "a leftover of an older rule for the order of the actors",
+      "best_similarity": 100.0,
+      "similarity_basis": "matching bytes of the last compare",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/65a400.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_EnterCriticalSection": {
+      "rva": 24937048,
+      "size": null
+    },
+    "__imp_LeaveCriticalSection": {
+      "rva": 24937040,
+      "size": null
+    },
+    "?Function1189430@Renderer_1189430@@QEAAXXZ": {
+      "rva": 18388016,
+      "size": 1041
+    },
+    "?Resize@ObjectArrayA_1189430@@QEAAXPEBX_K@Z": {
+      "rva": 18414048,
+      "size": null
+    },
+    "?Resize@ObjectArrayB_1189430@@QEAAXPEBX_K@Z": {
+      "rva": 18414240,
+      "size": null
+    },
+    "?ReleasePending@Renderer_1189430@@QEAAXXZ": {
+      "rva": 18410224,
+      "size": null
+    },
+    "?NotifyTextureHandlers_1189430@@YAXPEAVTexture_1189430@@I@Z": {
+      "rva": 18498976,
+      "size": null
+    },
+    "?ReleaseLater@Renderer_1189430@@QEAAXPEAVComObject_1189430@@@Z": {
+      "rva": 18382752,
+      "size": null
+    },
+    "?NotifyHandlers@RenderTarget_1189430@@QEAAXI@Z": {
+      "rva": 18498704,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_EnterCriticalSection",
+        "rva": "0x17c8258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_LeaveCriticalSection",
+        "rva": "0x17c8250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1189430@Renderer_1189430@@QEAAXXZ",
+        "rva": "0x1189430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@ObjectArrayA_1189430@@QEAAXPEBX_K@Z",
+        "rva": "0x118f9e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@ObjectArrayB_1189430@@QEAAXPEBX_K@Z",
+        "rva": "0x118faa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleasePending@Renderer_1189430@@QEAAXXZ",
+        "rva": "0x118eaf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NotifyTextureHandlers_1189430@@YAXPEAVTexture_1189430@@I@Z",
+        "rva": "0x11a45a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseLater@Renderer_1189430@@QEAAXPEAVComObject_1189430@@@Z",
+        "rva": "0x1187fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NotifyHandlers@RenderTarget_1189430@@QEAAXI@Z",
+        "rva": "0x11a4490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; through the pool headers FreeFunction_*.h and BSTSingletonSDM.h, community headers and a sibling body).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// BSResource, EntryDB, EntryDBBase, EntryDBTraits, CArgs, DBTraits, Entry, Directory, FileID, IEntryDB: EXE_RTTI; the database classes with their bases and scopes as the type descriptors name them
+// BSResource, EntryDB, EntryDBBase, EntryDBTraits, CArgs, DBTraits, Entry, Directory, IEntryDB: EXE_RTTI; the database classes with their bases and scopes as the type descriptors name them
 // LipSynchAnimDB, BSFaceGenDB, FG, TRI, BGSBtoDB, BGSBttDB, BGSBtrDB, BGSTerrainVisibilityDataDB, BShkbHkxDB, BSModelDB, BSTextureDB, ScaleformFile: EXE_RTTI
 // LipSynchAnim, CoordData, TriData, BGSDistantObjectBlock, BGSDistantTreeBlock, BGSTerrainChunk, BGSTerrainVisibilityData, DBData, FileData, NiNode, NiTexture, NiPointer, BSTSmartPointer, BSTSmartPointerIntrusiveRefCount: EXE_RTTI; the resource types in the same descriptors
 // OpaqueWideLoadArgs, OpaqueWideLoadArgs::unk00, ::unk08, ::unk10, ::unk18, ::unk20, Args: GUESS(low)
@@ -12,7 +12,7 @@
 // EntryDBBase::ReleaseNextBucket: GUESS(low); the name follows EntryStore19ca40 and EntryBucketQueue_51f400
 // ResourceTraits, Database, EntryDirectory, Key, Traits, DB, FailQueuedLoads, FailReleases, bucket, entry, queue, releaseQueue, argsPool, unk38, unkBeforePool, unkAfterPool: GUESS(low)
 // EntryTable, slots, FreeTable, a_table, DirectoryTable, table, destroyer, unk30: GUESS(low)
-// OwnerMaps4297f0, MapDestroyer4297f0, ClearEach: from unmapped/support/OwnerMaps4297f0.h, labelled there
+// OwnerMaps4297f0, MapDestroyer4297f0, ClearEach: from unmapped/support/OwnerMaps4297f0.h, labelled there; FileID: from FileID.h, labelled there
 // a_milliseconds, Slot01, Slot02, Slot03, MergeQueues, Flush, a_all: GUESS(low); CrashLogger puts 0x42d0c0 and 0x42d210 under BarrierProjectile, but both are in vtables of the databases
 #pragma once
 
@@ -28,6 +28,7 @@
 #include "../unmapped/support/FreeFunction_bc7860.h"
 #include "../unmapped/support/FreeFunction_fd47d0.h"
 #include "../unmapped/support/OwnerMaps4297f0.h"
+#include "FileID.h"
 #include "IEntryDB_ecddb0.h"
 
 extern "C" __declspec(dllimport) void __stdcall Sleep(unsigned long a_milliseconds);
@@ -436,8 +437,6 @@ namespace BSResource
         QueuedEntry** slots;     // 00
         std::uint64_t unk08[3];  // 08, guess: the counters and the lock word
     };
-
-    struct FileID;
 
     template <class Key, class Value>
     struct Directory
