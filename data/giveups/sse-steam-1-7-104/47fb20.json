@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x47fb20",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Modeled companion lookup with an output handle and checked the world, cell, radius, timing and height conditions."
+      ],
+      "still_differs": "The generated function is longer and retains additional branches through the companion and reference checks.",
+      "suspected_cause": "Early returns change the shared cleanup paths and the compiler may keep the two smart pointers live in different registers.",
+      "best_similarity": 24.9,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

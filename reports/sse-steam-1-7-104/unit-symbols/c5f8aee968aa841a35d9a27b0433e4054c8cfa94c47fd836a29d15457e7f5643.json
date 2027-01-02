@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3c07265c": {
+      "rva": 28064416,
+      "size": null
+    },
+    "__real@3f490fdb": {
+      "rva": 25402980,
+      "size": null
+    },
+    "__real@3c6a161e": {
+      "rva": 25157212,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?CheckAvoid@AvoidBoxChecker_12110c0@@QEAA_NAEBUAvoidQuery_12110c0@@AEAUAvoidResult_12110c0@@@Z": {
+      "rva": 18944192,
+      "size": 900
+    },
+    "?GetPathingCell@PathingLocation_12110c0@@QEBAAEBQEAUPathingCell_12110c0@@XZ": {
+      "rva": 18575472,
+      "size": null
+    },
+    "?SetHalfExtents@hkpBoxShape_12110c0@@QEAAXAEBUhkVector4_12110c0@@@Z": {
+      "rva": 11759664,
+      "size": null
+    },
+    "?SetEulerAnglesZXY@NiMatrix3_12110c0@@QEAAXMMM@Z": {
+      "rva": 15595776,
+      "size": null
+    },
+    "?SetTransform@PhantomWrapper_12110c0@@QEAAXPEBUhkTransform_12110c0@@@Z": {
+      "rva": 17331184,
+      "size": null
+    },
+    "?GetCollidableRW@PhantomWrapper_12110c0@@QEAAPEAUhkpCollidable_12110c0@@XZ": {
+      "rva": 17070880,
+      "size": null
+    },
+    "?UpdateCollisionFilter@PhantomWrapper_12110c0@@QEAAXXZ": {
+      "rva": 17071008,
+      "size": null
+    },
+    "??_7hkpAllCdBodyPairTempCollector_12110c0@@6B@": {
+      "rva": 25591672,
+      "size": null
+    },
+    "?LockForRead@bhkWorld_12110c0@@QEAAXXZ": {
+      "rva": 17104032,
+      "size": null
+    },
+    "?getPenetrations@hkpWorld_12110c0@@QEAAXPEBUhkpCollidable_12110c0@@AEBUhkpCollisionInput_12110c0@@AEAVhkpCdBodyPairCollector_12110c0@@@Z": {
+      "rva": 11905376,
+      "size": null
+    },
+    "?UnlockForRead@bhkWorld_12110c0@@QEAAXXZ": {
+      "rva": 17104064,
+      "size": null
+    },
+    "?GetSubShapeMaterial@@YAIPEBUShapeUserData_12110c0@@I@Z": {
+      "rva": 17313600,
+      "size": null
+    },
+    "?IsIgnoredMaterial@@YA_NI@Z": {
+      "rva": 17121968,
+      "size": null
+    },
+    "?g_pathing31ec8d8@@3PEAUPathingService_12110c0@@EA": {
+      "rva": 52349144,
+      "size": null
+    },
+    "?g_tempAllocator20bce00@@3UTempAllocator_12110c0@@A": {
+      "rva": 34328064,
+      "size": null
+    },
+    "??1hkpAllCdBodyPairTempCollector_12110c0@@UEAA@XZ": {
+      "rva": 4228832,
+      "size": null
+    },
+    "??1WorldLock_12110c0@@QEAA@XZ": {
+      "rva": 1781856,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3c07265c",
+        "rva": "0x1ac3aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f490fdb",
+        "rva": "0x1839e64",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3c6a161e",
+        "rva": "0x17fde5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckAvoid@AvoidBoxChecker_12110c0@@QEAA_NAEBUAvoidQuery_12110c0@@AEAUAvoidResult_12110c0@@@Z",
+        "rva": "0x12110c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPathingCell@PathingLocation_12110c0@@QEBAAEBQEAUPathingCell_12110c0@@XZ",
+        "rva": "0x11b7070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetHalfExtents@hkpBoxShape_12110c0@@QEAAXAEBUhkVector4_12110c0@@@Z",
+        "rva": "0xb37030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetEulerAnglesZXY@NiMatrix3_12110c0@@QEAAXMMM@Z",
+        "rva": "0xedf900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTransform@PhantomWrapper_12110c0@@QEAAXPEBUhkTransform_12110c0@@@Z",
+        "rva": "0x10873f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCollidableRW@PhantomWrapper_12110c0@@QEAAPEAUhkpCollidable_12110c0@@XZ",
+        "rva": "0x1047b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateCollisionFilter@PhantomWrapper_12110c0@@QEAAXXZ",
+        "rva": "0x1047ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpAllCdBodyPairTempCollector_12110c0@@6B@",
+        "rva": "0x1867f78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForRead@bhkWorld_12110c0@@QEAAXXZ",
+        "rva": "0x104fca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getPenetrations@hkpWorld_12110c0@@QEAAXPEBUhkpCollidable_12110c0@@AEBUhkpCollisionInput_12110c0@@AEAVhkpCdBodyPairCollector_12110c0@@@Z",
+        "rva": "0xb5a960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForRead@bhkWorld_12110c0@@QEAAXXZ",
+        "rva": "0x104fcc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSubShapeMaterial@@YAIPEBUShapeUserData_12110c0@@I@Z",
+        "rva": "0x1082f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsIgnoredMaterial@@YA_NI@Z",
+        "rva": "0x10542b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pathing31ec8d8@@3PEAUPathingService_12110c0@@EA",
+        "rva": "0x31ec8d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tempAllocator20bce00@@3UTempAllocator_12110c0@@A",
+        "rva": "0x20bce00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpAllCdBodyPairTempCollector_12110c0@@UEAA@XZ",
+        "rva": "0x4086e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1WorldLock_12110c0@@QEAA@XZ",
+        "rva": "0x1b3060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

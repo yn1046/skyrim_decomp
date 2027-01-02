@@ -5,11 +5,14 @@
 // g_className_1a2d4d4: OBSERVED; the class names in the image
 // GASMatrixProto::concat, GASMatrixProto::createBox, GASMatrixProto::createGradientBox, GASMatrixProto::rotate, GASMatrixProto::scale, GASMatrixProto::translate: OBSERVED; the names of native functions in the tables of the image
 // GMatrix2D::Append_d034f0, GMatrix2D::Rotation, GMatrix2D::Scale, GMatrix2D::Translate, GASMatrixObject::GetMatrix_da2a90, GASMatrixObject::SetMatrix_da38b0, GASMatrixProto::kGradientScale: GUESS(low)
+// GMatrix2D::TransformByInverse: as the callee at 0xd03ee0 is named in DisplayObjContainer_d5d2c0.h
+// GPointF: from FreeFunction_d3cf90.h, labelled there
 // GASMatrixObject, GASMatrixProto: GUESS(low) STANDIN
 // Adapted bodies, all MIT and treated as adapted: GMatrix2D::GMatrix2D, shaped like CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GMatrix2D.h:38.
 // The origin check reports GMatrix2D::Rotation as similar to powerof3/CommonLibSSE@654e55f src/RE/G/GMatrix2D.cpp:24 (GPL-3.0); that file was not opened while drafting and nothing was adapted from it.
 #pragma once
 
+#include "FreeFunction_d3cf90.h"
 #include "GASFnCall_d0c840.h"
 
 #include <cmath>
@@ -33,6 +36,17 @@ public:
 
     // Applies another matrix after this one.
     void Append_d034f0(const GMatrix2D& a_matrix);
+
+    // Applies the inverse of the matrix to a point. Callee: 0xd03ee0
+    void TransformByInverse(GPointF* a_result, const GPointF& a_point) const;
+
+    // The same, returned by value.
+    GPointF TransformByInverse(const GPointF& a_point) const
+    {
+        GPointF result;
+        TransformByInverse(&result, a_point);
+        return result;
+    }
 
     // Turns by an angle in radians.
     static GMatrix2D Rotation(float a_angle)

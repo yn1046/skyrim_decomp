@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_EnterCriticalSection": {
+      "rva": 24937048,
+      "size": null
+    },
+    "__imp_LeaveCriticalSection": {
+      "rva": 24937040,
+      "size": null
+    },
+    "__GSHandlerCheck": {
+      "rva": 22710484,
+      "size": null
+    },
+    "?Functionde9360@@YAXPEAUProfiler_de9360@@PEAUFrame_de9360@@@Z": {
+      "rva": 14586720,
+      "size": 1116
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "?GetTicksPerSecond_df0f20@@YA_KXZ": {
+      "rva": 14618400,
+      "size": null
+    },
+    "?Reserve@CallRecordArray_de9360@@QEAAXPEBX_K@Z": {
+      "rva": 14594496,
+      "size": null
+    },
+    "?Set@?$GHash@_KVHeapString@@V?$GFixedSizeHash@_K@@U?$AutoHashAllocator@$01@@U?$GHashNode@_KVHeapString@@V?$GFixedSizeHash@_K@@@@V?$GHashsetCachedEntry@U?$GHashNode@_KVHeapString@@V?$GFixedSizeHash@_K@@@@UNodeHashF@1@@@@@QEAAXAEB_KAEBVHeapString@@@Z": {
+      "rva": 14596160,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_EnterCriticalSection",
+        "rva": "0x17c8258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_LeaveCriticalSection",
+        "rva": "0x17c8250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__GSHandlerCheck",
+        "rva": "0x15a88d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionde9360@@YAXPEAUProfiler_de9360@@PEAUFrame_de9360@@@Z",
+        "rva": "0xde9360",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTicksPerSecond_df0f20@@YA_KXZ",
+        "rva": "0xdf0f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@CallRecordArray_de9360@@QEAAXPEBX_K@Z",
+        "rva": "0xdeb1c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Set@?$GHash@_KVHeapString@@V?$GFixedSizeHash@_K@@U?$AutoHashAllocator@$01@@U?$GHashNode@_KVHeapString@@V?$GFixedSizeHash@_K@@@@V?$GHashsetCachedEntry@U?$GHashNode@_KVHeapString@@V?$GFixedSizeHash@_K@@@@UNodeHashF@1@@@@@QEAAXAEB_KAEBVHeapString@@@Z",
+        "rva": "0xdeb840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "8e80d7911adeeadab379b49af7282413339d1d5679e576c2dadc21c2fdd3e216",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/thirdparty/scaleform/GFxCharacter_d33ef0.h",
+          "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d91ef0.h",
+          "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d9e820.cpp",
+          "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d9e820.h",
+          "reconstruction/thirdparty/scaleform/GFxMovieRoot_d40630.h",
+          "reconstruction/thirdparty/scaleform/GFxStateBag_d48ba0.h",
+          "reconstruction/thirdparty/scaleform/GFxState_e6d820.h",
+          "reconstruction/thirdparty/scaleform/GFxTranslator_df60b0.h",
+          "reconstruction/thirdparty/scaleform/GPtr_df3430.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "4838dfa0f7b55f57547cee5ea6c870a914bb65a5",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "81b2f19426030e218404832ac8b438e1b363980e595eb6ea29014240f9fa6c8c",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "6fbe8201107ad36362479b032ce67f6e72fba34858c6c9fc63615b0b2f42280b",
+    "os": "windows",
+    "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 53329891256,
+    "rva": "0xd9e820",
+    "schema": 2,
+    "source_sha256": "418e4c4c6ed4ac166b74094a419a31bb9cdda3fdc38e4b8a06989dbc53a7e0c7",
+    "status": "pass",
+    "symbols": [
+      "?View_OnLineFormat@GFxEditTextCharacter@@UEAA_NAEAVDocView@Text@Render@Scaleform@@AEAUDocViewLineFormat@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "81b2f19426030e218404832ac8b438e1b363980e595eb6ea29014240f9fa6c8c",
+      "normalized_sha256": "6fbe8201107ad36362479b032ce67f6e72fba34858c6c9fc63615b0b2f42280b",
+      "rva": 14280736,
+      "size": 262
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d9e820.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "openai-codex/gpt-6.3-astra and anthropic/claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xd9e820",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh.json",
+    "sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "f43f37cc383df49d8bc118a2db6cc034ecb4490ddb392a994692d130a9a73f49",
+          "code_sections": 1,
+          "object_sha256": "8e80d7911adeeadab379b49af7282413339d1d5679e576c2dadc21c2fdd3e216"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 8,
+          "code_bytes_exact": 254,
+          "code_bytes_total": 262,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 2
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 14280736,
+          "size": 262,
+          "symbol": "?View_OnLineFormat@GFxEditTextCharacter@@UEAA_NAEAVDocView@Text@Render@Scaleform@@AEAUDocViewLineFormat@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d9e820.cpp",
+          "source_revision": "418e4c4c6ed4ac166b74094a419a31bb9cdda3fdc38e4b8a06989dbc53a7e0c7"
+        },
+        "symbol_map_sha256": "d706caa200b26169d3383b6b4244a276fb689a25a353a93c813eb0ddb48a5f61",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xd9e820"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d9e820.cpp",
+    "digest": "418e4c4c6ed4ac166b74094a419a31bb9cdda3fdc38e4b8a06989dbc53a7e0c7",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/thirdparty/scaleform/GFxCharacter_d33ef0.h",
+      "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d91ef0.h",
+      "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d9e820.cpp",
+      "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d9e820.h",
+      "reconstruction/thirdparty/scaleform/GFxMovieRoot_d40630.h",
+      "reconstruction/thirdparty/scaleform/GFxStateBag_d48ba0.h",
+      "reconstruction/thirdparty/scaleform/GFxState_e6d820.h",
+      "reconstruction/thirdparty/scaleform/GFxTranslator_df60b0.h",
+      "reconstruction/thirdparty/scaleform/GPtr_df3430.h"
+    ]
+  },
+  "submitter": "wyrmkeep",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/d706caa200b26169d3383b6b4244a276fb689a25a353a93c813eb0ddb48a5f61.json",
+    "sha256": "d706caa200b26169d3383b6b4244a276fb689a25a353a93c813eb0ddb48a5f61"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

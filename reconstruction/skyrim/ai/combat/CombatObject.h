@@ -4,9 +4,10 @@
 // CombatObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // CombatObject::GetObjectType, CombatObject::SaveGame, CombatObject::LoadGame: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSSaveGameBuffer, BGSLoadGameBuffer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
+// NiRefObject: from gamebryo/nimain/NiRefObject_435d30.h, labelled there
 #pragma once
 
-#include "../../../declarations/NiRefObject.h"
+#include "../../../gamebryo/nimain/NiRefObject_435d30.h"
 
 class BGSSaveGameBuffer;
 class BGSLoadGameBuffer;

@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "73a598ca73ef1a405ef3cf4510d8204fc72a8df0212c95758fc94e10269b751c",
+        "object_sha256": "e91392a47aec9c689f5d14d562bba43ff376adc701f6c89aff53e03c1e939738",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSScrapArray_bea4f0.h",
@@ -42,7 +42,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "f39f195aecbd2dab6800651d31890cab84d54530",
+    "base_sha": "b6ae3f6cdd84403cc5ece44d3bdcf32c9354e5a5",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -53,7 +53,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "c4e4181d827e63406440b61ae3aad36767677dda",
+    "head_sha": "43e3270d54c07b324bd99606c16483f5a37e87cf",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -66,10 +66,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53301204039,
+    "run_id": 53352617892,
     "rva": "0xbea4f0",
     "schema": 2,
-    "source_sha256": "6f1a96945f7553c6f0ded95c271ae6a7038d5b72c69aaa18c75254bd2a0a7992",
+    "source_sha256": "9539b65878db5214c6d112c36e511131d90625279a5548b1acb882cf2f4df7fc",
     "status": "pass",
     "symbols": [
       "?Functionbea4f0@AnimationStreamLoadGame@@QEAA_NAEAV?$BSScrapArray@UID@BSResource@@@@PEA_N@Z"
@@ -105,7 +105,7 @@
         "candidate": {
           "code_section_sha256": "1b3663cecabf13555d9e8b3e37da410a2e94687972cddb445825b940b8f0065d",
           "code_sections": 3,
-          "object_sha256": "73a598ca73ef1a405ef3cf4510d8204fc72a8df0212c95758fc94e10269b751c"
+          "object_sha256": "e91392a47aec9c689f5d14d562bba43ff376adc701f6c89aff53e03c1e939738"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -187,7 +187,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/gamebryo/nianimation/AnimationStreamLoadGame_bea4f0.cpp",
-          "source_revision": "6f1a96945f7553c6f0ded95c271ae6a7038d5b72c69aaa18c75254bd2a0a7992"
+          "source_revision": "9539b65878db5214c6d112c36e511131d90625279a5548b1acb882cf2f4df7fc"
         },
         "symbol_map_sha256": "593eb29f37861b5f9df218cb00013dbbdf543ddd349f6e948d6cfcf3537e357e",
         "target": {
@@ -200,7 +200,7 @@
   ],
   "source": {
     "compiled": "reconstruction/gamebryo/nianimation/AnimationStreamLoadGame_bea4f0.cpp",
-    "digest": "6f1a96945f7553c6f0ded95c271ae6a7038d5b72c69aaa18c75254bd2a0a7992",
+    "digest": "9539b65878db5214c6d112c36e511131d90625279a5548b1acb882cf2f4df7fc",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSScrapArray_bea4f0.h",

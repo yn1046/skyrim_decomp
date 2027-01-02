@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fa7105df1b2c4997d20eb17dc42c7862b1c9231b71cd05043230de77171a8659.json",
+  "versions": [
+    {
+      "sha256": "fa7105df1b2c4997d20eb17dc42c7862b1c9231b71cd05043230de77171a8659",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@358637bd",
+        "??$CalculateSupport@VSphere@CombatMathUtilities@@V12@@CombatMathUtilities@@YA?AVNiPoint3@@AEBVSphere@0@0AEBV1@@Z",
+        "__xmm@80000000800000008000000080000000"
+      ]
+    }
+  ]
+}

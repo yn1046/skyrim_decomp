@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/150d8092ecbd966b954ef4686cbc0dd029d6e54b2d3bd0fddf83c185aec7af90.json",
+  "versions": [
+    {
+      "sha256": "150d8092ecbd966b954ef4686cbc0dd029d6e54b2d3bd0fddf83c185aec7af90",
+      "base": null,
+      "added": [
+        "?Functiond18dc0@@YAXAEBUFnCall_d18dc0@@@Z",
+        "?Arg@FnCall_d18dc0@@QEBAAEBUScriptValue_d18dc0@@I@Z",
+        "?ToObjectInterface@ScriptValue_d18dc0@@QEBAPEAUObjectInterface_d18dc0@@PEAUScriptEnv_d18dc0@@@Z",
+        "?ToString@ScriptValue_d18dc0@@QEBA?AUScriptString_d18dc0@@PEAUScriptEnv_d18dc0@@H_N@Z",
+        "?g_comma_d18dc0@@3QBDB",
+        "?SplitString_d18dc0@@YA?AV?$GCPtr_d18dc0@UArrayObject_d18dc0@@@@PEAUScriptEnv_d18dc0@@AEBUScriptString_d18dc0@@PEBDH@Z",
+        "?ReleaseInternal@GCBase_d18dc0@@QEAAXXZ",
+        "?ReleaseNode@StringNode_d18dc0@@QEAAXXZ",
+        "?ToObject@ScriptValue_d18dc0@@QEBAPEAUScriptObject_d18dc0@@PEAUScriptEnv_d18dc0@@@Z",
+        "?ToInt32@ScriptValue_d18dc0@@QEBAHPEAUScriptEnv_d18dc0@@@Z",
+        "?ToUInt32@ScriptValue_d18dc0@@QEBAIPEAUScriptEnv_d18dc0@@@Z",
+        "??_7PropFlagVisitor_d18dc0@@6B@",
+        "??1ScriptValue_d18dc0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

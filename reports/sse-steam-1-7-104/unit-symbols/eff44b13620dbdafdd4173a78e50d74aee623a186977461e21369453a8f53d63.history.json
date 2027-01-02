@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eff44b13620dbdafdd4173a78e50d74aee623a186977461e21369453a8f53d63.json",
+  "versions": [
+    {
+      "sha256": "eff44b13620dbdafdd4173a78e50d74aee623a186977461e21369453a8f53d63",
+      "base": null,
+      "added": [
+        "__real@ff7fffff",
+        "__real@41200000",
+        "__real@42480000",
+        "__real@41f00000",
+        "__real@40a00000",
+        "__real@42200000",
+        "__real@49742400",
+        "__real@2f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function81db80@@YAXPEAVCombatGroup_81db80@@@Z",
+        "?Function81dac0@CombatGroup_81db80@@QEAAXXZ",
+        "?g_currentTime324430c@@3MA",
+        "?Function81ec40@CombatGroup_81db80@@QEAAXAEBUPosition_821a60@@MM@Z",
+        "?Function81e070@CombatGroup_81db80@@QEAAXXZ",
+        "?Function81e850@CombatGroup_81db80@@QEAAXXZ",
+        "?g_searchAreaUpdateTime_81db80@@3MA",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetPosition@TESObjectREFR@@QEBAAEBUPosition_821a60@@AEAU2@@Z",
+        "?Function81bac0@CombatGroup_81db80@@QEBAPEAVActor@@AEBUPosition_821a60@@PEBV2@M@Z",
+        "?g_manager32543f0@@3PEAVManager817110@@EA",
+        "?Function817110@Manager817110@@QEAAXPEAVActor@@0HH_NPEAX@Z",
+        "?GetHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetCombatState@Actor@@QEBA?AW4ACTOR_COMBAT_STATE@@XZ",
+        "?GetSingleton@ScriptEventSourceHolder@@SAPEAV1@XZ",
+        "?Function5651c0@ScriptEventSourceHolder@@QEAAXAEBV?$NiPointer@VTESObjectREFR@@@@0W4ACTOR_COMBAT_STATE@@@Z",
+        "?g_detectionDialogueMaxTime_81db80@@3MA",
+        "?g_detectionDialogueMinTime_81db80@@3MA",
+        "?GetRandomGenerator_81db80@@YAPEAURandomGenerator_81db80@@XZ",
+        "?GetRandomNumber_81db80@@YAIPEAURandomGenerator_81db80@@I@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VActor@@@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function167b80@@YAXPEAVExtraDataList@@PEAVTESObjectREFR@@@Z": {
+      "rva": 1473408,
+      "size": 147
+    },
+    "?GetByType@ExtraDataList@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z": {
+      "rva": 1566784,
+      "size": null
+    },
+    "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ": {
+      "rva": 3104960,
+      "size": null
+    },
+    "?RemoveLinkedRefChild@@YAXPEAVExtraDataList@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z": {
+      "rva": 1474352,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function167b80@@YAXPEAVExtraDataList@@PEAVTESObjectREFR@@@Z",
+        "rva": "0x167b80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetByType@ExtraDataList@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "rva": "0x17e840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "rva": "0x2f60c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveLinkedRefChild@@YAXPEAVExtraDataList@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "rva": "0x167f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/621cf495e43a3401b34bb413dc33ec72b563dd85b7447ee644d26c391188189e.json",
+  "versions": [
+    {
+      "sha256": "621cf495e43a3401b34bb413dc33ec72b563dd85b7447ee644d26c391188189e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0DetectionManager@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??1?$BSTArray@V?$NiPointer@VActorKnowledge@@@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??1?$BSTArray@V?$NiPointer@VDetectionState@@@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

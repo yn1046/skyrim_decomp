@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fbe3b17a447e14389dedaddb44ab7ab05eafa8f22ceb7da57753dd023773899c.json",
+  "versions": [
+    {
+      "sha256": "fbe3b17a447e14389dedaddb44ab7ab05eafa8f22ceb7da57753dd023773899c",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Exec_374dc0@ConsoleFunctions_374dc0@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "_Init_thread_epoch",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?$TSS0@?1??GetDefaultObject_374dc0@@YAPEAVTESForm@@I@Z@4HA",
+        "?singleton@?1??GetDefaultObject_374dc0@@YAPEAVTESForm@@I@Z@4VBGSDefaultObjectManager@@A",
+        "?g_selectedRefHandle_325606c@@3V?$BSPointerHandle@VTESObjectREFR@@@@A",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?IsFurniture_2ffa40@TESObjectREFR@@QEAA_NXZ",
+        "?g_player3230778@@3PEAVTESObjectREFR@@EA",
+        "?PlaceAtMe362ab0@@YAAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV1@PEAVTESObjectREFR@@PEAVTESForm@@IHHM_N@Z",
+        "?Function302060@TESObjectREFR@@QEAAXPEAV1@_N@Z",
+        "?kText1843550@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?kFmt18433d0@@3QBDB",
+        "?kFmt1843418@@3QBDB",
+        "?kFmt1843448@@3QBDB",
+        "?kText1843480@@3QBDB",
+        "?kFmt18434d0@@3QBDB",
+        "_Init_thread_header",
+        "??0BGSDefaultObjectManager@@QEAA@XZ",
+        "??__Fsingleton@?1??GetDefaultObject_374dc0@@YAPEAVTESForm@@I@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "_Init_thread_abort",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

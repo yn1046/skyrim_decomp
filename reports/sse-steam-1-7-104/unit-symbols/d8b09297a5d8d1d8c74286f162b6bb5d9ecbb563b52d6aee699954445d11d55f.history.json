@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d8b09297a5d8d1d8c74286f162b6bb5d9ecbb563b52d6aee699954445d11d55f.json",
+  "versions": [
+    {
+      "sha256": "d8b09297a5d8d1d8c74286f162b6bb5d9ecbb563b52d6aee699954445d11d55f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function1546e80@@YAIPEAUObj1546e80@@II@Z",
+        "?g_renderer3331f40@@3URenderer1546e80@@A",
+        "?Function100a3f0@@YAXPEAURenderer1546e80@@MMMM@Z",
+        "?g_rtm3335600@@3URenderTargetManager1546e80@@A",
+        "?Function1015560@@YAHPEAURenderTargetManager1546e80@@@Z",
+        "?Function10155b0@@YAXPEAURenderTargetManager1546e80@@IHI_N@Z",
+        "?Function1015670@@YAXPEAURenderTargetManager1546e80@@HII_N@Z",
+        "?g_shadowState20cfc00@@3UShadowState1546e80@@A",
+        "?g_verts34363c0@@3QBUVec4_1546e80@@B",
+        "?CreateTriShape1017bb0@@YAPEAUNiAVObject1546e80@@IPEAGIPEAUVec3_1546e80@@PEAX2222222222@Z",
+        "?g_name1b46b50@@3QBDB",
+        "??0BSFixedString1546e80@@QEAA@PEBD@Z",
+        "?SetName@NiAVObject1546e80@@QEAAXAEBUBSFixedString1546e80@@@Z",
+        "??1BSFixedString1546e80@@QEAA@XZ",
+        "?RenderShader1565090@@YAXPEAUBSImagespaceShader1546e80@@PEAUNiAVObject1546e80@@@Z",
+        "?Function100a460@@YAXPEAURenderer1546e80@@@Z",
+        "?Function1015790@@YAHPEAURenderTargetManager1546e80@@@Z",
+        "?g_flag20d8ce0@@3_NA"
+      ]
+    }
+  ]
+}

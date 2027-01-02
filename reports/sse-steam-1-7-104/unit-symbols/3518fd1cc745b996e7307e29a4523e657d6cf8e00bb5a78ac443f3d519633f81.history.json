@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3518fd1cc745b996e7307e29a4523e657d6cf8e00bb5a78ac443f3d519633f81.json",
+  "versions": [
+    {
+      "sha256": "3518fd1cc745b996e7307e29a4523e657d6cf8e00bb5a78ac443f3d519633f81",
+      "base": null,
+      "added": [
+        "__real@c4000000",
+        "__real@3a800000",
+        "__real@3f000000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function52d5b0@@YAXPEAVTESWaterSystem@@AEBV?$BSPointerHandle@VActor_52d5b0@@@@_N@Z",
+        "?GetSmartPointer@ActorHandleLookup_52d5b0@@SA_NAEBV?$BSPointerHandle@VActor_52d5b0@@@@AEAV?$NiPointer@VActor_52d5b0@@@@@Z",
+        "?g_player_52d5b0@@3PEAVActor_52d5b0@@EA",
+        "?GetAt@?$NiTMapBase@V?$NiTPointerAllocator@_K@@V?$BSPointerHandle@VActor_52d5b0@@@@PEAUWadingWaterData@@@@QEBA_NV?$BSPointerHandle@VActor_52d5b0@@@@AEAPEAUWadingWaterData@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_zeroPoint331c658@@3URipplePoint_52d5b0@@B",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??3@YAXPEAX_K@Z",
+        "??1ActorRefPtr_52d5b0@@QEAA@XZ",
+        "??1?$NiPointer@VActor_52d5b0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

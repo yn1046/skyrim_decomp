@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dba8e0f3775d5fdbb48f45752c29680f22be1eab50a298179c92f438c35926ca.json",
+  "versions": [
+    {
+      "sha256": "dba8e0f3775d5fdbb48f45752c29680f22be1eab50a298179c92f438c35926ca",
+      "base": null,
+      "added": [
+        "__real@bf800000",
+        "__real@48742400",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function7182a0@@YAXPEAVBehavior_7182a0@@PEAVCharacter_7182a0@@@Z",
+        "?GetPlan_6e9a80@Behavior_7182a0@@QEAAPEAVPlan_7182a0@@XZ",
+        "?IsSeated_679460@Character_7182a0@@QEAA_N_N@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VCharacter_7182a0@@@@SA_NAEBV?$BSPointerHandle@VCharacter_7182a0@@@@AEAV?$NiPointer@VCharacter_7182a0@@@@@Z",
+        "?g_playerHandle_7182a0@@3VCharacterHandle_7182a0@@A",
+        "?SetTarget_6e9750@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@AEBVCharacterHandle_7182a0@@@Z",
+        "?g_talkWait_7182a0@@3MA",
+        "?g_frameTime_7182a0@@3MA",
+        "?GetOffences_164df0@ExtraData_7182a0@@QEAAPEAV?$BSSimpleList@PEAVOffence_7182a0@@@@XZ",
+        "?GetHandle_2f60c0@Character_7182a0@@QEAA?AVCharacterHandle_7182a0@@XZ",
+        "?RaiseAlarm_68fb70@Character_7182a0@@QEAAXPEAVOffence_7182a0@@H_NPEAV1@@Z",
+        "?Travel_6e9fd0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@_N1H1@Z",
+        "?IsTalking_6e96e0@Behavior_7182a0@@QEAA_NXZ",
+        "?g_player_7182a0@@3PEAVCharacter_7182a0@@EA",
+        "?Faces_674dc0@Character_7182a0@@QEBA_NPEBV1@@Z",
+        "?TurnTo_6a5bf0@Character_7182a0@@QEAA_NUPosition_7182a0@@M@Z",
+        "?SetTalking_6e96b0@Behavior_7182a0@@QEAAX_N@Z",
+        "?g_emptyHandle_7182a0@@3VCharacterHandle_7182a0@@A",
+        "?MakeHandle_17e4b0@@YAXPEAVCharacterHandle_7182a0@@PEAVCharacter_7182a0@@@Z",
+        "?Greet_6f45c0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@HH0PEAX_N222@Z",
+        "?Notify_6f0800@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@HPEAX0@Z",
+        "?GetBounty_164c20@ExtraData_7182a0@@QEAAPEAXXZ",
+        "?Settle_23b240@@YAXPEAXPEAVCharacter_7182a0@@10_N2@Z",
+        "??_G?$BSSimpleList@PEAVOffence_7182a0@@@@QEAAPEAXI@Z",
+        "?g_offenceBook_7182a0@@3PEAVOffenceBook_7182a0@@EA",
+        "?Forget_7822b0@OffenceBook_7182a0@@QEAAXPEAVOffence_7182a0@@@Z",
+        "??1Offence_7182a0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?GetDialogue_164cc0@ExtraData_7182a0@@QEAAPEAUDialogue_7182a0@@XZ",
+        "?GoToStep_6e9cd0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@_NH1@Z",
+        "?AdvanceStep_6e9b70@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@H@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VCharacter_7182a0@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VCharacter_7182a0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

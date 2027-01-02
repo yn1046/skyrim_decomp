@@ -1,0 +1,247 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "faecec95240a7e244763f235a5c0c6b72a88d98aa97268dd6a09927bc9c3ae1e",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSIntrusiveRefCounted.h",
+          "reconstruction/bscore/BSTArray_3ac6e0.h",
+          "reconstruction/bscore/BSTSmallArray_7dd8c0.h",
+          "reconstruction/bscore/BSTSmartPointer_194880.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bsmain/Setting_116fda0.h",
+          "reconstruction/skyrim/ai/movement/IMovementInterface.h",
+          "reconstruction/skyrim/ai/movement/IPipelineStageInterface.h",
+          "reconstruction/skyrim/ai/movement/MovementAgent.h",
+          "reconstruction/skyrim/ai/movement/MovementPathManagerAgentStaticAvoider_121c9e0.cpp",
+          "reconstruction/skyrim/ai/movement/MovementPathManagerAgentStaticAvoider_121c9e0.h",
+          "reconstruction/unmapped/represented/BSTArrayReserve.h",
+          "reconstruction/unmapped/support/Obj1250cd0_1250cd0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "86df045da00dc69dc540fbb384686994f3fb0763",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "66e32538301911644e1859687d915b5e82fff1ac",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "2ba0db82c67a4ef1bcf75eaa87bea8bbf20464c454940e220f3f85bdfddcf6dd",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "c40314a8f2a57ba403b78bd849aceff8f92a4244c673f1061a10730308bdd2f5",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 53336992780,
+    "rva": "0x121c9e0",
+    "schema": 2,
+    "source_sha256": "3a8f6ed5cd12aa5d1052ef076710875ff3302d8e9be8b72ba249e6bccec7ab85",
+    "status": "pass",
+    "symbols": [
+      "?Update@MovementPathManagerAgentStaticAvoider@@UEAAXAEBUMovementPathManagerUpdateData@@AEAVMovementPathManagerAgentReturnData@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "2ba0db82c67a4ef1bcf75eaa87bea8bbf20464c454940e220f3f85bdfddcf6dd",
+      "normalized_sha256": "c40314a8f2a57ba403b78bd849aceff8f92a4244c673f1061a10730308bdd2f5",
+      "rva": 18991584,
+      "size": 870
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/movement/MovementPathManagerAgentStaticAvoider_121c9e0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x121c9e0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "b52243cc85e5bc30ee414edea5c39f06ca682aafb6069748efd7ab1eb6595625",
+          "code_sections": 5,
+          "object_sha256": "faecec95240a7e244763f235a5c0c6b72a88d98aa97268dd6a09927bc9c3ae1e"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 68,
+          "code_bytes_exact": 802,
+          "code_bytes_total": 870,
+          "eh": {
+            "bytes": 188,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 18,
+            "ref_fields": 18,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 8,
+              "unwind_map_entry": 4
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 16,
+          "funclet_bytes_exact": 32,
+          "funclet_bytes_total": 48,
+          "funclet_end_evidence": {
+            "compared-code": 3,
+            "pdata-start": 1
+          },
+          "funclet_ranges": [
+            [
+              24115016,
+              12
+            ],
+            [
+              24115028,
+              12
+            ],
+            [
+              24115040,
+              12
+            ],
+            [
+              24115052,
+              12
+            ]
+          ],
+          "funclet_sections": 4,
+          "relocations_by_type": {
+            "REL32": 20,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 44,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 18991584,
+          "size": 870,
+          "symbol": "?Update@MovementPathManagerAgentStaticAvoider@@UEAAXAEBUMovementPathManagerUpdateData@@AEAVMovementPathManagerAgentReturnData@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/movement/MovementPathManagerAgentStaticAvoider_121c9e0.cpp",
+          "source_revision": "3a8f6ed5cd12aa5d1052ef076710875ff3302d8e9be8b72ba249e6bccec7ab85"
+        },
+        "symbol_map_sha256": "38510d121255dd4db23a6b2cc1e57ee18343c64f8ff66e386bbbac29ade2f224",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x121c9e0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/movement/MovementPathManagerAgentStaticAvoider_121c9e0.cpp",
+    "digest": "3a8f6ed5cd12aa5d1052ef076710875ff3302d8e9be8b72ba249e6bccec7ab85",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSIntrusiveRefCounted.h",
+      "reconstruction/bscore/BSTArray_3ac6e0.h",
+      "reconstruction/bscore/BSTSmallArray_7dd8c0.h",
+      "reconstruction/bscore/BSTSmartPointer_194880.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bsmain/Setting_116fda0.h",
+      "reconstruction/skyrim/ai/movement/IMovementInterface.h",
+      "reconstruction/skyrim/ai/movement/IPipelineStageInterface.h",
+      "reconstruction/skyrim/ai/movement/MovementAgent.h",
+      "reconstruction/skyrim/ai/movement/MovementPathManagerAgentStaticAvoider_121c9e0.cpp",
+      "reconstruction/skyrim/ai/movement/MovementPathManagerAgentStaticAvoider_121c9e0.h",
+      "reconstruction/unmapped/represented/BSTArrayReserve.h",
+      "reconstruction/unmapped/support/Obj1250cd0_1250cd0.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/38510d121255dd4db23a6b2cc1e57ee18343c64f8ff66e386bbbac29ade2f224.json",
+    "sha256": "38510d121255dd4db23a6b2cc1e57ee18343c64f8ff66e386bbbac29ade2f224"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

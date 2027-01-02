@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7dd962196a824018ac1c1ad7129e08ee27eb72902358356030570494f1470cac.json",
+  "versions": [
+    {
+      "sha256": "7dd962196a824018ac1c1ad7129e08ee27eb72902358356030570494f1470cac",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@DualValueModifierEffect@@UEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?LoadGame@ActiveEffect@@UEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?ReadBytes_637e70@BGSLoadFormBuffer@@QEAAXPEAXII@Z",
+        "?g_tlsPtr326750@@3IA",
+        "??1TlsGuard326750@?A0x2108dd42@@QEAA@XZ"
+      ]
+    }
+  ]
+}

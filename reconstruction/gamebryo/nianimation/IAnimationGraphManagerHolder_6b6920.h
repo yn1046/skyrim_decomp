@@ -8,6 +8,8 @@
 // SetGraphVariable: CRASHLOGGER_PDB(59818@2026.10.24); the overloads for a point and a turn are named after the body in f4blk_140dc0000_4_f4.cpp:1147
 // SetAnimationGraphTargets, arNodeToAnimate: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // kMemoryContext3A, Unk06, Unk07, Unk09, Unk0C: GUESS(low)
+// PostChangeAnimationManager: CRASHLOGGER_PDB(59818@2026.10.24)
+// a_newManager, a_oldManager: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -41,6 +43,7 @@ public:
     virtual bool CreateAnimationChannels(BSScrapArray<BSTSmartPointer<BSAnimationGraphChannel>>& animGraphChannels);  // 0A
     virtual void PostCreateAnimationGraphManager(BSTSmartPointer<BSAnimationGraphManager>& a_animGraphMgr);  // 0B
     virtual void Unk0C();  // 0C
+    virtual void PostChangeAnimationManager(const BSTSmartPointer<BSAnimationGraphManager>& a_newManager, const BSTSmartPointer<BSAnimationGraphManager>& a_oldManager);  // 0D
 
     bool SetAnimationGraphTargets(NiAVObject* arNodeToAnimate);  // the function at 0x553cb0
 

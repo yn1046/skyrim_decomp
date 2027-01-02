@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1c9d00",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "plain delete and delete[] of the items of both lists",
+        "list helpers of merged headers"
+      ],
+      "still_differs": "the draft has equal bytes only with an open null test before each delete, which can never matter and is refused",
+      "suspected_cause": "a general inline function of the original that deletes a pointer when it is set",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Used a real destructor with scoped allocation contexts, heap release by value and separate list and map teardown."
+      ],
+      "still_differs": "The scalar delete and the first bucket search differ, and the exception cleanup table does not match.",
+      "suspected_cause": "The null handling in the two container loops likely changes code positions within the cleanup ranges.",
+      "best_similarity": 93.85,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

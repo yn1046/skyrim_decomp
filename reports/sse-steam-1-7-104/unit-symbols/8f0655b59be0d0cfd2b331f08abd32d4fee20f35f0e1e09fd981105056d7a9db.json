@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25116080,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?PickObject@bhkWorld@@UEAA_NAEAUbhkPickData@@@Z": {
+      "rva": 17088128,
+      "size": 1067
+    },
+    "?g_pickEnabled@@3_NA": {
+      "rva": 53699880,
+      "size": null
+    },
+    "?g_useAlt@@3_NA": {
+      "rva": 53699882,
+      "size": null
+    },
+    "?g_altLimit@@3MA": {
+      "rva": 34412380,
+      "size": null
+    },
+    "?g_limit@@3MA": {
+      "rva": 34412376,
+      "size": null
+    },
+    "?g_stepTime3336520@@3MA": {
+      "rva": 53699872,
+      "size": null
+    },
+    "?g_hkMonitorStreamTlsIndex@@3IA": {
+      "rva": 52799712,
+      "size": null
+    },
+    "?g_pickTimer@@3QBDB": {
+      "rva": 27776096,
+      "size": null
+    },
+    "?g_worldLockEnabled@@3_NA": {
+      "rva": 34412752,
+      "size": null
+    },
+    "?LockForRead@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13513296,
+      "size": null
+    },
+    "?g_zeroRay@@3T__m128@@B": {
+      "rva": 26977904,
+      "size": null
+    },
+    "?g_epsilon@@3T__m128@@B": {
+      "rva": 25117264,
+      "size": null
+    },
+    "??_7hkpWorldRayCaster@@6B@": {
+      "rva": 27217704,
+      "size": null
+    },
+    "?sub_140B28060@hkpWorldRayCaster@@QEAAXPEBVhkpBroadPhase@@AEBUhkpWorldRayCastInput@@PEBVhkpCollisionFilter@@PEBXAEAVhkpRayHitCollector@@@Z": {
+      "rva": 12602128,
+      "size": null
+    },
+    "?castRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAVhkpRayHitCollector@@@Z": {
+      "rva": 11901408,
+      "size": null
+    },
+    "?CastRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAUhkpWorldRayCastOutput@@@Z": {
+      "rva": 11901120,
+      "size": null
+    },
+    "?Sort@hkpAllRayHitCollector@@QEAAXXZ": {
+      "rva": 17434224,
+      "size": null
+    },
+    "?Sort@hkpAllRayHitTempCollector@@QEAAXXZ": {
+      "rva": 17298432,
+      "size": null
+    },
+    "?UnlockForRead@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13514000,
+      "size": null
+    },
+    "?g_timerEnd@@3QBDB": {
+      "rva": 27774264,
+      "size": null
+    },
+    "??1Guard104be80@@QEAA@XZ": {
+      "rva": 1781856,
+      "size": null
+    },
+    "??1hkpWorldRayCaster@@UEAA@XZ": {
+      "rva": 17108976,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17f3db0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PickObject@bhkWorld@@UEAA_NAEAUbhkPickData@@@Z",
+        "rva": "0x104be80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pickEnabled@@3_NA",
+        "rva": "0x3336528",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_useAlt@@3_NA",
+        "rva": "0x333652a",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_altLimit@@3MA",
+        "rva": "0x20d175c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_limit@@3MA",
+        "rva": "0x20d1758",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_stepTime3336520@@3MA",
+        "rva": "0x3336520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMonitorStreamTlsIndex@@3IA",
+        "rva": "0x325a8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pickTimer@@3QBDB",
+        "rva": "0x1a7d460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_worldLockEnabled@@3_NA",
+        "rva": "0x20d18d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroRay@@3T__m128@@B",
+        "rva": "0x19ba670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_epsilon@@3T__m128@@B",
+        "rva": "0x17f4250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpWorldRayCaster@@6B@",
+        "rva": "0x19f4f28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_140B28060@hkpWorldRayCaster@@QEAAXPEBVhkpBroadPhase@@AEBUhkpWorldRayCastInput@@PEBVhkpCollisionFilter@@PEBXAEAVhkpRayHitCollector@@@Z",
+        "rva": "0xc04b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?castRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAVhkpRayHitCollector@@@Z",
+        "rva": "0xb599e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CastRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAUhkpWorldRayCastOutput@@@Z",
+        "rva": "0xb598c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Sort@hkpAllRayHitCollector@@QEAAXXZ",
+        "rva": "0x10a0670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Sort@hkpAllRayHitTempCollector@@QEAAXXZ",
+        "rva": "0x107f400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerEnd@@3QBDB",
+        "rva": "0x1a7cd38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Guard104be80@@QEAA@XZ",
+        "rva": "0x1b3060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpWorldRayCaster@@UEAA@XZ",
+        "rva": "0x1050ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

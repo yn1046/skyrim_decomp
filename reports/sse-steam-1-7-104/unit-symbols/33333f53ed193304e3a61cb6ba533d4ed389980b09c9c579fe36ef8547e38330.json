@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@40a999999999999a": {
+      "rva": 27489936,
+      "size": null
+    },
+    "__real@41a00000": {
+      "rva": 28688012,
+      "size": null
+    },
+    "?Function1184870@@YAXPEAVDrawTextManager_1184870@@PEAVDocView_1184870@@AEBUTextParams_1184870@@PEBVTextFormat_1184870@@PEBVParagraphFormat_1184870@@@Z": {
+      "rva": 18368624,
+      "size": 849
+    },
+    "??0StringDH_1184870@@QEAA@PEAVMemoryHeap_1184870@@@Z": {
+      "rva": 13618224,
+      "size": null
+    },
+    "??4String_1184870@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 13619696,
+      "size": null
+    },
+    "?Release@ImageDesc_1184870@@QEAAXXZ": {
+      "rva": 13578864,
+      "size": null
+    },
+    "?Release@FontHandle_1184870@@QEAAXXZ": {
+      "rva": 13958016,
+      "size": null
+    },
+    "??4ParagraphFormat_1184870@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 14669648,
+      "size": null
+    },
+    "?SetBold@TextFormat_1184870@@QEAAX_N@Z": {
+      "rva": 14680640,
+      "size": null
+    },
+    "?SetItalic@TextFormat_1184870@@QEAAX_N@Z": {
+      "rva": 14681920,
+      "size": null
+    },
+    "?SetFontList@TextFormat_1184870@@QEAAXAEBVString_1184870@@@Z": {
+      "rva": 14681568,
+      "size": null
+    },
+    "?SetUnderline@TextFormat_1184870@@QEAAX_N@Z": {
+      "rva": 14682480,
+      "size": null
+    },
+    "?SetWordWrap@DocView_1184870@@QEAAXXZ": {
+      "rva": 15008512,
+      "size": null
+    },
+    "?SetTextFormat@DocView_1184870@@QEAAXAEBVTextFormat_1184870@@_K1@Z": {
+      "rva": 15007792,
+      "size": null
+    },
+    "?SetParagraphFormat@DocView_1184870@@QEAAXAEBVParagraphFormat_1184870@@_K1@Z": {
+      "rva": 15007232,
+      "size": null
+    },
+    "?SetDefaultTextFormat@StyledText_1184870@@QEAAXAEBVTextFormat_1184870@@@Z": {
+      "rva": 14963072,
+      "size": null
+    },
+    "?SetDefaultParagraphFormat@StyledText_1184870@@QEAAXAEBVParagraphFormat_1184870@@@Z": {
+      "rva": 14962848,
+      "size": null
+    },
+    "??1ParagraphFormat_1184870@@QEAA@XZ": {
+      "rva": 14674672,
+      "size": null
+    },
+    "?g_globalHeap_1184870@@3PEAVMemoryHeap_1184870@@EA": {
+      "rva": 52910816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@40a999999999999a",
+        "rva": "0x1a37690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@41a00000",
+        "rva": "0x1b5be8c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1184870@@YAXPEAVDrawTextManager_1184870@@PEAVDocView_1184870@@AEBUTextParams_1184870@@PEBVTextFormat_1184870@@PEBVParagraphFormat_1184870@@@Z",
+        "rva": "0x1184870",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0StringDH_1184870@@QEAA@PEAVMemoryHeap_1184870@@@Z",
+        "rva": "0xcfcc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4String_1184870@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0xcfd1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@ImageDesc_1184870@@QEAAXXZ",
+        "rva": "0xcf3270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@FontHandle_1184870@@QEAAXXZ",
+        "rva": "0xd4fb80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4ParagraphFormat_1184870@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0xdfd750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetBold@TextFormat_1184870@@QEAAX_N@Z",
+        "rva": "0xe00240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetItalic@TextFormat_1184870@@QEAAX_N@Z",
+        "rva": "0xe00740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFontList@TextFormat_1184870@@QEAAXAEBVString_1184870@@@Z",
+        "rva": "0xe005e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUnderline@TextFormat_1184870@@QEAAX_N@Z",
+        "rva": "0xe00970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetWordWrap@DocView_1184870@@QEAAXXZ",
+        "rva": "0xe50300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTextFormat@DocView_1184870@@QEAAXAEBVTextFormat_1184870@@_K1@Z",
+        "rva": "0xe50030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetParagraphFormat@DocView_1184870@@QEAAXAEBVParagraphFormat_1184870@@_K1@Z",
+        "rva": "0xe4fe00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetDefaultTextFormat@StyledText_1184870@@QEAAXAEBVTextFormat_1184870@@@Z",
+        "rva": "0xe45180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetDefaultParagraphFormat@StyledText_1184870@@QEAAXAEBVParagraphFormat_1184870@@@Z",
+        "rva": "0xe450a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ParagraphFormat_1184870@@QEAA@XZ",
+        "rva": "0xdfeaf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap_1184870@@3PEAVMemoryHeap_1184870@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

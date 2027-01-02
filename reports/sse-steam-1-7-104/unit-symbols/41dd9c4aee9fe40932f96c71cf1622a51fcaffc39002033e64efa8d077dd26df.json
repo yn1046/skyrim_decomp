@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SwapTexturesRecurse@TESModelTextureSwap@@SA_NPEAVNiAVObject@@PEAV?$BSMapBase@HPEAUTEX_SWAP@@@@AEAI@Z": {
+      "rva": 2023648,
+      "size": 658
+    },
+    "?GetEmptyTextureSet@BGSTextureSet@@SAPEAV1@XZ": {
+      "rva": 3333488,
+      "size": null
+    },
+    "?NiRTTI_BSLightingShaderProperty@@3VNiRTTI@@B": {
+      "rva": 54348248,
+      "size": null
+    },
+    "?NiRTTI_BSGrassShaderProperty@@3VNiRTTI@@B": {
+      "rva": 54348304,
+      "size": null
+    },
+    "?ToShaderTextureSet@BGSTextureSet@@QEAAPEAVBSTextureSet@@XZ": {
+      "rva": 3331872,
+      "size": null
+    },
+    "?LinkMaterial@BSShaderProperty@@QEAAXPEAVBSShaderMaterial@@_N@Z": {
+      "rva": 21921792,
+      "size": null
+    },
+    "?OnLoadTextureSet@BSLightingShaderProperty@@QEAAX_K@Z": {
+      "rva": 22124928,
+      "size": null
+    },
+    "?ValidateGeometryFlags@BSLightingShaderProperty@@QEAAXPEAVBSGeometry@@@Z": {
+      "rva": 22123568,
+      "size": null
+    },
+    "?InitializeShader@BSLightingShaderProperty@@QEAAXPEAVBSGeometry@@@Z": {
+      "rva": 22123984,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SwapTexturesRecurse@TESModelTextureSwap@@SA_NPEAVNiAVObject@@PEAV?$BSMapBase@HPEAUTEX_SWAP@@@@AEAI@Z",
+        "rva": "0x1ee0e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEmptyTextureSet@BGSTextureSet@@SAPEAV1@XZ",
+        "rva": "0x32dd70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NiRTTI_BSLightingShaderProperty@@3VNiRTTI@@B",
+        "rva": "0x33d49d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NiRTTI_BSGrassShaderProperty@@3VNiRTTI@@B",
+        "rva": "0x33d4a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToShaderTextureSet@BGSTextureSet@@QEAAPEAVBSTextureSet@@XZ",
+        "rva": "0x32d720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LinkMaterial@BSShaderProperty@@QEAAXPEAVBSShaderMaterial@@_N@Z",
+        "rva": "0x14e8000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?OnLoadTextureSet@BSLightingShaderProperty@@QEAAX_K@Z",
+        "rva": "0x1519980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ValidateGeometryFlags@BSLightingShaderProperty@@QEAAXPEAVBSGeometry@@@Z",
+        "rva": "0x1519430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitializeShader@BSLightingShaderProperty@@QEAAXPEAVBSGeometry@@@Z",
+        "rva": "0x15195d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -13,7 +13,7 @@ void ShapeBounds(const hkpExtendedMeshShape::ShapesSubpart& a_part, hkAabb& a_ou
     a_out.max.quad = _mm_xor_ps(a_out.min.quad, g_signBits1864da0.quad);  // opposite initial corner
 
     hkTransform transform;
-    transform.translation = a_part.translation.quad;
+    transform.translation = a_part.translation.m_quad;
     SetRotation(transform, a_part.rotation);
     const auto& children = a_part.childShapes;
     for (int i = 0; i < children._size; ++i) {

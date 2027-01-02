@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14aa500",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the body of 0x14aab60 visible",
+        "a loop that reads until the count is reached"
+      ],
+      "still_differs": "ours keeps the length of a text in two registers and the storage in memory",
+      "suspected_cause": "a scratch array class with constructors",
+      "best_similarity": 38.55,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -285,6 +285,10 @@ ROWS_RERUN_LIMIT = 3  # runs asked for one head because main published rows its 
 PROBE_TITLE = re.compile(r'pr-check run for the head of #(\d+)')
 PROBE_SWEEP_EVERY = 120  # seconds between closings of finished probe PRs
 CLAIM_SWEEP_EVERY = 3600  # seconds between closings of claim issues that are fully matched or lapsed
+TASK_SWEEP_EVERY_SECONDS = 3600
+TASK_SWEEP_MAX_SECONDS = 300
+TASK_KEEP_SECONDS_AFTER_CLOSE = 3 * 86400
+TASK_FOLDER = re.compile(r'(?:prbot|\.previous)-(\d+)-[0-9a-f]{8}(?:-.*)?')
 RECORD_RETRY_WINDOW = 14 * 86400  # a merged PR whose records are still missing is retried for this long (#3580)
 COMMENT_RETRY_WINDOW = 3 * 86400  # a merged PR whose final comment is still missing is retried for this long
 LOST_MERGE_AGE = 3600  # seconds after a merge before a bot that did not see it takes it to be its own lost one
@@ -8049,6 +8053,40 @@ class Bot:
                 print(f'{stamp()} probe sweep: {exc}', flush=True)
         return closed
 
+    def sweep_tasks(self, directory):
+        """Remove the comparator task folders of closed PRs from every slot's tree; returns how many went.
+
+        Nothing else removes them, and each PR leaves one per unit and head. A folder stays while its PR is open,
+        for TASK_KEEP_SECONDS_AFTER_CLOSE afterwards, and while a merge or its records still have to be settled
+        from it. One pass stops after TASK_SWEEP_MAX_SECONDS, because record retries wait for it; the next goes on.
+        """
+        now, old = time.time(), {}
+        for folder in sorted(self.work.glob('tree*/.local/tasks')):
+            with os.scandir(folder) as entries:
+                for entry in entries:
+                    named = TASK_FOLDER.fullmatch(entry.name)
+                    if (named and entry.is_dir(follow_symlinks=False)
+                            and now - entry.stat(follow_symlinks=False).st_mtime > TASK_KEEP_SECONDS_AFTER_CLOSE):
+                        old.setdefault(int(named.group(1)), []).append(entry.path)
+        if not old:
+            return 0
+        since = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(now - TASK_KEEP_SECONDS_AFTER_CLOSE))
+        keep, limit = set(), 1000
+        for query in (('--state', 'open'), ('--state', 'closed', '--search', f'closed:>={since}')):
+            rows = self.gh_json('pr', 'list', '-R', REPOSITORY, *query, '--limit', str(limit), '--json', 'number')
+            if len(rows) >= limit:
+                raise Stop(f'more than {limit} PRs listed, so a task folder still in use could be missed')
+            keep |= {row['number'] for row in rows}
+        keep |= {row[0] for pending in (merged_unrecorded, approved_unmerged) for row in pending(directory, now)}
+        removed, deadline = 0, time.monotonic() + TASK_SWEEP_MAX_SECONDS
+        for number in sorted(old.keys() - keep):
+            for folder in old[number]:
+                if time.monotonic() > deadline:
+                    return removed
+                shutil.rmtree(folder, ignore_errors=True)
+                removed += not os.path.lexists(folder)
+        return removed
+
     def hash_run_completed(self, head):
         run = self.latest_hash_run(head)
         return bool(run) and run['status'] == 'completed'
@@ -12955,6 +12993,13 @@ def _housekeeping(bot, directory, due):
                 print(f'{stamp()} probe #{number}: done, closed', flush=True)
         except errors as exc:
             print(f'{stamp()} probe sweep: {type(exc).__name__}: {exc}', file=sys.stderr, flush=True)
+    if 'tasks' in due:
+        try:
+            removed = slot.sweep_tasks(directory)
+            if removed:
+                print(f'{stamp()} task sweep: {removed} folders of closed PRs removed', flush=True)
+        except errors as exc:
+            print(f'{stamp()} task sweep: {type(exc).__name__}: {exc}', file=sys.stderr, flush=True)
 
 
 def marker_text(path):
@@ -13150,6 +13195,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
     retried = None
     swept = None
     probes = None
+    tasks_swept = None
     maint = None  # the running housekeeping pass, if any
     last_turn = {}  # (number, head) -> the turn it last started, with `at_once`
     last_heads = {}  # number -> the head it last started, with `at_once`
@@ -13278,6 +13324,10 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                 if idle and not bot.dry_run and (probes is None or time.time() - probes >= PROBE_SWEEP_EVERY):
                     probes = time.time()
                     due.append('probes')
+                if idle and not bot.dry_run and (
+                        tasks_swept is None or time.time() - tasks_swept >= TASK_SWEEP_EVERY_SECONDS):
+                    tasks_swept = time.time()
+                    due.append('tasks')
                 if due:
                     maint = maint_pool.submit(housekeeping, bot, directory, due)
                     if await_housekeeping:

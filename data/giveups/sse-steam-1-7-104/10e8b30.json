@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10e8b30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried a shared temporary array for retained entries, face projection with a normalized cross product and a local copy of the input point."
+      ],
+      "still_differs": "A local position gives the correct size. A face index lookup uses a different address calculation and the plane normal lives in a different temporary.",
+      "suspected_cause": "The position and projection helper may use a vector reference or a copy taken at a different stage in the face computation.",
+      "best_similarity": 87.79,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

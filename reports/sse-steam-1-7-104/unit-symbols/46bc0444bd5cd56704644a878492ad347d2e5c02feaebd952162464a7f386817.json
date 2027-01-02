@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function561fd0@@YAXPEAUController_561fd0@@PEAUFormBuffer_561fd0@@@Z": {
+      "rva": 5644240,
+      "size": 1194
+    },
+    "?LoadActorHandle_561fd0@@YAXPEAUGameBuffer_561fd0@@PEAUActorHandle_561fd0@@@Z": {
+      "rva": 4467520,
+      "size": null
+    },
+    "?GetActor@FormData_561fd0@@QEAAPEAULoadedActor_561fd0@@XZ": {
+      "rva": 6518048,
+      "size": null
+    },
+    "?GetHandle@LoadedActor_561fd0@@QEAA?AUActorHandle_561fd0@@XZ": {
+      "rva": 6845440,
+      "size": null
+    },
+    "?LoadDataEndian@GameBuffer_561fd0@@QEAAXPEAXII@Z": {
+      "rva": 6520432,
+      "size": null
+    },
+    "?g_groupManager_561fd0@@3PEAUGroupManager_561fd0@@EA": {
+      "rva": 52775544,
+      "size": null
+    },
+    "?GetGroup@GroupManager_561fd0@@QEAAPEAUGroup_561fd0@@I@Z": {
+      "rva": 8733168,
+      "size": null
+    },
+    "?LoadGame@Timer_561fd0@@QEAAXPEAUGameBuffer_561fd0@@@Z": {
+      "rva": 7565088,
+      "size": null
+    },
+    "??0SpinLockGuard_561fd0@@QEAA@PEAVBSSpinLock@@@Z": {
+      "rva": 1679264,
+      "size": null
+    },
+    "?LoadCount@GameBuffer_561fd0@@QEAAIXZ": {
+      "rva": 6520336,
+      "size": null
+    },
+    "?Allocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NII@Z": {
+      "rva": 13503696,
+      "size": null
+    },
+    "?Reallocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NIIIII@Z": {
+      "rva": 13503824,
+      "size": null
+    },
+    "?LoadObject_561fd0@@YAPEAUSavedObject_561fd0@@PEAUGameBuffer_561fd0@@@Z": {
+      "rva": 8736912,
+      "size": null
+    },
+    "?Resize@AreaArray_561fd0@@QEAAXI@Z": {
+      "rva": 5657456,
+      "size": null
+    },
+    "?Allocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NII@Z": {
+      "rva": 13503696,
+      "size": null
+    },
+    "?Reallocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NIIIII@Z": {
+      "rva": 13503824,
+      "size": null
+    },
+    "?LoadGame@State_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z": {
+      "rva": 8746096,
+      "size": null
+    },
+    "?LoadGame@Inventory_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z": {
+      "rva": 8542464,
+      "size": null
+    },
+    "?LoadGame@Blackboard_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z": {
+      "rva": 8455568,
+      "size": null
+    },
+    "?LoadGame@Behavior_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z": {
+      "rva": 8841120,
+      "size": null
+    },
+    "??1SpinLockGuard_561fd0@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "?Allocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NII@Z",
+      "?Allocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NII@Z"
+    ],
+    [
+      "?Reallocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NIIIII@Z",
+      "?Reallocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NIIIII@Z"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function561fd0@@YAXPEAUController_561fd0@@PEAUFormBuffer_561fd0@@@Z",
+        "rva": "0x561fd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadActorHandle_561fd0@@YAXPEAUGameBuffer_561fd0@@PEAUActorHandle_561fd0@@@Z",
+        "rva": "0x442b40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetActor@FormData_561fd0@@QEAAPEAULoadedActor_561fd0@@XZ",
+        "rva": "0x637520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHandle@LoadedActor_561fd0@@QEAA?AUActorHandle_561fd0@@XZ",
+        "rva": "0x687400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadDataEndian@GameBuffer_561fd0@@QEAAXPEAXII@Z",
+        "rva": "0x637e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_groupManager_561fd0@@3PEAUGroupManager_561fd0@@EA",
+        "rva": "0x3254a78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetGroup@GroupManager_561fd0@@QEAAPEAUGroup_561fd0@@I@Z",
+        "rva": "0x8541f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@Timer_561fd0@@QEAAXPEAUGameBuffer_561fd0@@@Z",
+        "rva": "0x736f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SpinLockGuard_561fd0@@QEAA@PEAVBSSpinLock@@@Z",
+        "rva": "0x199fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadCount@GameBuffer_561fd0@@QEAAIXZ",
+        "rva": "0x637e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NII@Z",
+        "rva": "0xce0cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reallocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NIIIII@Z",
+        "rva": "0xce0d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadObject_561fd0@@YAPEAUSavedObject_561fd0@@PEAUGameBuffer_561fd0@@@Z",
+        "rva": "0x855090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@AreaArray_561fd0@@QEAAXI@Z",
+        "rva": "0x565370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NII@Z",
+        "rva": "0xce0cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reallocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NIIIII@Z",
+        "rva": "0xce0d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@State_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "rva": "0x857470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@Inventory_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "rva": "0x825900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@Blackboard_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "rva": "0x810590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@Behavior_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "rva": "0x86e7a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SpinLockGuard_561fd0@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

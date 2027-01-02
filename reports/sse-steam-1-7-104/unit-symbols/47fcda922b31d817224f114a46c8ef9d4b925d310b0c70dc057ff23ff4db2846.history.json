@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/47fcda922b31d817224f114a46c8ef9d4b925d310b0c70dc057ff23ff4db2846.json",
+  "versions": [
+    {
+      "sha256": "47fcda922b31d817224f114a46c8ef9d4b925d310b0c70dc057ff23ff4db2846",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Load@BSNavmeshInfo@@QEAAXAEAVBSPathingStreamRead@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?ReadIndexArray11eae60@@YA_NAEAVBSPathingStreamRead@@AEAV?$BSScrapArray@I@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Load@StoredObjectArrayLoader_79b0c0@@SA_NAEAVBSPathingStreamRead@@AEAV?$BSScrapArray@V?$BSTSmartPointer@VBSPathingDoor@@UBSTSmartPointerIntrusiveRefCount@@@@@@@Z",
+        "??1?$BSTSmartPointer@VBSPathingDoor@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??0?$BSTSmartPointer@VBSPathingDoor@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??0BSNavmeshBounds@@QEAA@XZ",
+        "?Read@BSNavmeshBounds@@QEAAXAEAVBSPathingStreamRead@@@Z",
+        "??0BSCompressedNavmeshBounds@@QEAA@XZ",
+        "?FromBSNavmeshBounds@BSCompressedNavmeshBounds@@QEAAXAEBUBSNavmeshBounds@@@Z",
+        "??1BSNavmeshBounds@@QEAA@XZ",
+        "?ReadPathingCell11b8ac0@@YA_NAEAVBSPathingStreamRead@@AEAV?$BSTSmartPointer@VBSPathingCell@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@I@@QEAA@XZ",
+        "??1?$BSScrapArray@V?$BSTSmartPointer@VBSPathingDoor@@UBSTSmartPointerIntrusiveRefCount@@@@@@QEAA@XZ",
+        "??_V@YAXPEAX_K@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

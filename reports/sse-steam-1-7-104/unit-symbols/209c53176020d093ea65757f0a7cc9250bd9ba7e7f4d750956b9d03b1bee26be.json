@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@41a00000": {
+      "rva": 28688012,
+      "size": null
+    },
+    "?Functiondff1d0@@YAPEAVTextFormat_dff1d0@@PEBV1@PEAV1@AEBV1@@Z": {
+      "rva": 14676432,
+      "size": 1307
+    },
+    "??0StringDH_dff1d0@@QEAA@PEAX@Z": {
+      "rva": 13618224,
+      "size": null
+    },
+    "?CompareNoCase_dff1d0@@YAHPEBD0@Z": {
+      "rva": 13624048,
+      "size": null
+    },
+    "?GetFontList@TextFormat_dff1d0@@QEBAAEBVString_dff1d0@@XZ": {
+      "rva": 14674864,
+      "size": null
+    },
+    "?SetFontList@TextFormat_dff1d0@@QEAAXAEBVString_dff1d0@@@Z": {
+      "rva": 14680832,
+      "size": null
+    },
+    "?GetFontHandle@TextFormat_dff1d0@@QEBAPEAVFontHandle_dff1d0@@XZ": {
+      "rva": 14674720,
+      "size": null
+    },
+    "?Release@FontHandle_dff1d0@@QEAAXXZ": {
+      "rva": 13958016,
+      "size": null
+    },
+    "?GetLength@String_dff1d0@@QEBA_KXZ": {
+      "rva": 13626176,
+      "size": null
+    },
+    "??4String_dff1d0@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 13619696,
+      "size": null
+    },
+    "?GetImage@TextFormat_dff1d0@@QEBAPEAVImage_dff1d0@@XZ": {
+      "rva": 14675840,
+      "size": null
+    },
+    "?Release@Image_dff1d0@@QEAAXXZ": {
+      "rva": 13578864,
+      "size": null
+    },
+    "?CopyFrom@StringDH_dff1d0@@QEAAXAEBVString_dff1d0@@PEAX@Z": {
+      "rva": 13624272,
+      "size": null
+    },
+    "?g_stringHeap_dff1d0@@3PEAVStringHeap_dff1d0@@EA": {
+      "rva": 52910816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@41a00000",
+        "rva": "0x1b5be8c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiondff1d0@@YAPEAVTextFormat_dff1d0@@PEBV1@PEAV1@AEBV1@@Z",
+        "rva": "0xdff1d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0StringDH_dff1d0@@QEAA@PEAX@Z",
+        "rva": "0xcfcc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CompareNoCase_dff1d0@@YAHPEBD0@Z",
+        "rva": "0xcfe2f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFontList@TextFormat_dff1d0@@QEBAAEBVString_dff1d0@@XZ",
+        "rva": "0xdfebb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFontList@TextFormat_dff1d0@@QEAAXAEBVString_dff1d0@@@Z",
+        "rva": "0xe00300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFontHandle@TextFormat_dff1d0@@QEBAPEAVFontHandle_dff1d0@@XZ",
+        "rva": "0xdfeb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@FontHandle_dff1d0@@QEAAXXZ",
+        "rva": "0xd4fb80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLength@String_dff1d0@@QEBA_KXZ",
+        "rva": "0xcfeb40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4String_dff1d0@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0xcfd1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetImage@TextFormat_dff1d0@@QEBAPEAVImage_dff1d0@@XZ",
+        "rva": "0xdfef80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@Image_dff1d0@@QEAAXXZ",
+        "rva": "0xcf3270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyFrom@StringDH_dff1d0@@QEAAXAEBVString_dff1d0@@PEAX@Z",
+        "rva": "0xcfe3d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_stringHeap_dff1d0@@3PEAVStringHeap_dff1d0@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}
