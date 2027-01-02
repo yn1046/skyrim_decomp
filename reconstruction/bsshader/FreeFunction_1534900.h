@@ -12,7 +12,7 @@
 // EShaderPropertyFlag8, kDecal, kSnow, SetFlags, a_flag, a_set: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the enum is a byte there and 32 bits wide here
 // BSVisitControl, kContinue, kStop, TraverseScenegraphGeometries, a_object: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); in a namespace there, where the walk takes a std::function
 // SetAdditionalShaderProperty, unk34, ApplyMaterialVisitor, LayProperties, IsLightingProperty, IsLightingProperty::a_property, LargerOf, kSmallestScale, material, snow, shape, params, property, Visitor, a_visitor, visitResult, geometry, node, childCount, i, a_geometry, a_shape, a_material, a_snow, a_fadeNode, SetAdditionalShaderProperty::a_property, a_left, a_right, unknown30, unknown68, unknown1AC, unknown1B9, unknown1BA: GUESS(low)
-// NiAVObject, NiNode, NiObjectNET, NiRTTI, BSFadeNode: from gamebryo/nimain/NiAVObject_193770.h; NiPointer: from NiPointer_1ff8e0.h there; NiColorA: from NiColorA.h there; BSTArray: from bscore/BSTArray_3ac6e0.h; all labelled there
+// NiAVObject, NiNode, NiObjectNET, NiRTTI, BSFadeNode: from gamebryo/nimain/NiAVObject_193770.h; NiPointer: from NiPointer_1ff8e0.h there; NiColorA: from NiColorA.h there; NiPoint3: from NiPoint3_2dfa60.h there; BSTArray: from bscore/BSTArray_3ac6e0.h; all labelled there
 #pragma once
 
 #include <cstddef>

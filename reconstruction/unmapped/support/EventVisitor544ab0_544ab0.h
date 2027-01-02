@@ -1,6 +1,7 @@
 // Source exposure: mixed (the pinned image listing; community declarations; through the included headers, sibling sources and sibling symbol maps named there).
 // Code origin: original reconstruction from the pinned image listing, with the containers of the included merged headers.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Adapted bodies: ReserveIds544ab0 has the steps of Reserve, and AppendIds544ab0 those of AppendTo, in the merged bscore/BSTArray_11c15f0.h
 // BShkbAnimationGraph, BShkbAnimationGraph::projectName: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared again because Actor_6b0340.h, BShkbAnimationGraph_bc9aa0.h and BShkbAnimationGraph_bc9cf0.h, which have the project name, bring other array templates
 // EventVisitor544ab0, EventVisitor544ab0::Function544ab0, projects, variables, files, eventName, foundAll, AnimationSet544050, AnimationSets544050, AnimationSets544050::Function544050, ProjectSets544ab0, FindSet, Context544050, Variables544050, graph: GUESS(low)
 // FileIds544ab0, ReserveIds544ab0, AppendIds544ab0, g_defaultFiles32045d8, unk<offset>: GUESS(low)
@@ -102,8 +103,8 @@ inline const AnimationSet544050* FindSet(const BSFixedString& a_project, const B
     return nullptr;
 }
 
-// Makes room for a number of names; false without memory. BSTArray::Reserve does the same with its tests
-// the other way round; this caller does not match with it.
+// Makes room for a number of names; false without memory. The steps of Reserve in the merged bscore/BSTArray_11c15f0.h
+// and unmapped/support/Ownerbc1ef0_bc1ef0.h, with a return of its own for missing memory.
 inline bool ReserveIds544ab0(FileIds544ab0& a_out, std::uint32_t a_wanted)
 {
     if (a_out.QAllocSize() < a_wanted) {

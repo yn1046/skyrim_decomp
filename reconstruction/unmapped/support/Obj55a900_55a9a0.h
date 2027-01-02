@@ -35,7 +35,7 @@ public:
     ~ReleasedArray55a9a0() { this->ReleaseStorage(); }
 };
 
-// guess: draws many instances of one shape. Declared again because unmapped/support/Obj55a900_55a900.h only declares the destructors of its members
+// guess: draws many instances of one shape. Partial view: Obj55abc0.h has one more member, at 0x74. Declared again because unmapped/support/Obj55a900_55a900.h only declares the destructors of its members
 // and keeps the table entries untyped, while this destructor walks over the entries and has the other destructors inlined.
 class Obj55a900
 {
@@ -52,4 +52,3 @@ static_assert(offsetof(Obj55a900, items) == 0x30, "Obj55a900::items offset");
 static_assert(offsetof(Obj55a900, indices) == 0x48, "Obj55a900::indices offset");
 static_assert(offsetof(Obj55a900, unk60) == 0x60, "Obj55a900::unk60 offset");
 static_assert(offsetof(Obj55a900, unk68) == 0x68, "Obj55a900::unk68 offset");
-static_assert(sizeof(Obj55a900) == 0x70, "Obj55a900 size");

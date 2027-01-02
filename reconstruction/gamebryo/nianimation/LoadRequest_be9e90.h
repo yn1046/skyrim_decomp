@@ -1,7 +1,8 @@
 // Source exposure: mixed (the pinned image listing; existing reconstructed declarations; community headers, run-time type information, CrashLogger PDB names and sibling sources through the included headers).
 // Code origin: original reconstruction from the pinned image listing; the append steps are adapted from the merged bscore/BSTArray_301750.h and the request view from the merged AnimationFileManagerSingleton_be77e0.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: EndArray_be9e90::AddMoved from BSTArray::Add of the merged bscore/BSTArray_301750.h, with an element that is moved instead of copied
+// SPDX-License-Identifier: LicenseRef-Author-Permission
+// Adapted bodies: EndArray_be9e90::AddMoved from BSTArray::Add of the merged bscore/BSTArray_301750.h, which has it from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), with an element that is moved instead of copied
 // LoadRequest_be9e90, files, loaded, id, callback, function, context, notify, unk00, unk58, unk61: GUESS(low) STANDIN; the request LoadRequest_be77e0 of AnimationFileManagerSingleton_be77e0.h, declared again because its lists hold plain pointers there and its array header does not go with the one included here
 // LoadRequest_be9e90::LoadFiles, LoadRequest_be9e90::FileHandle, a_priority, memoryContext, kAnimationMemoryContext, entry, option, result: GUESS(low)
 // kNone, kBusy: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); values of BSResource::ErrorCode, plain integers here as in AnimationFileManagerSingleton_be93f0.h
@@ -31,7 +32,7 @@ std::int32_t Functionbc5230(const BSResource::ID& a_file, EntryHandle42bf50<Data
 extern const std::uint64_t g_unk20c5ce0;  // data at 0x20c5ce0
 extern const std::uint64_t g_unk326fbb8;  // data at 0x326fbb8
 
-// The engine array with the steps at its end, which the included BSTArray leaves out.
+// The engine array with a few more steps at its end: a moving append that can tell of missing memory, the last element and its removal.
 template <class T>
 class EndArray_be9e90 : public BSTArray<T>
 {

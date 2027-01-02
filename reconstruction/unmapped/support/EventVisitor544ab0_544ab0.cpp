@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x544ab0 EventVisitor544ab0::Function544ab0
-// Adapted bodies: none
+// Adapted bodies: ReserveIds544ab0 has the steps of Reserve, and AppendIds544ab0 those of AppendTo, in the merged bscore/BSTArray_11c15f0.h
 #include "EventVisitor544ab0_544ab0.h"
 
 // Adds the animation files that one graph needs for the event and notes whether there were any.

@@ -18,7 +18,8 @@ inline void Assign(InlineText<char, 0x40>* a_text, const char* a_source, std::si
 
 // Copies the key of the object, then reads a number, a text and a time. Without a key, or when one of the three cannot be
 // read, the rest is left alone. The last text may be missing.
-// guess: one reader for each kind of field, as in the function named above; the one for texts is not needed after the block.
+// guess: one reader for each kind of field, as in the function named above; the one for texts is not needed after
+// the block. The merged FreeFunction_143a690.cpp and FreeFunction_1454bd0.cpp have a block of the same kind.
 void ConvertItem_13fd100(void* a_json, Item13fcc30* a_value, JsonErrorState* a_state, JsonErrorText* a_message)
 {
     JsonReader times = { Text_1b0fa20, a_json, a_state, a_message };

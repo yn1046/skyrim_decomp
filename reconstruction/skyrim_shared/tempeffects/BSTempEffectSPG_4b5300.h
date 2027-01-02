@@ -15,6 +15,7 @@
 // g_worldSceneGraph3230740: GUESS(low); the name and type used most often in merged units, for example skyrim_shared/world/BGSTerrainManager_516f50.h
 // BSTempEffect, NiObject: from skyrim_shared/tempeffects/BSTempEffect.h, labelled there
 // PlayerCharacter, g_player3230778: from skyrim_shared/actors/PlayerCharacter_741580.h, labelled there
+// NiPoint3: from gamebryo/nimain/NiPoint3_f23b90.h (through PlayerCharacter_741580.h), labelled there
 // NiPointer, NiTObjectArray: from skyrim_shared/refs/BSPointerHandleLookup.h (through PlayerCharacter_741580.h) and gamebryo/nimain/NiTArray_150ed00.h, labelled there
 #pragma once
 

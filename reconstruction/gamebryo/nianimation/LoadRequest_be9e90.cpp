@@ -1,7 +1,8 @@
 // Source exposure: mixed (the pinned image listing; existing reconstructed declarations; community headers, run-time type information, CrashLogger PDB names and sibling sources through the included headers).
 // Code origin: original reconstruction from the pinned image listing; the append steps are adapted from the merged bscore/BSTArray_301750.h and the request view from the merged AnimationFileManagerSingleton_be77e0.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: EndArray_be9e90::AddMoved from BSTArray::Add of the merged bscore/BSTArray_301750.h, with an element that is moved instead of copied
+// SPDX-License-Identifier: LicenseRef-Author-Permission
+// Adapted bodies: EndArray_be9e90::AddMoved from BSTArray::Add of the merged bscore/BSTArray_301750.h, which has it from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), with an element that is moved instead of copied
 // 0xbe9e90 LoadRequest_be9e90::LoadFiles
 #include "LoadRequest_be9e90.h"
 
