@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??$ForEachImpl@V?$Shim@VReference3DUpdater2cfbb0@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@VReference3DUpdater2cfbb0@@@0@@Z": {
+      "rva": 2948016,
+      "size": 493
+    },
+    "?g_multiBoundBase31df250@@3PEAVTESBoundObject@@EA": {
+      "rva": 52294224,
+      "size": null
+    },
+    "?g_multiBoundBase31df240@@3PEAVTESBoundObject@@EA": {
+      "rva": 52294208,
+      "size": null
+    },
+    "?g_static31df258@@3PEAVTESBoundObject@@EA": {
+      "rva": 52294232,
+      "size": null
+    },
+    "?Function2e4a20@TESObjectREFR@@QEBA_NXZ": {
+      "rva": 3033632,
+      "size": null
+    },
+    "?sub_14027A490@TESObjectREFR@@SA_NPEBV1@_N@Z": {
+      "rva": 2966256,
+      "size": null
+    },
+    "?Function17fcd0@TESObjectREFR@@QEAAXI_N@Z": {
+      "rva": 1572048,
+      "size": null
+    },
+    "?Function675c30@Actor@@QEBA_NXZ": {
+      "rva": 6773808,
+      "size": null
+    },
+    "?Function2e9e40@TESObjectREFR@@QEAA_NXZ": {
+      "rva": 3055168,
+      "size": null
+    },
+    "?g_modelLoader219e5e8@@3PEAVModelLoader@@EA": {
+      "rva": 35251688,
+      "size": null
+    },
+    "?QueueReference@ModelLoader@@QEAAXPEAVTESObjectREFR@@W4IO_TASK_PRIORITY@@_N@Z": {
+      "rva": 1662096,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$ForEachImpl@V?$Shim@VReference3DUpdater2cfbb0@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@VReference3DUpdater2cfbb0@@@0@@Z",
+        "rva": "0x2cfbb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_multiBoundBase31df250@@3PEAVTESBoundObject@@EA",
+        "rva": "0x31df250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_multiBoundBase31df240@@3PEAVTESBoundObject@@EA",
+        "rva": "0x31df240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_static31df258@@3PEAVTESBoundObject@@EA",
+        "rva": "0x31df258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2e4a20@TESObjectREFR@@QEBA_NXZ",
+        "rva": "0x2e4a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_14027A490@TESObjectREFR@@SA_NPEBV1@_N@Z",
+        "rva": "0x2d42f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function17fcd0@TESObjectREFR@@QEAAXI_N@Z",
+        "rva": "0x17fcd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function675c30@Actor@@QEBA_NXZ",
+        "rva": "0x675c30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2e9e40@TESObjectREFR@@QEAA_NXZ",
+        "rva": "0x2e9e40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_modelLoader219e5e8@@3PEAVModelLoader@@EA",
+        "rva": "0x219e5e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueueReference@ModelLoader@@QEAAXPEAVTESObjectREFR@@W4IO_TASK_PRIORITY@@_N@Z",
+        "rva": "0x195c90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -4,6 +4,22 @@
   "rva": "0x21e080",
   "records": [
     {
+      "category": "register-schedule",
+      "tried": [
+        "Built the paired bindings in a scratch array and used shared counted pointers for ownership and slot replacement."
+      ],
+      "still_differs": "The compiler calls the binding constructor instead of expanding both constructions and uses a different memory context address calculation.",
+      "suspected_cause": "The pooled name copy and class allocation cleanup may change constructor inlining and exception lifetime.",
+      "best_similarity": 26.19,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
       "category": "other",
       "tried": [
         "a draft with equal bytes on the merged channel classes, set aside in self-review"

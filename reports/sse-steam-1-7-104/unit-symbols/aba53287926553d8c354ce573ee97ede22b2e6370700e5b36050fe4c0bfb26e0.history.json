@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aba53287926553d8c354ce573ee97ede22b2e6370700e5b36050fe4c0bfb26e0.json",
+  "versions": [
+    {
+      "sha256": "aba53287926553d8c354ce573ee97ede22b2e6370700e5b36050fe4c0bfb26e0",
+      "base": null,
+      "added": [
+        "?CheckforNewPackage_MiddleHigh@ActorProcess@@QEAA_NPEAVActor@@_N@Z",
+        "?IsInDialogue@Actor@@QEAA_NXZ",
+        "?IsAlarmed@Actor@@QEAA_NXZ",
+        "?Function696a40@Actor@@QEAA_NXZ",
+        "?Clear@ActorPackage@@QEAAXAEAVActor@@@Z",
+        "?SetupNewPackage@ActorProcess@@QEAAXXZ",
+        "?g_calendar21a05d0@@3PEAVCalendar@@EA",
+        "?GetHour@Calendar@@QEBAMXZ",
+        "?Function6a15c0@Actor@@QEAAPEAVTESPackage@@XZ",
+        "?CheckforNewPackage_Priv@ActorProcess@@QEAA_NPEAVActor@@_N@Z",
+        "?Function6f71b0@ActorProcess@@QEAAX_N@Z",
+        "?SetCurrentActionComplete@ActorProcess@@QEAAX_N@Z",
+        "?SetPackageDone@ActorProcess@@QEAAX_N@Z",
+        "?SetTargetActivated@ActorProcess@@QEAAX_N@Z",
+        "??3@YAXPEAX_K@Z",
+        "??_G?$BSSimpleList@PEAUObjectstoAcquire@@@@QEAAPEAXI@Z",
+        "?Function3c4440@TESNPC@@QEAAXPEAVActor@@_N111@Z",
+        "?Function6a2150@Actor@@QEAAXXZ"
+      ]
+    }
+  ]
+}

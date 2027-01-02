@@ -22,6 +22,23 @@
     {
       "category": "register-schedule",
       "tried": [
+        "forms of the append and of the search helper",
+        "about 640 forms of the second loop"
+      ],
+      "still_differs": "the register of the index in the search of the second loop and the order of two address parts",
+      "suspected_cause": "the search is a member of the original array",
+      "best_similarity": 97.38,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
         "a loop counter shared by the first two loops, which settles two of eight instructions",
         "free and member forms of the search and of the removal",
         "orders of the declarations and forms of the third loop"

@@ -1,0 +1,262 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "bf97b13465510046dd491a3bfb9b363c0fff25b9a007aa85da6d1b48e1fc4a2e",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/BSTArray_ce0a20.h",
+          "reconstruction/bscore/BSTEventSink.h",
+          "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_194880.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_f23b90.h",
+          "reconstruction/gamebryo/nimain/NiPointer.h",
+          "reconstruction/gamebryo/nimain/NiRefObject.h",
+          "reconstruction/skyrim/ai/ActorPackageData_178f70.h",
+          "reconstruction/skyrim/ai/BSPointerHandleManagerInterface.h",
+          "reconstruction/skyrim/ai/SandBoxActorPackageData_7bf9e0.cpp",
+          "reconstruction/skyrim/ai/SandBoxActorPackageData_7bf9e0.h",
+          "reconstruction/skyrim_shared/forms/BaseFormComponent.h",
+          "reconstruction/skyrim_shared/forms/TESForm.h",
+          "reconstruction/skyrim_shared/refs/BSHandleRefObject.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "1d10f4cd5f8f7469ed6e05312412bf74427c1d4f",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "eb25167ee476aa72015f2825271e0f3457db1992",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "29833e7b9a4d79346cda9163d1da16cae4b2c21d4f3a741a28b6ed35cddf7759",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "d53db7bb298ee73b4a37021f8700f90008caccbbe528197d193e9c3e5f3f5bdd",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 53354960039,
+    "rva": "0x7bf9e0",
+    "schema": 2,
+    "source_sha256": "fcf34a7694fee37ab766ac862d8d745721074fbb9224aabb96e0c35208337cda",
+    "status": "pass",
+    "symbols": [
+      "?InitLoadGame@SandBoxActorPackageData@@UEAAXPEAVActorPackageLoadFormBuffer@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "29833e7b9a4d79346cda9163d1da16cae4b2c21d4f3a741a28b6ed35cddf7759",
+      "normalized_sha256": "d53db7bb298ee73b4a37021f8700f90008caccbbe528197d193e9c3e5f3f5bdd",
+      "rva": 8124896,
+      "size": 592
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/SandBoxActorPackageData_7bf9e0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x7bf9e0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "87a41d1c696666db16cbbcc7127fbaf002d70f178f5cd3d4465927ac63b40a83",
+          "code_sections": 7,
+          "object_sha256": "bf97b13465510046dd491a3bfb9b363c0fff25b9a007aa85da6d1b48e1fc4a2e"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 52,
+          "code_bytes_exact": 540,
+          "code_bytes_total": 592,
+          "eh": {
+            "bytes": 224,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 25,
+            "ref_fields": 25,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 10,
+              "unwind_map_entry": 9
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 24,
+          "funclet_bytes_exact": 48,
+          "funclet_bytes_total": 72,
+          "funclet_end_evidence": {
+            "compared-code": 5,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23733092,
+              12
+            ],
+            [
+              23733104,
+              12
+            ],
+            [
+              23733116,
+              12
+            ],
+            [
+              23733128,
+              12
+            ],
+            [
+              23733140,
+              12
+            ],
+            [
+              23733152,
+              12
+            ]
+          ],
+          "funclet_sections": 6,
+          "relocations_by_type": {
+            "REL32": 19
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8124896,
+          "size": 592,
+          "symbol": "?InitLoadGame@SandBoxActorPackageData@@UEAAXPEAVActorPackageLoadFormBuffer@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/SandBoxActorPackageData_7bf9e0.cpp",
+          "source_revision": "fcf34a7694fee37ab766ac862d8d745721074fbb9224aabb96e0c35208337cda"
+        },
+        "symbol_map_sha256": "b93ceb85c4cb301a8f1f94474349112e6f1fda233391aa8fb8371a9609568ba4",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x7bf9e0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/SandBoxActorPackageData_7bf9e0.cpp",
+    "digest": "fcf34a7694fee37ab766ac862d8d745721074fbb9224aabb96e0c35208337cda",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/BSTArray_ce0a20.h",
+      "reconstruction/bscore/BSTEventSink.h",
+      "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_194880.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_f23b90.h",
+      "reconstruction/gamebryo/nimain/NiPointer.h",
+      "reconstruction/gamebryo/nimain/NiRefObject.h",
+      "reconstruction/skyrim/ai/ActorPackageData_178f70.h",
+      "reconstruction/skyrim/ai/BSPointerHandleManagerInterface.h",
+      "reconstruction/skyrim/ai/SandBoxActorPackageData_7bf9e0.cpp",
+      "reconstruction/skyrim/ai/SandBoxActorPackageData_7bf9e0.h",
+      "reconstruction/skyrim_shared/forms/BaseFormComponent.h",
+      "reconstruction/skyrim_shared/forms/TESForm.h",
+      "reconstruction/skyrim_shared/refs/BSHandleRefObject.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/b93ceb85c4cb301a8f1f94474349112e6f1fda233391aa8fb8371a9609568ba4.json",
+    "sha256": "b93ceb85c4cb301a8f1f94474349112e6f1fda233391aa8fb8371a9609568ba4"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

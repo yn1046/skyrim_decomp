@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4e91d944242f326021d55759ce1a698a5dcbe62bcb18ecedd98a1bf2cd9a2d06.json",
+  "versions": [
+    {
+      "sha256": "4e91d944242f326021d55759ce1a698a5dcbe62bcb18ecedd98a1bf2cd9a2d06",
+      "base": null,
+      "added": [
+        "?DoTryPush@?$BSTCommonLLMessageQueue@V?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@UBSTSmartPointerIntrusiveRefCount@@@@@@MEAA_NAEBV?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@UBSTSmartPointerIntrusiveRefCount@@@@@Z"
+      ]
+    }
+  ]
+}

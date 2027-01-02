@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c45fbd97f268d58ed5a35701dbbef009ff15c9029c3b85fd18ef6358fa1719da.json",
+  "versions": [
+    {
+      "sha256": "c45fbd97f268d58ed5a35701dbbef009ff15c9029c3b85fd18ef6358fa1719da",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetLeadCharacter@BGSSynchronizedAnimationInstance@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?g_nullHandle219e55c@@3IB",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ"
+      ]
+    }
+  ]
+}

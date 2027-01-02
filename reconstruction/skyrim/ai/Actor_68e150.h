@@ -1,10 +1,15 @@
-// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; sibling sources; the 2013 linker map of this game; the image's run-time type information; the sources of the included headers).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; sibling sources, fo4-private among them through a merged header; the 2013 linker map of this game; the image's run-time type information; the sources of the included headers).
 // Code origin: original reconstruction from the pinned image listing, with adapted bodies as listed below; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: BSTSmartPointerIntrusiveRefCount and BSTSmartPointer, from the merged bscore/BSTSmartPointer_739a40.h; that header has no converting constructor and an implicit copy constructor, so the class is declared here with both constructors as the 2013 map has them
+// SPDX-License-Identifier: LicenseRef-Author-Permission
+// Adapted bodies: BSTSmartPointerIntrusiveRefCount and BSTSmartPointer, from the merged bscore/BSTSmartPointer_739a40.h; that header has no converting constructor and an implicit copy constructor, so the class is declared here with both constructors as the 2013 map has them; the constructors of SubtitleArray::Iterator, from the merged bscore/ErasableArray984de0.h, which follows the iterator of the merged bscore/ErasableArray190370.h
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1404f0000_a_f4.cpp:308 (TOPIC_INFO_RESULT_SCRIPT, DialogueItem::RunResult and AIProcess::ClearLipAnim, declarations; names only)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140580000_d_f4.cpp:398 (ACTOR_ACTION_TYPE and BGSScene::EvaluateProgressionFlag, declarations; names only)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1404e0000_5_o2.cpp:661 resembles BSString::c_str (read after drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h (the iterator of an array, by way of the merged bscore/ErasableArray984de0.h; the file itself was not used)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/speedtree/lightingengine_ob1_variant.cpp:246 resembles SubtitleArray::Iterator::operator-> (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140604520.cpp:43 resembles SubtitleArray::Iterator::operator++ (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140000000_7_o2.cpp:1460 resembles TESObjectREFR::IsActor (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401f0000_b_f4.cpp:275 resembles TESObjectREFR::AsActor (read after drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140015830.cpp:110 resembles BSTSmartPointerIntrusiveRefCount::Acquire (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140620000_3_f4.cpp:100 resembles BSTSmartPointerIntrusiveRefCount::Release (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -38,6 +43,14 @@
 // Function<address>, Slot<number>, unk<offset>, g_<name><address>: GUESS(low); the settings are called after their own names in the image
 // a_done, a_script, a_force, a_speaker, a_flag, a_index, a_newTopic, a_handle, a_delay, a_skipRest, a_reference, a_isComplete, a_subtitle, a_expression, a_mood, a_emotion, a_ref, a_action, a_actionDone, a_nextPackage, a_user, a_unk, a_success, a_format, a_object: GUESS(low)
 // BSPointerHandle, BSUntypedPointerHandle, BSHandleRefObject, GetHandle: from skyrim_shared/refs/BSPointerHandle_5e4540.h; TESForm, FormType: from skyrim_shared/forms/TESForm_2e1810.h; BSIntrusiveRefCounted: from bscore/BSIntrusiveRefCounted.h; SettingT: from bsmain/Setting_86b5d0.h; labelled there
+// SubtitleInfo, SubtitleInfo::subtitle, targetDistance, forceDisplay, SubtitleManager::subtitles, SubtitleManager::lock, currentSpeaker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); SubtitleInfo has one unnamed word at 04 here
+// SubtitleManager::CreateHUDSubtitleMessage: CRASHLOGGER_PDB(59818@2026.10.24)
+// SubtitleArray::Iterator, SubtitleArray::Iterator::Iterator, SubtitleArray::Iterator::item, SubtitleArray::Erase: SIBLING(fo4-private@1b765c70, author-permission); as in the merged bscore/ErasableArray984de0.h
+// SubtitleArray, SubtitleArray::empty, SubtitleArray::begin, SubtitleArray::end: GUESS(low) STANDIN; the community header has a BSTArray there. The merged bscore/ErasableArray984de0.h compares the callee on an element whose type was not known
+// SubtitleManager::kClearText, MenuTopicManager::IsMenuOpen, a_kind, a_text, a_item, a_other, a_where: GUESS(low)
+// TESObjectREFR::IsActor: GUESS(low); after TESForm::IsActor of the merged skyrim/ai/Actor.h
+// IUIMessageData: EXE_RTTI; forward-declared only
+// BSSpinLock: from bscore/BSSpinLockGuard_9c2260.h, labelled there
 #pragma once
 
 #include <cstddef>
@@ -45,6 +58,7 @@
 #include <intrin.h>
 
 #include "bscore/BSIntrusiveRefCounted.h"
+#include "bscore/BSSpinLockGuard_9c2260.h"
 #include "bsmain/Setting_86b5d0.h"
 #include "skyrim_shared/forms/TESForm_2e1810.h"
 #include "skyrim_shared/refs/BSPointerHandle_5e4540.h"
@@ -56,6 +70,7 @@ class Actor;
 class TESObjectREFR;
 class TESTopic;
 class BSExtraData;
+class IUIMessageData;
 class BSTransformDeltaEvent;
 class bhkCharacterMoveFinishEvent;
 
@@ -178,6 +193,9 @@ public:
     void AdvanceCurrentResponse(bool a_skipRest);              // callee at 0x5efdf0
     void SetLastSpeaker(TESObjectREFR* a_reference);    // callee at 0x5f0a10
 
+    // Whether the dialogue menu is open.
+    bool IsMenuOpen() const { return menuOpen; }
+
     // One topic that the player can pick. Partial view.
     struct Dialogue
     {
@@ -206,15 +224,76 @@ static_assert(offsetof(MenuTopicManager, lastTopicInfo) == 0x78, "MenuTopicManag
 static_assert(offsetof(MenuTopicManager, waitingToAdvance) == 0xB5, "MenuTopicManager::waitingToAdvance offset");
 static_assert(offsetof(MenuTopicManager, lineSkipped) == 0xB9, "MenuTopicManager::lineSkipped offset");
 
+// A line that somebody speaks.
+struct SubtitleInfo
+{
+    ObjectRefHandle speaker;         // 00
+    std::uint32_t   unk04;           // 04
+    BSString        subtitle;        // 08
+    float           targetDistance;  // 18
+    bool            forceDisplay;    // 1C
+};
+static_assert(sizeof(SubtitleInfo) == 0x20, "SubtitleInfo size");
+
+// The spoken lines, one after the other.
+class SubtitleArray
+{
+public:
+    // Names one line of the array, or its end.
+    class Iterator
+    {
+    public:
+        explicit Iterator(SubtitleInfo* a_item) : item(a_item) {}
+        Iterator(const Iterator& a_other) : item(a_other.item) {}
+
+        SubtitleInfo* operator->() const { return item; }
+        bool          operator!=(const Iterator& a_other) const { return item != a_other.item; }
+
+        Iterator& operator++()
+        {
+            ++item;
+            return *this;
+        }
+
+        SubtitleInfo* item;  // 00
+    };
+
+    // Takes a line out and returns the position of the one that followed it, which names nothing when the array is empty then.
+    Iterator Erase(Iterator a_where);  // callee at 0x984de0
+
+    bool     empty() const { return size == 0; }
+    Iterator begin() const { return Iterator(empty() ? nullptr : data); }
+    Iterator end() const { return Iterator(empty() ? nullptr : data + size); }
+
+    SubtitleInfo* data;      // 00
+    std::uint32_t capacity;  // 08
+    std::uint32_t unk0C;     // 0C
+    std::uint32_t size;      // 10
+    std::uint32_t unk14;     // 14
+};
+static_assert(sizeof(SubtitleArray) == 0x18, "SubtitleArray size");
+
 // Keeps the subtitles on screen.
 class SubtitleManager
 {
 public:
+    // guess: the kind of message that empties the line.
+    static constexpr std::uint32_t kClearText = 6;
+
     static SubtitleManager* GetSingleton();
 
-    void RemoveSubtitle(TESObjectREFR* a_speaker);  // callee at 0x984080
+    void RemoveSubtitle(TESObjectREFR* a_speaker);  // compared: 0x984080
     void ShowSubtitle(TESObjectREFR* a_speaker, const char* a_subtitle, bool a_force);  // callee at 0x983e80
+
+    static IUIMessageData* CreateHUDSubtitleMessage(std::uint32_t a_kind, const char* a_text);  // callee at 0x98dab0
+
+    std::uint64_t   unk00;           // 00
+    SubtitleArray   subtitles;       // 08
+    BSSpinLock      lock;            // 20
+    ObjectRefHandle currentSpeaker;  // 28
 };
+static_assert(offsetof(SubtitleManager, lock) == 0x20, "SubtitleManager::lock offset");
+static_assert(offsetof(SubtitleManager, currentSpeaker) == 0x28, "SubtitleManager::currentSpeaker offset");
 
 // Names a sound that plays or is about to.
 class BSSoundHandle
@@ -325,6 +404,7 @@ public:
     void                          Function6f35f0(float a_delay);                                // callee at 0x6f35f0; sets a delay
     void                          Function6f6b80(const ObjectRefHandle& a_handle);              // callee at 0x6f6b80
     void                          ClearActionHeadtrackTarget(bool a_defaultHold);               // callee at 0x6fe7a0
+    void                          Function6f4050(bool a_unk);                                   // callee at 0x6f4050; its body does not read the argument
     void                          Function6f4720();                                             // callee at 0x6f4720; drops the current item and the greeting
 };
 
@@ -473,6 +553,8 @@ public:
 
     // This reference as an actor, or null when it is something else.
     Actor* AsActor();
+    // Whether this reference is an actor.
+    bool IsActor() { return AsActor() != nullptr; }
 
     std::uint64_t        unk30[8];   // 30
     ExtraDataList extraList;  // 70

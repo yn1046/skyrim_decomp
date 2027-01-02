@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x471dd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Validated the target through a held reference, retained request copies around both calls and tested both floating point recipes."
+      ],
+      "still_differs": "The compiler keeps the force flag in a saved register and uses a smaller frame for the temporary path requests.",
+      "suspected_cause": "The request copy lifetimes and target pointer reloads may alter register pressure across the allocation and cleanup.",
+      "best_similarity": 53.74,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

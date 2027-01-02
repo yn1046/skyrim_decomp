@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function14e1a30@@YA_NPEAVLinkerProcessor@BSScript@@AEBV?$BSTSmartPointer@VIFunction@BSScript@@@@PEAULinkedObject_14e1a30@@@Z": {
+      "rva": 21895728,
+      "size": 706
+    },
+    "__chkstk": {
+      "rva": 22708080,
+      "size": null
+    },
+    "?emptyStateName33d3b50@@3VBSFixedString@@B": {
+      "rva": 54344528,
+      "size": null
+    },
+    "?Lookup@?$BSTHashMap@VBSFixedString@@PEAV?$BSTHashMap@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@@@QEBA_NAEBVBSFixedString@@AEAPEAV?$BSTHashMap@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@@Z": {
+      "rva": 21905376,
+      "size": null
+    },
+    "?Lookup@?$BSTHashMap@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@QEBA_NAEBVBSFixedString@@AEAV?$BSTSmartPointer@VIFunction@BSScript@@@@@Z": {
+      "rva": 21905536,
+      "size": null
+    },
+    "?g_duplicateFmt1b2e670@@3QBDB": {
+      "rva": 28501616,
+      "size": null
+    },
+    "?FormatString@@YAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?g_nativeOverrideFmt1b2e6e0@@3QBDB": {
+      "rva": 28501728,
+      "size": null
+    },
+    "?HaveSameSignature@LinkerProcessor@BSScript@@QEBA_NPEBVIFunction@2@0@Z": {
+      "rva": 21895424,
+      "size": null
+    },
+    "?g_nativeMismatchFmt1b2e750@@3QBDB": {
+      "rva": 28501840,
+      "size": null
+    },
+    "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z": {
+      "rva": 21601680,
+      "size": null
+    },
+    "?SetAtImpl@?$BSTScatterTable@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@QEAA_NAEBVBSFixedString@@AEBV?$BSTSmartPointer@VIFunction@BSScript@@@@AEAU?$NoOpPreviousValueFunctor@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@@Z": {
+      "rva": 21898976,
+      "size": null
+    },
+    "?g_missingStateFmt1b2e628@@3QBDB": {
+      "rva": 28501544,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VIFunction@BSScript@@@@QEAA@XZ": {
+      "rva": 10277456,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function14e1a30@@YA_NPEAVLinkerProcessor@BSScript@@AEBV?$BSTSmartPointer@VIFunction@BSScript@@@@PEAULinkedObject_14e1a30@@@Z",
+        "rva": "0x14e1a30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__chkstk",
+        "rva": "0x15a7f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?emptyStateName33d3b50@@3VBSFixedString@@B",
+        "rva": "0x33d3b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lookup@?$BSTHashMap@VBSFixedString@@PEAV?$BSTHashMap@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@@@QEBA_NAEBVBSFixedString@@AEAPEAV?$BSTHashMap@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@@Z",
+        "rva": "0x14e3fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lookup@?$BSTHashMap@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@QEBA_NAEBVBSFixedString@@AEAV?$BSTSmartPointer@VIFunction@BSScript@@@@@Z",
+        "rva": "0x14e4080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_duplicateFmt1b2e670@@3QBDB",
+        "rva": "0x1b2e670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FormatString@@YAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nativeOverrideFmt1b2e6e0@@3QBDB",
+        "rva": "0x1b2e6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HaveSameSignature@LinkerProcessor@BSScript@@QEBA_NPEBVIFunction@2@0@Z",
+        "rva": "0x14e1900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nativeMismatchFmt1b2e750@@3QBDB",
+        "rva": "0x1b2e750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "rva": "0x1499d90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAtImpl@?$BSTScatterTable@VBSFixedString@@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@QEAA_NAEBVBSFixedString@@AEBV?$BSTSmartPointer@VIFunction@BSScript@@@@AEAU?$NoOpPreviousValueFunctor@V?$BSTSmartPointer@VIFunction@BSScript@@@@@@@Z",
+        "rva": "0x14e26e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_missingStateFmt1b2e628@@3QBDB",
+        "rva": "0x1b2e628",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VIFunction@BSScript@@@@QEAA@XZ",
+        "rva": "0x9cd250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

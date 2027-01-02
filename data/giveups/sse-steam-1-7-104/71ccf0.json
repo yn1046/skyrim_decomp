@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x71ccf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared spin guard, a protected exclusion search and a static story manager, then tried a local lock scope."
+      ],
+      "still_differs": "The spin guard destructor remains an out-of-line call, and the compiler uses a smaller frame for the actor pair.",
+      "suspected_cause": "The lock scope and temporary handle lifetimes may cross the inlining threshold for the cleanup path.",
+      "best_similarity": 43.96,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14de410",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "references bound to the temporaries",
+        "the search with a visible body"
+      ],
+      "still_differs": "the result for a class takes another place on the stack, and the pointer to the class is not kept in a register",
+      "suspected_cause": "the setter of the pointer",
+      "best_similarity": 21.31,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

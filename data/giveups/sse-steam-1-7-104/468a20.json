@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x468a20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Separated base and actor filtering and checked two inventory sources with scoped result construction."
+      ],
+      "still_differs": "The saved target and owner registers differ and two referenced symbols remain unresolved.",
+      "suspected_cause": "Filter inlining may change the lifetimes of the query fields and reorder the inventory branches.",
+      "best_similarity": 47.31,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4ebc9a20fef036e599fd88f5bf0e57f5e82d4a91b8760879660f15c24f8f7c87.json",
+  "versions": [
+    {
+      "sha256": "4ebc9a20fef036e599fd88f5bf0e57f5e82d4a91b8760879660f15c24f8f7c87",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Clear@StackFrame@BSScript@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "_Init_thread_epoch",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?NoneVariable@BSScript@@YAAEBVVariable@1@XZ",
+        "?Assign@Variable@BSScript@@AEAAXAEBV12@@Z",
+        "?$TSS0@?1??NoneVariable@BSScript@@YAAEBVVariable@2@XZ@4HA",
+        "?none@?1??NoneVariable@BSScript@@YAAEBVVariable@2@XZ@4V32@A",
+        "_Init_thread_header",
+        "??__Fnone@?1??NoneVariable@BSScript@@YAAEBVVariable@1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

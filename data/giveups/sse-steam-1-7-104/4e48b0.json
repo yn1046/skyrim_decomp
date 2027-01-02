@@ -6,6 +6,22 @@
     {
       "category": "control-flow",
       "tried": [
+        "Expanded the source and target world or cell selection and tried both direct branching and a node state enum."
+      ],
+      "still_differs": "The initial validity checks share a single register save path, and the new versus reopened node branches merge differently.",
+      "suspected_cause": "The original may use a helper returning an insertion state and a node through an output reference.",
+      "best_similarity": 30.1,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
         "state by value, the store through SetAt",
         "nested conditions for the early returns"
       ],

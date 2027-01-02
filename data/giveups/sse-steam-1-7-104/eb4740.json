@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xeb4740",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Sorted typed extensions, used a 16-bit archive mask, checked the timer imports and released the list through the shared string helper."
+      ],
+      "still_differs": "All 1109 bytes agree. Both clock samples are discarded. The list may also outgrow its original allocation when an extra file passes the tests.",
+      "suspected_cause": "Set aside under the dead read rule. The registration loop appears bracketed by profiling calls whose elapsed time no longer has a consumer.",
+      "best_similarity": 100.0,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

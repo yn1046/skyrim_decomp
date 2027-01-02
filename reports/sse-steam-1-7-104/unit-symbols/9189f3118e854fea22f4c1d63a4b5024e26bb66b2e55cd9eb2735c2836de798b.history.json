@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9189f3118e854fea22f4c1d63a4b5024e26bb66b2e55cd9eb2735c2836de798b.json",
+  "versions": [
+    {
+      "sha256": "9189f3118e854fea22f4c1d63a4b5024e26bb66b2e55cd9eb2735c2836de798b",
+      "base": null,
+      "added": [
+        "__real@41efffffffe00000",
+        "__GSHandlerCheck",
+        "?ScriptMathRandom@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?GetMovieRoot_d27d70@GASEnvironment@@QEBAPEAVGFxMovieRoot@@XZ",
+        "?Releasecf3250@TestState_db7d50@@QEAAXXZ",
+        "?MakeSeede56e50@@YAIXZ",
+        "??0RandomSeed_db7d50@@QEAA@K@Z",
+        "?Writed71240@RandomSeed_db7d50@@QEAAXXZ",
+        "?g_text1a34180@@3QBDB",
+        "??_7TextSource_db7d50@@6B@",
+        "??1TextPart_db7d50@@UEAA@XZ",
+        "??0GString@@QEAA@XZ",
+        "?ParseNumber15a98f4@@YAJPEBDPEAPEADH@Z",
+        "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

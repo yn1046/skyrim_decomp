@@ -1,9 +1,19 @@
 // Source exposure: mixed (the pinned image listing; the image's run-time type information; community declarations, sibling code and CrashLogger PDB names through the included combat headers).
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1410c0000_f_f5.cpp:244 resembles CombatPath::IsRunning (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
-// Code origin: original reconstruction from the pinned image listing; the path, request and search shapes follow the merged units Obj8a08c0 (unmapped/support) and FreeFunction_89be60 (unmapped/support).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140840000_9_f4_mnipoint3copy-nipoint3.cpp:693 (CombatPathUtilities::CreateGenericPath, with the steps of CreateCombatPath at line 706; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140840000_9_f4_mnipoint3copy-nipoint3.cpp:636 (CombatPathDestinationLocation::CombatPathDestinationLocation; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140848730.cpp:375 resembles BSPathingAvoidNode::BSPathingAvoidNode (named in CombatBehaviorContextFlee_89f020.h; not opened; nothing was adapted from it; CC0-1.0)
+// Adapted bodies: CombatPathUtilities::CreateGenericPath and CombatPathDestinationLocation::CombatPathDestinationLocation, from the cited sibling; BSPathingAvoidNode as in the merged CombatBehaviorContextFlee_89f020.h
+// Code origin: original reconstruction from the pinned image listing, except the adapted bodies named above; the path, request and search shapes follow the merged units Obj8a08c0 (unmapped/support) and FreeFunction_89be60 (unmapped/support).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations in the included CombatBehaviorThread.h; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // CombatPath, CombatPathT, CombatPathRequestGeneric, CombatPathDestinationNone, CombatPathingRequest, CombatApproachTargetSpeedController, CombatPathSpeedController: EXE_RTTI STANDIN; only the members used here are declared
+// CombatPathDestination, CombatPathDestinationLocation, CombatPathingSearchPolicy: EXE_RTTI STANDIN; the bases without data as in CombatPathT_8e8d90.h
+// CombatPathUtilities::CreateGenericPath, the body of CombatPathDestinationLocation::CombatPathDestinationLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// CombatPath::AddAvoidNode: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in CombatPath.h
+// BSPathingAvoidNode: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; as in CombatBehaviorContextFlee_89f020.h
+// AVOID_NODE_TYPE, kPoint, point1, point2, cost, type: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in CombatBehaviorContextFlee_89f020.h
+// location, radius, a_location, a_radius, a_point, a_cost, a_type, a_node, a_destination: GUESS(low)
 // CombatBehaviorController, CurrentController, FailCurrentBehavior, CombatBehavior::CheckTargetChanged: as in CombatPath.h, labelled there
 // CombatBehaviorController::combatController, CombatPath::actorhandle, CombatPath::state, CombatPath::last_state, CombatPath::speed, CombatPath::PathRetryTimer, CombatPath::timer, CombatPath::speedcontroller: CRASHLOGGER_PDB(59818@2026.10.24)
 // CombatPath::GetPathingRequest, CombatPath::Update, CombatPath::Start, CombatPathUtilities, CombatPathUtilities::CreatePath: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
@@ -75,6 +85,29 @@ static_assert(offsetof(CombatPathingRequest, goalClientData) == 0x83, "CombatPat
 static_assert(offsetof(CombatPathingRequest, options) == 0xBA, "CombatPathingRequest::options offset");
 static_assert(offsetof(CombatPathingRequest, flags) == 0x104, "CombatPathingRequest::flags offset");
 
+// A place that a path is to keep away from.
+class BSPathingAvoidNode
+{
+public:
+    // What shape the place has.
+    enum class AVOID_NODE_TYPE : std::uint32_t
+    {
+        kPoint = 0
+    };
+
+    BSPathingAvoidNode(const NiPoint3& a_point, float a_radius, float a_cost, AVOID_NODE_TYPE a_type) :
+        point1(a_point), point2(0.0f, 0.0f, 0.0f), radius(a_radius), cost(a_cost), type(a_type)
+    {
+    }
+
+    NiPoint3        point1;  // 00
+    NiPoint3        point2;  // 0C
+    float           radius;  // 18
+    float           cost;    // 1C
+    AVOID_NODE_TYPE type;    // 20
+};
+static_assert(sizeof(BSPathingAvoidNode) == 0x24, "BSPathingAvoidNode size");
+
 class CombatPath;
 
 // Sets how fast the actor follows its path.
@@ -95,6 +128,7 @@ public:
 
     void Update();                                                       // callee at 0x8d8da0
     void Start();                                                        // callee at 0x8d9000
+    void AddAvoidNode(const BSPathingAvoidNode& a_node);                 // callee at 0x8d9320
     void SetSpeedController(CombatPathSpeedController* a_controller);    // callee at 0x8d9500
     void Function8d95e0(std::uint32_t a_speed);                          // callee at 0x8d95e0
     void Function8da190();                                               // callee at 0x8da190
@@ -118,8 +152,13 @@ public:
 };
 static_assert(sizeof(CombatPath) == 0x38, "CombatPath size");
 
+// The base of the search rules. It has no data.
+class CombatPathingSearchPolicy
+{
+};
+
 // How a path is searched for; the fields are provisional.
-struct CombatPathSearch
+struct CombatPathSearch : public CombatPathingSearchPolicy
 {
     void*        context = nullptr;  // 00
     bool         enabled = false;    // 08
@@ -141,11 +180,26 @@ struct CombatPathRequestGeneric
     CombatPathSearch                      search;
 };
 
-// A path that leads to no fixed place.
-struct CombatPathDestinationNone
+// The base of the destination halves. It has no data.
+class CombatPathDestination
 {
-    std::uint64_t unk00;  // 00, never set
 };
+
+// A path that leads to no fixed place.
+struct CombatPathDestinationNone : public CombatPathDestination
+{
+};
+
+// A path that leads to a place.
+class CombatPathDestinationLocation : public CombatPathDestination
+{
+public:
+    CombatPathDestinationLocation(const BGSWorldLocation& a_location, float a_radius) : location(a_location), radius(a_radius) {}
+
+    BGSWorldLocation location;  // 00
+    float            radius;    // 18
+};
+static_assert(sizeof(CombatPathDestinationLocation) == 0x20, "CombatPathDestinationLocation size");
 
 // A path put together from a request part and a destination part.
 template <class Request, class Destination>
@@ -154,6 +208,10 @@ class CombatPathT : public CombatPath, public Request, public Destination
 public:
     // Takes the goal and the search of the request with a request of its own.
     CombatPathT(Actor* a_actor, const Request& a_request) : CombatPath(a_actor), Request(a_request.goal, a_request.search) {}
+    // The same, with the destination.
+    CombatPathT(Actor* a_actor, const Request& a_request, const Destination& a_destination) :
+        CombatPath(a_actor), Request(a_request.goal, a_request.search), Destination(a_destination)
+    {}
     ~CombatPathT() override;  // 00
 };
 
@@ -162,4 +220,15 @@ class CombatPathUtilities
 {
 public:
     static CombatPath* CreatePath(Actor* a_actor, TESObjectREFR* a_target, float a_distance, std::uint32_t a_flags);  // callee at 0x8ecc80
+
+    // Makes a path with its own goal and search rules, ready to be started.
+    template <class Goal, class Destination>
+    static CombatPath* CreateGenericPath(Actor* a_actor, const Goal& a_goal, const CombatPathSearch& a_search, const Destination& a_destination, std::uint32_t a_speed)
+    {
+        using Request = CombatPathRequestGeneric<Goal>;
+        CombatPath* const path = new CombatPathT<Request, Destination>(a_actor, Request(a_goal, a_search), a_destination);
+        path->Function8da190();
+        path->Function8d95e0(a_speed);
+        return path;
+    }
 };
