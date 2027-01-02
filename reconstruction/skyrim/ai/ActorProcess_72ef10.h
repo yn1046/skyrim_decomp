@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names and layout; sibling sources momusdigital/fnv_decomp@2b07cb3e, momusdigital/f3_decomp@f5bac1b5 and momusdigital/f4_decomp@ac7151ed; merged units of this project; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names and layout; a name of a 2013 linker map (sibling symbol map); sibling sources momusdigital/fnv_decomp@2b07cb3e, momusdigital/f3_decomp@f5bac1b5 and momusdigital/f4_decomp@ac7151ed; merged units of this project; the pinned image listing).
 // Code origin: reconstructed from the pinned image listing; the list bodies are adapted as named under Adapted bodies.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: BSSimpleList::~BSSimpleList, GetItem, RemoveAll, RemoveHead, IsEmpty and Remove, the template as in the merged skyrim/ai/ActorProcess_726820.h
@@ -30,12 +30,14 @@
 // Calendar, Calendar::GetHour, g_calendar21a05d0: from skyrim_shared/world/Calendar_785fe0.h, labelled there
 // TESPackage, TESNPC, TESObjectREFR, Actor, TESBoundObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members used here
 // Actor::IsAlarmed: CRASHLOGGER_PDB(59818@2026.10.24)
-// Actor::IsInDialogue: GUESS(low); as in the merged skyrim/ai/Actor.h
+// Actor::IsInDialogue: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim/ai/Actor.h
 // Actor::Function696a40, Actor::Function6a15c0, Actor::Function6a2150, TESNPC::Function3c4440, ActorProcess::Function6f71b0: GUESS(low); named by address
 // ActorProcess::SetCurrentActionComplete, ActorProcess::SetPackageDone, ActorProcess::SetTargetActivated: GUESS(low); the names merged units give them
 // SIT_SLEEP_STATE, SIT_SLEEP_NORMAL: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_709000.h
-// SIT_SLEEP_SITTING, SIT_SLEEP_SLEEPING, TESPackage::kSleep, TESPackage::packFlags, TESPackage::packType, TESObjectREFR::baseObject: GUESS(low)
-// HasFlag21, GetRunOncePackage, StopRunOncePackage, ClearObjectsToAcquire, a_actor, a_force, a_value, a_complete, a_done, a_activated, a_arg3, a_arg4, a_arg5, a_arg6, unk<offset>: GUESS(low)
+// TESPackage::packFlags, TESPackage::packType, TESObjectREFR::baseObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// SIT_SLEEP_SITTING, SIT_SLEEP_SLEEPING, TESPackage::kSleep: GUESS(low)
+// GetRunOncePackage: SYMBOLS(tesv-2013-map); as in the merged skyrim/ai/Actor.h
+// HasFlag21, StopRunOncePackage, ClearObjectsToAcquire, a_actor, a_force, a_value, a_complete, a_done, a_activated, a_arg3, a_arg4, a_arg5, a_arg6, unk<offset>: GUESS(low)
 #pragma once
 
 #include <cstddef>
