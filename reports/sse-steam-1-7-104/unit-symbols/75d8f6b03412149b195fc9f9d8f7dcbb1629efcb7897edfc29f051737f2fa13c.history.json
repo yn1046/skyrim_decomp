@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/75d8f6b03412149b195fc9f9d8f7dcbb1629efcb7897edfc29f051737f2fa13c.json",
+  "versions": [
+    {
+      "sha256": "75d8f6b03412149b195fc9f9d8f7dcbb1629efcb7897edfc29f051737f2fa13c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?QueueHead@@YAXPEAVModelLoader@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$BSTSmartPointer@VQueuedHead@@@@IPEAVQueuedFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0QueuedFile@@QEAA@IPEAV0@@Z",
+        "??_7QueuedHead@@6B@",
+        "?BeginProcessing@QueuedFile@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VQueuedHead@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

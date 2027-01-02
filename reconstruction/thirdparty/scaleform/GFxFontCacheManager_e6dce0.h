@@ -5,9 +5,9 @@
 // GFxState: STANDIN EXE_RTTI
 // GRefCountImplCore, GRefCountImplCore::~GRefCountImplCore: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxState::~GFxState, refCount, unk0C, unk10, unk18, fontCache: GUESS(low)
-// CacheHandlerA, CacheHandlerA::~CacheHandlerA, CacheHandlerB, CacheHandlerB::~CacheHandlerB, PageList, PageList::~PageList, Page, GlyphCachee9e080, GlyphCachee9e080::~GlyphCachee9e080, CacheSet, CacheSet::~CacheSet: STANDIN GUESS(low)
+// CacheHandlerA, CacheHandlerA::~CacheHandlerA, CacheHandlerB, CacheHandlerB::~CacheHandlerB, PageList, PageList::~PageList, Page, GlyphCachee9e080, GlyphCachee9e080::~GlyphCachee9e080, CacheSet, CacheSet::~CacheSet, FontCacheMap, FontCacheMap::~FontCacheMap, FontCacheMap::Clear, hash: STANDIN GUESS(low)
 // CellArraye251c0, CellArraye251c0::~CellArraye251c0, CellArraye25250, CellArraye25250::~CellArraye25250, CellArraye26fc0, CellArraye26fc0::~CellArraye26fc0, GlyphRasterizer, Valuee6dce0Small, Valuee6dce0Large: STANDIN GUESS(low)
-// unk00, unk08, unk20, unk28, unk40, unk58, unk60, unk80, unk90, unkD20, unkD28, unkD50, unkD60, unkD68, unkD80, unkDA0, unkDB0, unkE20, unkE90, unkEB0, first, last, items, nextPage, page, following, kItemBytes, a_object: GUESS(low)
+// unk00, unk08, unk20, unk28, unk48, unk58, unk80, unk90, unkD20, unkD28, unkD50, unkD60, unkD68, unkD80, unkDA0, unkDA8, unkE18, unkE88, unkEB0, first, last, items, nextPage, page, following, kItemBytes, a_object: GUESS(low)
 // WaitConditionBase, Obje251c0, Obje25250, Obje26fc0, GMemory, GHashSetBase: from WaitConditionImpl_e13b80.h, GHashSetBase_de8370.h and, under unmapped/support, Obje251c0.h, Obje25250.h and Obje26fc0.h, labelled there
 #pragma once
 
@@ -20,6 +20,7 @@
 #include <cstddef>
 #include <cstdint>
 
+// The base of the counted objects.
 class GRefCountImplCore
 {
 public:
@@ -29,6 +30,7 @@ public:
     std::uint32_t unk0C;     // 0C
 };
 
+// The base of the settings that a movie carries.
 class GFxState : public GRefCountImplCore
 {
 public:
@@ -38,7 +40,7 @@ public:
     std::uint64_t unk10;  // 10
 };
 
-// Two objects inside the cache that other parts of the renderer call back.
+// The first of two objects inside the cache that other parts of the renderer call back.
 class CacheHandlerA
 {
 public:
@@ -48,6 +50,7 @@ public:
     std::uint64_t unk08;  // 08
 };
 
+// The second of the two.
 class CacheHandlerB
 {
 public:
@@ -59,6 +62,7 @@ public:
 template <std::size_t kItemBytes>
 struct PageList
 {
+    // One heap block: the items, then the link to the next block.
     struct Page
     {
         std::uint8_t items[kItemBytes];  // 00
@@ -98,7 +102,21 @@ public:
     ~CacheSet() { this->Clear(); }
 };
 
-// Three kinds of block arrays that empty themselves.
+// A map that keeps its nodes in a set and empties itself.
+template <class T>
+class FontCacheMap
+{
+public:
+    // Empties the map and frees its table.
+    ~FontCacheMap() { Clear(); }
+
+    // Removes every node.
+    void Clear() { hash.Clear(); }
+
+    GHashSetBase<T> hash;  // 00
+};
+
+// The first of three kinds of block arrays that empty themselves.
 class CellArraye251c0 : public Obje251c0
 {
 public:
@@ -106,6 +124,7 @@ public:
     ~CellArraye251c0() { Functione251c0(); }
 };
 
+// The second kind, for other elements.
 class CellArraye25250 : public Obje25250
 {
 public:
@@ -113,6 +132,7 @@ public:
     ~CellArraye25250() { Functione25250(); }
 };
 
+// The third kind, for other elements.
 class CellArraye26fc0 : public Obje26fc0
 {
 public:
@@ -123,18 +143,20 @@ public:
 // Presumably turns a glyph outline into an image; the cache has two of them.
 struct GlyphRasterizer
 {
-    CellArraye251c0 unk00;     // 00
-    CellArraye25250 unk20;     // 20
-    std::uint64_t   unk40[6];  // 40
+    std::uint64_t   unk00;     // 00
+    CellArraye251c0 unk08;     // 08
+    CellArraye25250 unk28;     // 28
+    std::uint64_t   unk48[5];  // 48
 };
 static_assert(sizeof(GlyphRasterizer) == 0x70, "GlyphRasterizer size");
 
-// The values of the two sets; what they hold is not known.
+// The value of the set; what it holds is not known.
 struct Valuee6dce0Small
 {
     std::uint64_t unk00[2];  // 00
 };
 
+// The value of the map; what it holds is not known.
 struct Valuee6dce0Large
 {
     std::uint64_t unk00[4];  // 00
@@ -162,13 +184,13 @@ public:
     CacheSet<Valuee6dce0Small> unkD20;     // D20
     PageList<0x13D8>           unkD28;     // D28
     std::uint64_t              unkD50[2];  // D50
-    CacheSet<Valuee6dce0Large> unkD60;     // D60
+    FontCacheMap<Valuee6dce0Large> unkD60;     // D60
     std::uint64_t              unkD68[3];  // D68
     CellArraye26fc0            unkD80;     // D80
-    std::uint64_t              unkDA0[2];  // DA0
-    GlyphRasterizer            unkDB0;     // DB0
-    GlyphRasterizer            unkE20;     // E20
-    std::uint64_t              unkE90[4];  // E90
+    std::uint64_t              unkDA0;     // DA0
+    GlyphRasterizer            unkDA8;     // DA8
+    GlyphRasterizer            unkE18;     // E18
+    std::uint64_t              unkE88[5];  // E88
     WaitConditionBase          unkEB0;     // EB0
 };
 static_assert(offsetof(GFxFontCache, unk58) == 0x58, "unk58 offset");
@@ -176,7 +198,8 @@ static_assert(offsetof(GFxFontCache, unk90) == 0x90, "unk90 offset");
 static_assert(offsetof(GFxFontCache, unkD20) == 0xD20, "unkD20 offset");
 static_assert(offsetof(GFxFontCache, unkD60) == 0xD60, "unkD60 offset");
 static_assert(offsetof(GFxFontCache, unkD80) == 0xD80, "unkD80 offset");
-static_assert(offsetof(GFxFontCache, unkDB0) == 0xDB0, "unkDB0 offset");
+static_assert(offsetof(GFxFontCache, unkDA8) == 0xDA8, "unkDA8 offset");
+static_assert(offsetof(GFxFontCache, unkE18) == 0xE18, "unkE18 offset");
 static_assert(offsetof(GFxFontCache, unkEB0) == 0xEB0, "unkEB0 offset");
 static_assert(sizeof(GFxFontCache) == 0xED8, "the size its deleting destructor gives");
 

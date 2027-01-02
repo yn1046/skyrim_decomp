@@ -15,18 +15,19 @@
 // Unk01, Unk02, Unk03, Unk04, Unk05, Unk06, Unk07, Unk08, Unk09, Unk0A, Unk0B, Unk0C, Unk0D, Unk0E, Unk0F, Unk10, Unk11, Unk12: GUESS(low)
 // Unk3B, Unk3C, Unk3D, Unk3E, Unk3F, Unk40, Unk41, Unk42, Unk43, Unk44, Unk45, Unk46, Unk47, Unk48, Unk49, Unk4A, Unk4B, Unk4C, Unk4D, Unk4E, Unk4F, Unk50, Unk51, Unk52, Unk53, Unk54, Unk55, Unk56, Unk57, Unk58, Unk59, Unk5A, Unk5B, Unk5C, Unk5D, Unk5E, Unk5F, Unk60, Unk62, Unk63, Unk64, Unk65, Unk66, Unk67, Unk68, Unk69, Unk6A, Unk6B, Unk6C, Unk6D, Unk6E, Unk6F, Unk71, Unk72, Unk73, Unk74, Unk75, Unk76, Unk77, Unk78, Unk79, Unk7A, Unk7B, Unk7C, Unk7D, Unk7E, Unk80: GUESS(low)
 // kBipedSlotCount, kFaceGenHeadBit, kBit13, HasFlagBit13, AsActor, RefPointer198db0, QueueHead, GetPriority, Function219e20, Function724660, IncRef, DecRef, a_ptr, a_rhs, a_size, a_ref, a_arg2, a_priority, a_parent, a_flags, a_handle, a_biped: GUESS(low)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14124b860.cpp:63 resembles BSTSmartPointer::BSTSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14124dd50.cpp:65 resembles BSTSmartPointer::BSTSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14070f300.cpp:76 resembles BSTSmartPointer::~BSTSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14074c540.cpp:53 resembles BSTSmartPointer::operator= (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1405416b0.cpp:34 resembles BSTSmartPointer::Release (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1405b8af0.cpp:29 resembles BipedAnim::operatornew (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140400000_c_f4.cpp:520 resembles AsActor (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1409d40d0.cpp:126 resembles QueuedFile::operatornew (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14124b860.cpp:63
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14124dd50.cpp:65
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14070f300.cpp:76
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14074c540.cpp:53
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1405416b0.cpp:34
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1405b8af0.cpp:29
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140400000_c_f4.cpp:520
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1409d40d0.cpp:126
 // item, addon, part, skinTexture, partClone, weaponManager, preDestroyed, updateTargetTimer, criticalStage, skillBoosts, RACE_DATA::height, RACE_DATA::weight: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RACE_DATA::unk0E, TESObjectREFR::unk90, unk9C, unkF4, BIPOBJECT::unk28, unk68: GUESS(low)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140780000_0_f5_mbsscraparray-bstarray-nipoint3copy-nipoint3math-nipoint3ops-nipoint3.cpp:84 resembles BSTSmartPointer::operator= (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// kBipedContext, kHeadContext: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140780000_0_f5_mbsscraparray-bstarray-nipoint3copy-nipoint3math-nipoint3ops-nipoint3.cpp:84
+// kBipedContext, kHeadContext, remaining: GUESS(low)
+// The sibling sources above resemble these bodies: BSTSmartPointer::BSTSmartPointer (f4g_14124b860.cpp:63), BSTSmartPointer::BSTSmartPointer (f4g_14124dd50.cpp:65), BSTSmartPointer::~BSTSmartPointer (f4g_14070f300.cpp:76), BSTSmartPointer::operator= (f4g_14074c540.cpp:53), BSTSmartPointer::Release (f4g_1405416b0.cpp:34), BipedAnim::operatornew (f4g_1405b8af0.cpp:29), AsActor (f4blk_140400000_c_f4.cpp:520), QueuedFile::operatornew (f4g_1409d40d0.cpp:126), BSTSmartPointer::operator= (f4blk_140780000_0_f5_mbsscraparray-bstarray-nipoint3copy-nipoint3math-nipoint3ops-nipoint3.cpp:84); nothing was adapted from them (CC0-1.0).
 #pragma once
 
 #include <cstddef>
@@ -45,6 +46,9 @@ class NiNode;
 class TESObjectREFR;
 
 using ObjectRefHandle = BSPointerHandle<TESObjectREFR>;
+
+// The allocation context that queued heads are made in.
+constexpr std::uint32_t kHeadContext = 0x53;
 
 // A pointer that holds one reference of an object that counts its own.
 template <class T>
@@ -399,7 +403,8 @@ public:
     std::uint32_t DecRef()
     {
         // volatile: the interlocked intrinsic takes a volatile long pointer
-        return static_cast<std::uint32_t>(_InterlockedDecrement(reinterpret_cast<volatile long*>(&refCount)));
+        const long remaining = _InterlockedDecrement(reinterpret_cast<volatile long*>(&refCount));
+        return static_cast<std::uint32_t>(remaining);
     }
 
     std::uint32_t refCount;  // 08

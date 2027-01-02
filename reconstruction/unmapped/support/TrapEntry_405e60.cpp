@@ -4,13 +4,14 @@
 // Adapted bodies: none
 // 0x405e60 TrapEntry::Func2_1403A6560
 #include "TrapEntry_405e60.h"
+#include "TrapTargetEntry_4060e0.h"
 
-// Notify each linked trap node in order, saving the next link before each virtual call.
+// Notify each target of the trap in order, saving the next link before each virtual call.
 void TrapEntry::Func2_1403A6560(void* a_arg)
 {
-    TrapNode405e60* node = head;
+    TrapTargetEntry* node = head;
     while (node) {
-        TrapNode405e60* next = node->next;
+        TrapTargetEntry* next = node->next;
         node->OnNotify(this, a_arg);
         node = next;
     }
