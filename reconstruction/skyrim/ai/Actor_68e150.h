@@ -6,6 +6,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1404f0000_a_f4.cpp:308 (TOPIC_INFO_RESULT_SCRIPT, DialogueItem::RunResult and AIProcess::ClearLipAnim, declarations; names only)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140580000_d_f4.cpp:398 (ACTOR_ACTION_TYPE and BGSScene::EvaluateProgressionFlag, declarations; names only)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1404e0000_5_o2.cpp:661 resembles BSString::c_str (read after drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h (the iterator of an array, by way of the merged bscore/ErasableArray984de0.h; the file itself was not used)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/speedtree/lightingengine_ob1_variant.cpp:246 resembles SubtitleArray::Iterator::operator-> (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140604520.cpp:43 resembles SubtitleArray::Iterator::operator++ (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140000000_7_o2.cpp:1460 resembles TESObjectREFR::IsActor (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
@@ -276,7 +277,7 @@ static_assert(sizeof(SubtitleArray) == 0x18, "SubtitleArray size");
 class SubtitleManager
 {
 public:
-    // The HUD empties its line for a message of this kind.
+    // guess: the kind of message that empties the line.
     static constexpr std::uint32_t kClearText = 6;
 
     static SubtitleManager* GetSingleton();

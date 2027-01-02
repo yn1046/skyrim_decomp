@@ -22,7 +22,7 @@ constexpr std::uint32_t kFlyState5 = 5;
 
 // Fills in a request for a path from where the actor stands to a place: where it ends, what it keeps away from and
 // what the search has to know about the actor. Without a radius of its own the goal gets the default one, and without
-// that the fallback, which is the largest float in the image.
+// that a fallback.
 void ActorMover::BuildRequest(Actor* a_actor, const BSTSmartPointer<BSPathingRequest>& a_request, const BSPathingLocation& a_destination, float a_goalRadius, BSPathingAvoidNodeArray* a_avoidNodes)
 {
     a_request->start.location = g_pathing31df208->BuildFollowPath(a_actor);
