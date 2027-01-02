@@ -42,7 +42,7 @@ public:
         return state == STATE_LOADED || state == STATE_READY;
     }
     unsigned char unk00[12];
-    // volatile: guess: a load state shared with the resource loader; the cited sibling file declares it so, and the target reloads the entry pointer after this test
+    // volatile: guess: a load state shared with the resource loader; the cited sibling file declares it so
     volatile unsigned uiFlags;
     unsigned char unk10[0x18];
     T* pData;

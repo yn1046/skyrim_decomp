@@ -155,8 +155,7 @@ public:
     ~TESRegionDataList();  // compared: 0x250e80
 
     // Counts the entries, as the merged Obj251570::CountNonNull does.
-    // noexcept: the exception data of 0x250e80 has no entry for the call
-    std::uint32_t Count() const noexcept;  // callee at 0x251570
+    std::uint32_t Count() const;  // callee at 0x251570
 
     TESRegionData* Find(RegionDataType a_type);  // separate copy at 0x251400, matched in TESRegionDataList_251400
 

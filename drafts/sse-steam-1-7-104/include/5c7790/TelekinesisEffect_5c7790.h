@@ -13,8 +13,8 @@
 
 #include <intrin.h>
 
-#include "skyrim_shared/actors/PlayerCharacter_741580.h"
-#include "skyrim_shared/refs/HandleManager18ff80.h"
+#include "PlayerCharacter_741580.h"
+#include "../../../../reconstruction/skyrim_shared/refs/HandleManager18ff80.h"
 
 struct hkVector4
 {
