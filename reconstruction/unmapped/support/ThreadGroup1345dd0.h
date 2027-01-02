@@ -94,7 +94,7 @@ struct ThreadStarter1345dd0
     {
     }
 
-    // Starts a_count threads and returns what it keeps of them; null when the pool has fewer elements.
+    // Starts a_count threads and returns what it keeps of them; null without a pool or when the pool has fewer elements.
     StartedThread1345dd0* Start(std::size_t a_count);  // compared: 0x1347f50
 
     ThreadFunction1345dd0 run;         // 00

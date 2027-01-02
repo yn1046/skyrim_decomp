@@ -1,6 +1,7 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; through the included headers: community headers, CrashLogger PDB names and the public Fallout 4 sibling decompilation).
 // Code origin: original, from the pinned image listing; the shared types come from the included merged headers.
 // SPDX-License-Identifier: CC0-1.0
+// Obj5ec450, Obj5ec450::Function5ec450, INIPrefSettingCollection::GetSubKey, SettingT::data, u: from the included headers, labelled there
 // SessionText_12531b0, GetText, a_text, FixedText_12531b0, FixedText_1291880, Set, Format, c_str, SettingT, INIPrefSettingCollection, SavePreferences_665c30, GetPreferences_665c30, Guid13db6e0, CoCreateGuid, BSWin32SystemUtility, GetProcessUtility: from the included headers, labelled there
 // first, second, third, fourth, JoinBytes, a_bytes: GUESS(low)
 // g_guidWord20d5060, g_guidWord20d5078, g_guidWord20d5090, g_guidWord20d50a8, g_savedFormat1ad3450, g_savedName1ad3440, g_loadedFormat1ad34a0: GUESS(low)

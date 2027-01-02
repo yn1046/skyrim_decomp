@@ -34,7 +34,7 @@ struct FixedText_12531b0 : FixedText_1291880
 };
 static_assert(sizeof(FixedText_12531b0) == 0x38, "FixedText_12531b0 size");
 
-// guess: keeps the identifier of the session. The merged State_1291880 has more of its members and names the callee Rebuild_1291880.
+// guess: keeps the identifier of the session. The merged State_1291880 has more of its members and names the callee Rebuild_12915e0.
 class SessionText_12531b0
 {
 public:

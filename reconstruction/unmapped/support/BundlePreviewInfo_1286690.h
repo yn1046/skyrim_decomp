@@ -2,6 +2,7 @@
 // Code origin: original, written from the pinned image listing; the class is declared in the merged BNETRequester_5f9d00.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSPlatform::Vccs::BundlePreviewInfo, StdElement1287910: from the included header, labelled there; the constructor is declared there too
+// BSStringT_5f8e60, _data, _size, _capacity, Set, c_str: from the headers that BNETRequester_5f9d00.h includes, labelled there
 // a_other: GUESS(low)
 // std::vector<>::_Emplace_reallocate, std::string::assign: the C++ standard library
 #pragma once
