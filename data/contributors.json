@@ -637,8 +637,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 123,
-      "matched_bytes": 39480
+      "verified_matches": 135,
+      "matched_bytes": 43936
     },
     "yn1046": {
       "handle": "yn1046",
@@ -646,8 +646,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 417,
-      "matched_bytes": 111636
+      "verified_matches": 418,
+      "matched_bytes": 112610
     }
   }
 }
