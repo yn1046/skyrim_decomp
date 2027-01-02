@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1486230",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "three forms of the copy",
+        "member and free helpers, loops of the search",
+        "types of the sizes"
+      ],
+      "still_differs": "two registers are exchanged and the count is cleared before the test of the end",
+      "suspected_cause": "the search is a helper that returns the end",
+      "best_similarity": 73.29,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

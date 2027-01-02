@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa6cb50",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a free helper in the destructor",
+        "the loop in helpers",
+        "other counts and appends"
+      ],
+      "still_differs": "which values are kept in registers over the loop of the file names",
+      "suspected_cause": "the body of the formatting function is visible in the original",
+      "best_similarity": 57.41,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

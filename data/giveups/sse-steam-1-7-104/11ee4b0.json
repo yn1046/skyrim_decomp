@@ -18,6 +18,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a loop counter shared by the first two loops, which settles two of eight instructions",
+        "free and member forms of the search and of the removal",
+        "orders of the declarations and forms of the third loop"
+      ],
+      "still_differs": "six instructions: the search for each corner in the second loop keeps its index and its list in other registers",
+      "suspected_cause": "something outside the search: without the third loop or the release the registers agree",
+      "best_similarity": 97.38,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1488da0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "one first draft"
+      ],
+      "still_differs": "the operations of a small array of smart pointers are expanded in the original",
+      "suspected_cause": "the array class with room for one element",
+      "best_similarity": 20.36,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
