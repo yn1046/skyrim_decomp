@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
-// Function1291880, State_1291880, FixedText_1291880,  buffer, data, length, capacity, kCapacity, Set, a_text, a_count, needed, size, a_state, a_output, a_lock, text, ready, unk39, lock, LockGuard_1291880, EnterLock_1291880, LeaveLock_1291880, CopyText_10c240, Rebuild_12915e0, g_emptyText_1291880: GUESS(low)
+// Function1291880, State_1291880, FixedText_1291880,  buffer, data, length, capacity, kCapacity, Set, Format, a_format, a_text, a_count, needed, size, a_state, a_output, a_lock, text, ready, unk39, lock, LockGuard_1291880, EnterLock_1291880, LeaveLock_1291880, CopyText_10c240, Rebuild_12915e0, g_emptyText_1291880: GUESS(low)
 // a_capacity, a_destination, a_source: GUESS(low) STANDIN; placeholder names
 // clearGuard, guard, refreshGuard: GUESS(low)
 #pragma once
@@ -43,6 +43,9 @@ struct FixedText_1291880
             length = a_count;
         }
     }
+
+    // Formats into the string. Returns the length of the uncut text, or -1 when the formatting fails.
+    int Format(const char* a_format, ...);  // callee at 0x1291c00, declared only
 
     char          buffer[kCapacity];  // 00
     char*         data;               // 28
