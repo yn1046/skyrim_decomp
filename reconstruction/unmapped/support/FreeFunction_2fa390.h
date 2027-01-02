@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
+// Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Function2fa390, NiPoint3_2fa390, NiMatrix3_2fa390, NiTransform_2fa390, hkVector4_2fa390, hkRotation_2fa390, hkTransform_2fa390, ToHavok_2fa390, kHavokScale_2fa390, a_transform, a_matrix, a_point, a_lane, a_other: GUESS(low) STANDIN
