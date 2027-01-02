@@ -5,7 +5,7 @@
 // 0x1ee0e0 TESModelTextureSwap::SwapTexturesRecurse
 // Adapted bodies: SwapTexturesRecurse, from the cited sibling file (CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesmodeltextureswap.cpp:85
-// IsTextured, a_property, node, child, childCount, swap, geomIndex, property, textureSet, material, i: GUESS(low)
+// IsTextured, a_property, node, child, childCount, swap, property, textureSet, material, i: GUESS(low)
 #include "TESModelTextureSwap_1ee0e0.h"
 
 // Whether the textures of a property can be exchanged: it has to be exactly one for lighting or for grass.
@@ -16,27 +16,27 @@ inline bool IsTextured(const BSShaderProperty* a_property)
 
 // Gives the geometries at and below an object the texture sets that the map has for them, and takes the used ones out of
 // the map. The geometries are numbered in the order of the walk. Returns true once the map is empty, which ends the walk.
-bool TESModelTextureSwap::SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, std::uint32_t& aiGeomIndex)
+bool TESModelTextureSwap::SwapTexturesRecurse(NiAVObject* a_object, BSMapBase<int, TEX_SWAP*>* a_swapMap, std::uint32_t& a_geometryIndex)
 {
-    if (ap3D) {
-        NiNode* node = ap3D->AsNode();
+    if (a_object) {
+        NiNode* node = a_object->AsNode();
         if (node) {
             const std::uint32_t childCount = node->children._freeIdx;
             for (std::uint32_t i = 0; i < childCount; ++i) {
                 NiAVObject* child = node->ChildAt(i);
-                if (child && SwapTexturesRecurse(child, apSwapMap, aiGeomIndex)) {
+                if (child && SwapTexturesRecurse(child, a_swapMap, a_geometryIndex)) {
                     return true;
                 }
             }
-        } else if (ap3D->AsGeometry()) {
+        } else if (a_object->AsGeometry()) {
             TEX_SWAP* swap = nullptr;
-            if (apSwapMap->GetAt(aiGeomIndex, swap) && swap) {
+            if (a_swapMap->GetAt(a_geometryIndex, swap) && swap) {
                 if (swap->textureSet == BGSTextureSet::GetEmptyTextureSet()) {
                     // the empty set stands for a part that is not to be seen
-                    ap3D->SetAppCulled(true);
+                    a_object->SetAppCulled(true);
                 } else {
                     BSLightingShaderProperty* property =
-                        static_cast<BSLightingShaderProperty*>(ShaderPropertyOf(static_cast<BSGeometry*>(ap3D)));
+                        static_cast<BSLightingShaderProperty*>(ShaderPropertyOf(static_cast<BSGeometry*>(a_object)));
                     if (IsTextured(property)) {
                         BSTextureSet* textureSet = swap->textureSet->ToShaderTextureSet();
                         // A material with a zero here is probably shared, so the property gets a copy of its own first.
@@ -47,16 +47,16 @@ bool TESModelTextureSwap::SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, T
                         material->textureSet = textureSet;
                         material->ClearTextures();
                         property->OnLoadTextureSet(0);
-                        property->ValidateGeometryFlags(ap3D->AsGeometry());
-                        property->InitializeShader(ap3D->AsGeometry());
+                        property->ValidateGeometryFlags(a_object->AsGeometry());
+                        property->InitializeShader(a_object->AsGeometry());
                     }
                 }
-                apSwapMap->RemoveAt(aiGeomIndex);
-                if (apSwapMap->GetCount() == 0) {
+                a_swapMap->RemoveAt(a_geometryIndex);
+                if (a_swapMap->GetCount() == 0) {
                     return true;
                 }
             }
-            ++aiGeomIndex;
+            ++a_geometryIndex;
         }
     }
     return false;

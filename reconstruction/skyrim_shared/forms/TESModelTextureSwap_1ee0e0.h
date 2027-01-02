@@ -3,11 +3,12 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesmodeltextureswap.cpp:85
 // TESModelTextureSwap, SwapTexturesRecurse: SYMBOLS(fnv-x360-pdb); read through the cited sibling file
-// ap3D, apSwapMap, aiGeomIndex: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
-// BGSTextureSet, ToShaderTextureSet: CRASHLOGGER_PDB(59818@2026.10.24)
+// a_object, a_swapMap, a_geometryIndex: GUESS(low)
+// BGSTextureSet: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); a partial view
+// ToShaderTextureSet: CRASHLOGGER_PDB(59818@2026.10.24)
 // TEX_SWAP: EXE_RTTI; partial view
 // TEX_SWAP::textureSet, TEX_SWAP::index3D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); members of AlternateTexture there
-// BSShaderMaterial, BSLightingShaderMaterialBase, BSLightingShaderMaterialBase::textureSet, BSTextureSet, unk30, unk34, GetFeature, GetType, OnLoadTextureSet, ClearTextures, NiRTTI_BSGrassShaderProperty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, the later virtual functions are not declared
+// BSShaderMaterial, BSLightingShaderMaterialBase, BSLightingShaderMaterialBase::textureSet, BSTextureSet, unk30, unk34, GetFeature, GetType, OnLoadTextureSet, ClearTextures, NiRTTI_BSGrassShaderProperty: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, the later virtual functions are not declared
 // Create, CopyMembers, DoIsCopy, ComputeCRC32, GetDefault, a_other, a_arg1, a_textureSet: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetEmptyTextureSet: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // unk08, unk38: GUESS(low)
@@ -75,7 +76,7 @@ static_assert(offsetof(BSLightingShaderMaterialBase, textureSet) == 0x78, "BSLig
 class TESModelTextureSwap
 {
 public:
-    // guess: the counter is unsigned, although the sibling has a signed one. The key of the map is signed, and the original looks
-    // up a converted copy of the counter; a counter of the key's own type would be passed on as it is.
-    static bool SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, std::uint32_t& aiGeomIndex);  // compared: 0x1ee0e0
+    // guess: the counter is unsigned, like index3D of the alternate textures in the community header. The sibling has a signed one,
+    // which was tried here and does not match.
+    static bool SwapTexturesRecurse(NiAVObject* a_object, BSMapBase<int, TEX_SWAP*>* a_swapMap, std::uint32_t& a_geometryIndex);  // compared: 0x1ee0e0
 };
