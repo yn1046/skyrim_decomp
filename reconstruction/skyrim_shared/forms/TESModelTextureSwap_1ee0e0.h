@@ -1,8 +1,8 @@
-// Source exposure: mixed (the public New Vegas decompilation fnv_decomp; CrashLogger PDB names; community headers; merged headers of this repository; type names in the image; the pinned image listing).
+// Source exposure: mixed (the public New Vegas decompilation fnv_decomp; the New Vegas Xbox 360 symbol file fnv-x360-pdb, through names in fnv_decomp; CrashLogger PDB names; community headers; merged headers of this repository; type names in the image; the pinned image listing).
 // Code origin: the walk follows the cited sibling function; declarations follow the community headers and the included merged headers.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesmodeltextureswap.cpp:85
-// TESModelTextureSwap, SwapTexturesRecurse, ap3D, apSwapMap, aiGeomIndex: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// TESModelTextureSwap, SwapTexturesRecurse, ap3D, apSwapMap, aiGeomIndex: SYMBOLS(fnv-x360-pdb)
 // BGSTextureSet, ToShaderTextureSet: CRASHLOGGER_PDB(59818@2026.10.24)
 // TEX_SWAP: EXE_RTTI; partial view
 // TEX_SWAP::textureSet, TEX_SWAP::index3D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); members of AlternateTexture there
@@ -11,6 +11,7 @@
 // GetEmptyTextureSet: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // unk08, unk38: GUESS(low)
 // BSMapBase, NiRTTI_BSLightingShaderProperty, NiAVObject, NiNode, NiObject, NiPointer, BSGeometry, BSShaderProperty, BSLightingShaderProperty: from the included headers, labelled there
+// The views of the shader materials are partial: the merged headers that declare them bring their own NiRefObject, NiPointer and NiColor.
 #pragma once
 
 #include "bscore/BSScrapMap_1edcb0.h"

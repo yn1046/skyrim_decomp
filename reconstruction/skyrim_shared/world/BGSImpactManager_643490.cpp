@@ -41,7 +41,7 @@ void BGSImpactManager::KnockAreaEffect(TESObjectREFR* apRefObject, float afMagni
             ApplyActorKnockEffect(actor.get(), sourceLocation, afMagnitude, radiusSquared);
         }
     }
-    // the lists do not hold the player
+    // the player is handled apart, so the list presumably leaves the player out
     PlayerCharacter* player = g_player3230778;
     if (player && apRefObject != player) {
         ApplyActorKnockEffect(player, sourceLocation, afMagnitude, radiusSquared);

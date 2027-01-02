@@ -1,13 +1,16 @@
-// Source exposure: mixed (the public New Vegas decompilation fnv_decomp; CrashLogger PDB names; community headers; merged headers of this repository; type names in the image; the pinned image listing).
+// Source exposure: mixed (the public New Vegas decompilation fnv_decomp; the New Vegas Xbox 360 symbol file fnv-x360-pdb, through names in fnv_decomp; CrashLogger PDB names; community headers; merged headers of this repository; type names in the image; the pinned image listing).
 // Code origin: declarations follow the cited sibling file and the community headers; offsets come from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/bgstextureusemap.cpp:599
-// BGSTextureUseMap, CollectTexUseDataRecursive, ap3D, abCheckActors: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/modelloader.cpp:2113
+// BGSTextureUseMap, CollectTexUseDataRecursive, ap3D, abCheckActors: SYMBOLS(fnv-x360-pdb)
 // BGSTextureUseMap::TextureUse: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR, TESBoundObject, objectReference, ObjectRefHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
+// The merged view of TESObjectREFR cannot be included here: it brings its own NiPoint3 and NiMatrix3.
 // kLeveledNPC: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); FormType::LeveledNPC there
-// CreateRefHandle, GetBaseObject, IsMarker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Slot3B, Slot3C, Slot3D, Slot3E, Slot3F, Slot40, Slot41, HandleOf, a_ref, g_invalidHandle219e55c, g_leftOut21a3ec8, g_currentRef21a3f50, defaultUser, useMap, user, a_useMap, a_user, unk30: GUESS(low)
+// TESObjectREFR::IsMarker: SYMBOLS(fnv-x360-pdb); the second cited sibling file has the member with the same test
+// CreateRefHandle, GetBaseObject, TESBoundObject::IsMarker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Slot3B, Slot3C, Slot3D, Slot3E, Slot3F, Slot40, Slot41, HandleValueOf, a_ref, g_invalidHandle219e55c, g_leftOut21a3ec8, g_currentRef21a3f50, defaultUser, useMap, user, a_useMap, a_user, unk30: GUESS(low)
 // BSHandleRefObject, BSMapBase, BSPointerHandle, BSUntypedPointerHandle, BSShaderProperty, NiAVObject, NiNode, NiPointer, NiSourceTexture, TESForm: from the included headers, labelled there
 #pragma once
 
@@ -54,9 +57,9 @@ static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "TESObjectREFR::
 
 extern const ObjectRefHandle g_invalidHandle219e55c;  // data at 0x219e55c; the handle that names nothing
 
-// The value of a reference's handle, or that of the empty handle without a reference. It passes on the number and not the
-// handle, as the original does: it reads the number through the result of the call.
-inline std::uint32_t HandleOf(TESObjectREFR* a_ref)
+// The value of a reference's handle, or that of the empty handle without a reference. One is a new handle and the other a
+// constant, so what they have in common is the number.
+inline std::uint32_t HandleValueOf(TESObjectREFR* a_ref)
 {
     return a_ref ? a_ref->CreateRefHandle().value : g_invalidHandle219e55c.value;
 }

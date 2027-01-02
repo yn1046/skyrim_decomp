@@ -22,7 +22,7 @@ void BGSTextureUseMap::CollectTexUseDataRecursive(NiAVObject* ap3D, bool abCheck
             if (node->AsFadeNode()) {
                 NiPointer<TESObjectREFR> ref(node->userData);
                 ObjectRefHandle handle;
-                handle.value = HandleOf(ref.get());
+                handle.value = HandleValueOf(ref.get());
                 BSMapBase<ObjectRefHandle, bool>* leftOutRefs = g_leftOut21a3ec8;
                 if (leftOutRefs) {
                     leftOutRefs->GetAt(handle, leftOut);
