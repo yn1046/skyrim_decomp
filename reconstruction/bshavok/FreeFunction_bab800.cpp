@@ -7,7 +7,7 @@
 // Adapted bodies: GetW, from the merged bshavok/ConvexHullView_10f3d30.h
 // SetCross, GetW, SetW, Scaled, Dot4, SetTurn, a_result, a_vector, a_value, a_factor, a_left, a_right, a_from, a_to, forward, backward, spread, result, product, pairs, turn: GUESS(low)
 // data, previous, next, link: GUESS(low)
-#include "include/bab800/FreeFunction_bab800.h"
+#include "FreeFunction_bab800.h"
 
 // The cross product of the first three lanes, from the lanes in the orders yzx (0xC9) and zxy (0xD2).
 inline void SetCross(hkVector4& a_result, const hkVector4& a_left, const hkVector4& a_right)
