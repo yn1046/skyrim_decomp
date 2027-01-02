@@ -27,6 +27,7 @@ template <int IndexBits, int AgeBits>
 class BSUntypedPointerHandle
 {
 public:
+    // The community headers declare these members as well. With them a handle is returned through memory, as 0x2f60c0 does.
     BSUntypedPointerHandle() : value(0) {}
     BSUntypedPointerHandle(const BSUntypedPointerHandle& a_other) : value(a_other.value) {}
     ~BSUntypedPointerHandle() {}
