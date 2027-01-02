@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15707f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "every split of the bound's transform into steps",
+        "scale as a value, a reference, a parameter",
+        "vector operators by value and by reference, with and without their own copy members",
+        "the radius before, between and after the centre",
+        "fast floating point and the plain recipe"
+      ],
+      "still_differs": "the original works out the radius after the centre is stored; the best of our versions has the same size but does the two in another order",
+      "suspected_cause": "the shape of the shared vector operators behind the bound's transform",
+      "best_similarity": 55.91,
+      "similarity_basis": "matching bytes of the last compare",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15707f0.cpp"
+      }
+    }
+  ]
+}

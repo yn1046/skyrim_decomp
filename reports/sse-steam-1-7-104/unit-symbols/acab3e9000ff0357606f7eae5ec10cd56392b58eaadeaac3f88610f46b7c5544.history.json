@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/acab3e9000ff0357606f7eae5ec10cd56392b58eaadeaac3f88610f46b7c5544.json",
+  "versions": [
+    {
+      "sha256": "acab3e9000ff0357606f7eae5ec10cd56392b58eaadeaac3f88610f46b7c5544",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function11d7440@@YAXPEAUPathData_11d7440@@PEAUReader_11d7440@@@Z",
+        "?SetSize@?$BSTArray@UVirtualNode_11d7440@@V?$BSTSmallArrayHeapAllocator@$0HA@@@@@QEAA_NI@Z",
+        "?Read@VirtualNode_11d7440@@QEAAXPEAUReader_11d7440@@@Z",
+        "?SetSize@?$BSTArray@UPathNode_11d7440@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "?Read@PathNode_11d7440@@QEAAXPEAUReader_11d7440@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1PathNode_11d7440@@QEAA@XZ",
+        "?Allocate@ScrapAlloc_11d7440@@QEAA_NII@Z",
+        "?Reallocate@ScrapAlloc_11d7440@@QEAA_NIIIII@Z",
+        "??0PathNode_11d7440@@QEAA@XZ",
+        "?Deallocate@ScrapAlloc_11d7440@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "??1ScrapPathArray_11d7440@@QEAA@XZ",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

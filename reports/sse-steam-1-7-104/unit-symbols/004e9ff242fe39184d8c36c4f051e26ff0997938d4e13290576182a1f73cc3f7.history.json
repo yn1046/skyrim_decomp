@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/004e9ff242fe39184d8c36c4f051e26ff0997938d4e13290576182a1f73cc3f7.json",
+  "versions": [
+    {
+      "sha256": "004e9ff242fe39184d8c36c4f051e26ff0997938d4e13290576182a1f73cc3f7",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__real@4034000000000000",
+        "__real@41a00000",
+        "__real@3fe0000000000000",
+        "__GSHandlerCheck",
+        "?Functiond9cd90@@YA_NPEAVEditTextCharacter_d9cd90@@W4StandardMember_d9cd90@@AEBVScriptValue_d9cd90@@_N@Z",
+        "__security_cookie",
+        "?ToNumber@ScriptValue_d9cd90@@QEBANPEAVScriptEnvironment_d9cd90@@@Z",
+        "?Transform@Matrix_d9cd90@@QEBAXPEAUPoint_d9cd90@@AEBU2@@Z",
+        "?GetViewRect@TextView_d9cd90@@QEAAAEBURect_d9cd90@@XZ",
+        "?TransformByInverse@Matrix_d9cd90@@QEBAXPEAUPoint_d9cd90@@AEBU2@@Z",
+        "?SetBaseMember@EditTextCharacter_d9cd90@@QEAA_NW4StandardMember_d9cd90@@AEBVScriptValue_d9cd90@@_N@Z",
+        "??1ScriptValue_d9cd90@@QEAA@XZ",
+        "?SetViewRect@TextView_d9cd90@@QEAAXAEBURect_d9cd90@@I@Z",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

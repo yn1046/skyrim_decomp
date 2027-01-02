@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c4bddc79746063607fb1b21f935ac8026cd6ab498d7ac7144a74ac2b651c5f32.json",
+  "versions": [
+    {
+      "sha256": "c4bddc79746063607fb1b21f935ac8026cd6ab498d7ac7144a74ac2b651c5f32",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__CxxFrameHandler3",
+        "?Function97c4b0@@YAXPEAVSkyMenu_97c4b0@@@Z",
+        "?Clone@NiObject@@QEAAPEAV1@XZ",
+        "?g_skyPosition331c458@@3UNiPoint3@@B",
+        "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager_97c4b0@@EA",
+        "?AttachChild@UI3DSceneManager_97c4b0@@QEAAXPEAVNiAVObject@@H@Z",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z",
+        "?Function97bd30@SkyMenu_97c4b0@@QEAAXXZ",
+        "?g_starNameFormat_1980698@@3QBDB",
+        "?BSsprintf_97c4b0@@YAHPEAD_KPEBDZZ",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?SetMaterial@BSShaderProperty@@QEAAXPEAVBSShaderMaterial@@_N@Z",
+        "?g_sequenceName32589f8@@3VBSFixedString@@B",
+        "??0SequenceKey_97c4b0@@QEAA@AEBVBSFixedString@@@Z",
+        "?GetCRC32_97c4b0@@YAXAEAIPEBX@Z",
+        "?g_sequenceWeight1b5be28@@3MB",
+        "?Activate@NiControllerSequence@@QEAA_NE_NMMPEAV1@0@Z",
+        "?g_sequenceName3258a00@@3VBSFixedString@@B",
+        "?g_sequenceName3258a08@@3VBSFixedString@@B",
+        "?g_effectName3258a10@@3VBSFixedString@@B",
+        "?PlayEffect_97c4b0@@YAPEAVImageSpaceEffect_97c4b0@@AEBVBSFixedString@@@Z",
+        "?AddEffect@UI3DSceneManager_97c4b0@@QEAAXAEBV?$NiPointer@VImageSpaceEffect_97c4b0@@@@@Z",
+        "?g_modelPath20bb928@@3PEBDEB",
+        "?Demand_97c4b0@@YAIPEBDAEAV?$NiPointer@VNiNode@@@@AEBUModelArgs_97c4b0@@@Z",
+        "?g_modelScale20adb80@@3MA",
+        "?g_modelPath20bb930@@3PEBDEB",
+        "?FinishTransition_97c4b0@@YAXXZ",
+        "??1SequenceKey_97c4b0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

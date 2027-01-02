@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6397406fcd0c42e55a6e901e25d4e4c25b3898c9d97d2210cac4f5135919fc97.json",
+  "versions": [
+    {
+      "sha256": "6397406fcd0c42e55a6e901e25d4e4c25b3898c9d97d2210cac4f5135919fc97",
+      "base": null,
+      "added": [
+        "__real@453b8000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?AddAnimatedRef@TESObjectCELL@@QEAAXV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?AddUnique@?$BSTArray@V?$BSPointerHandle@VTESObjectREFR@@@@@@QEAAIAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?Function277a80@TESBoundObject@@QEAAMXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

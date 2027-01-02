@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/586eb5301113224eb17c536c55e045522ab98d9d606dfd000f0ea6976034ce63.json",
+  "versions": [
+    {
+      "sha256": "586eb5301113224eb17c536c55e045522ab98d9d606dfd000f0ea6976034ce63",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@3727c5ac",
+        "__real@358637bd",
+        "__real@3f000000",
+        "?Function152f7e0@@YA_NPEAUFlareEffect_152f7e0@@PEBVCamera_152f7e0@@PEBULight_152f7e0@@@Z",
+        "?g_sunLensFlare_152f7e0@@3PEAULensFlare_152f7e0@@EA",
+        "?g_shadowSceneNode_152f7e0@@3PEAUSceneNode_152f7e0@@EA",
+        "?g_sunDirection_152f7e0@@3UPoint_152f7e0@@A",
+        "?g_sunIntensity_152f7e0@@3MA",
+        "?g_flareIntensity_152f7e0@@3MA",
+        "?g_white_152f7e0@@3UColor_152f7e0@@B",
+        "?g_flareColor_152f7e0@@3UColor_152f7e0@@A",
+        "?WorldPtToScreenPt3@Camera_152f7e0@@QEBA_NAEBUPoint_152f7e0@@AEAM11M@Z",
+        "?g_fadeDistance_152f7e0@@3MA",
+        "?Function152b0e0@ImageSpaceShaderParam@@QEAAXHMMMM@Z",
+        "?g_screenHeight_152f7e0@@3IA",
+        "?g_screenWidth_152f7e0@@3IA",
+        "atan2f"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/503184a49a132e18f59caa455d9fb5129f84b3756e64a1bbcbf7b45973b926fb.json",
+  "versions": [
+    {
+      "sha256": "503184a49a132e18f59caa455d9fb5129f84b3756e64a1bbcbf7b45973b926fb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@2@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4HA",
+        "?$TSS1@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4HA",
+        "?$TSS2@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4HA",
+        "?$TSS3@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4HA",
+        "?$TSS4@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4HA",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?Function14ad440@@YA_NAEBVBSFixedString@@AEAV1@@Z",
+        "?noneName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4VBSFixedStringCS@@B",
+        "?stringName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4VBSFixedStringCS@@B",
+        "?intName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4VBSFixedStringCS@@B",
+        "?floatName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4VBSFixedStringCS@@B",
+        "?boolName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@3@@Z@4VBSFixedStringCS@@B",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "_Init_thread_header",
+        "?g_boolName1b24750@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FboolName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@2@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "?g_defaultName_17f95a0@@3QBDB",
+        "??__FnoneName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@2@@Z@YAXXZ",
+        "?g_stringName1b24740@@3QBDB",
+        "??__FstringName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@2@@Z@YAXXZ",
+        "?g_intName1a70130@@3QBDB",
+        "??__FintName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@2@@Z@YAXXZ",
+        "?g_floatName1b24748@@3QBDB",
+        "??__FfloatName@?1??Func1@VMTypeResolveFunctor@BSScript@@UEAA_NAEBVBSFixedString@@AEAVTypeInfo@2@@Z@YAXXZ",
+        "_Init_thread_abort",
+        "??1BSFixedStringCS@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??$ForEach@UDistantTerrainModelPrinter@@@?$EntryTable4294b0@UDistantTerrainDatabase@@@@QEAAXAEAUDistantTerrainModelPrinter@@@Z": {
+      "rva": 5316112,
+      "size": 442
+    },
+    "?g_removedEntry20b3360@@3VTerrainChunkEntry511680@@A": {
+      "rva": 34288480,
+      "size": null
+    },
+    "?g_unnamedModelText@@3QBDB": {
+      "rva": 26089344,
+      "size": null
+    },
+    "?g_modelLineFormat@@3QBDB": {
+      "rva": 26089360,
+      "size": null
+    },
+    "?BSsprintf@@YAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?AdvanceChars@NiBinaryStream@@QEAAXPEBD@Z": {
+      "rva": 15393360,
+      "size": null
+    },
+    "?unk@Global31fd0e8@@2PEAXEA": {
+      "rva": 52416744,
+      "size": null
+    },
+    "?Function514ca0@QueuedTaskQueue51c340@@QEAAXPEAVQueuedTaskEntry51c340@@H@Z": {
+      "rva": 5328032,
+      "size": null
+    },
+    "??1?$EntryHandle4294b0@UDistantTerrainDatabase@@@@QEAA@XZ": {
+      "rva": 5318720,
+      "size": null
+    },
+    "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ": {
+      "rva": 1340400,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$ForEach@UDistantTerrainModelPrinter@@@?$EntryTable4294b0@UDistantTerrainDatabase@@@@QEAAXAEAUDistantTerrainModelPrinter@@@Z",
+        "rva": "0x511e10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_removedEntry20b3360@@3VTerrainChunkEntry511680@@A",
+        "rva": "0x20b3360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unnamedModelText@@3QBDB",
+        "rva": "0x18e1780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_modelLineFormat@@3QBDB",
+        "rva": "0x18e1790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BSsprintf@@YAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AdvanceChars@NiBinaryStream@@QEAAXPEBD@Z",
+        "rva": "0xeae250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global31fd0e8@@2PEAXEA",
+        "rva": "0x31fd0e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function514ca0@QueuedTaskQueue51c340@@QEAAXPEAVQueuedTaskEntry51c340@@H@Z",
+        "rva": "0x514ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryHandle4294b0@UDistantTerrainDatabase@@@@QEAA@XZ",
+        "rva": "0x512840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ",
+        "rva": "0x1473f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

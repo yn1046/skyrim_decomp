@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "homelab-wine": {
+      "mac-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -27,10 +27,10 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "b5274cb45fa334916bb080f72648091741218859705c45277b99a92a8ef6a834",
+        "object_sha256": "593bcc06d1eb0f824042602b2a53e69f1d4b8457b8522b29176cd334270139bb",
         "opened_equals_closure": true,
         "repository_files_opened": [
-          "reconstruction/declarations/NiRefObject.h",
+          "reconstruction/gamebryo/nimain/NiRefObject_435d30.h",
           "reconstruction/skyrim/ai/combat/AITimer.h",
           "reconstruction/skyrim/ai/combat/CombatObject.h",
           "reconstruction/skyrim/ai/combat/CombatPath_8ede90.cpp",
@@ -40,18 +40,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "3cc1c885f39aea2a20666522891f1997773544ce",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "homelab-wine",
+      "host_id": "mac-wine",
       "loader": "wine",
-      "machine": "homelab-podman",
-      "os": "linux"
+      "machine": "maintainer-mac",
+      "os": "macos"
     },
-    "head_sha": "ed0eb3867bf83f25d58dc10b72e7d34508de5427",
+    "head_sha": "4838dfa0f7b55f57547cee5ea6c870a914bb65a5",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -64,10 +64,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53140657100,
+    "run_id": 53329891256,
     "rva": "0x8ede90",
     "schema": 2,
-    "source_sha256": "e6a9044620041d91c6e97d6ad0bab81b88e91a99416c86a2d88fb475e4999cce",
+    "source_sha256": "b5378568db7147845f997ecdc266b53043d5d7c754b71ebf9b5e592302b3d197",
     "status": "pass",
     "symbols": [
       "?GetInnerRequest@CombatPath@@QEAAPEAVBSPathingRequest@@XZ"
@@ -96,14 +96,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "homelab-wine",
-      "compiled_on": "homelab-wine",
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "3552c6ba73d919dbbd0701e55e5cea28e1366e5445638cf40c069d8f3075bf52",
           "code_sections": 2,
-          "object_sha256": "b5274cb45fa334916bb080f72648091741218859705c45277b99a92a8ef6a834"
+          "object_sha256": "593bcc06d1eb0f824042602b2a53e69f1d4b8457b8522b29176cd334270139bb"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -182,7 +182,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatPath_8ede90.cpp",
-          "source_revision": "e6a9044620041d91c6e97d6ad0bab81b88e91a99416c86a2d88fb475e4999cce"
+          "source_revision": "b5378568db7147845f997ecdc266b53043d5d7c754b71ebf9b5e592302b3d197"
         },
         "symbol_map_sha256": "ee536778269522868ebce6e27bf64a8cf29de00ed209cc92687bb0163538ae36",
         "target": {
@@ -195,10 +195,10 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatPath_8ede90.cpp",
-    "digest": "e6a9044620041d91c6e97d6ad0bab81b88e91a99416c86a2d88fb475e4999cce",
+    "digest": "b5378568db7147845f997ecdc266b53043d5d7c754b71ebf9b5e592302b3d197",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
-      "reconstruction/declarations/NiRefObject.h",
+      "reconstruction/gamebryo/nimain/NiRefObject_435d30.h",
       "reconstruction/skyrim/ai/combat/AITimer.h",
       "reconstruction/skyrim/ai/combat/CombatObject.h",
       "reconstruction/skyrim/ai/combat/CombatPath_8ede90.cpp",

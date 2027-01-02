@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4384764fd0bb648211a667c6e893252c752093931095d3b392e62f9355f7769b.json",
+  "versions": [
+    {
+      "sha256": "4384764fd0bb648211a667c6e893252c752093931095d3b392e62f9355f7769b",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@c0490fdb",
+        "__real@40490fdb",
+        "__real@40c90fdb",
+        "__real@3f800000",
+        "?Function1235c30@@YAIPEAUSelector_1235c30@@AEAV?$BSScrapArray@UCandidate_1235c30@@@@@Z",
+        "?GetTransform@MoverState_1235c30@@QEAAXPEAUTransform_1235c30@@@Z",
+        "?GetPolarAngle@Point_1235c30@@QEBAMXZ",
+        "fmodf",
+        "?g_zeroPoint_1235c30@@3UPoint_1235c30@@B",
+        "?Function120f140@@YA_NMMMAEAM0@Z",
+        "?g_speedTolerance_1235c30@@3MA",
+        "?g_deviationScale_1235c30@@3MA"
+      ]
+    }
+  ]
+}

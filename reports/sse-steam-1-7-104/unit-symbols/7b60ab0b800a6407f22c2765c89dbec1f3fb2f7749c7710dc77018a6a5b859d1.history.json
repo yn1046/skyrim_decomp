@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7b60ab0b800a6407f22c2765c89dbec1f3fb2f7749c7710dc77018a6a5b859d1.json",
+  "versions": [
+    {
+      "sha256": "7b60ab0b800a6407f22c2765c89dbec1f3fb2f7749c7710dc77018a6a5b859d1",
+      "base": null,
+      "added": [
+        "?FindUniqueActorInFaction@TESDataHandler@@QEAAXEAEAUFactionMemberSearch6b83b0@@@Z",
+        "?IsInFaction@TESActorBaseData@@QEBA_NPEBVTESFaction@@@Z",
+        "?GetUniqueActor@TESNPC@@SAPEAVActor@@PEBV1@@Z"
+      ]
+    }
+  ]
+}
