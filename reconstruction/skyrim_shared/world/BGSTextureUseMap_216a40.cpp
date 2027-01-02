@@ -8,7 +8,7 @@
 // node, leftOut, setRef, ref, handle, isActor, childCount, geometry, property, visitor, i: GUESS(low)
 #include "BGSTextureUseMap_216a40.h"
 
-// Shows the textures of the geometries at and below an object to the collecting visitor, together with the reference that
+// Shows the textures of the geometries at and below an object to a TextureUse visitor, together with the reference that
 // the object belongs to. Hidden objects, markers and the references on the list of the ones to leave out are skipped; so are
 // actors, unless they are asked for.
 void BGSTextureUseMap::CollectTexUseDataRecursive(NiAVObject* ap3D, bool abCheckActors)

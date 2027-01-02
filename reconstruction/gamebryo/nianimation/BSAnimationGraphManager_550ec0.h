@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: BSAnimationGraphManager::ForEachAnimationGraph and AnimationSystemUtils::VisithkbGraphFunctor::operator() from the first sibling file below (CC0-1.0). Changes: the context number, and the functor always stops the walk.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140ec0000_e_f4.cpp:545 (the loop), :470 (the functor)
-// BSAnimationGraphManager, graphs, updateLock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// BSAnimationGraphManager, boundChannels, bumpedChannels, graphs, subManagers, updateLock, BSAnimationGraphChannel: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // ForEachAnimationGraph, arFunctor, eResult, AnimationSystemUtils::VisithkbGraphFunctor, rFunctor, aspGraph, arGraph: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// SyncAnimEventsPtr550ec0, IsSyncAnimEventFunctor550ec0, events, name, found, a_name, a_events, stored, Contains, kMemoryContext3A, unk10, unk58: GUESS(low)
+// SyncAnimEventsPtr550ec0, IsSyncAnimEventFunctor550ec0, events, name, found, a_name, a_events, stored, Contains, kMemoryContext3A, unk70: GUESS(low)
 // AutoMemContext, BSContainer, BSFixedStringCS, BShkbAnimationGraph, BSIntrusiveRefCounted, BSSpinLock, BSSpinLockGuard, BSTArray, BSTEventSink, BSTSet_550ec0, BSTSmallArray, BSTSmartPointer, ForEachResult, kContinue, kStop, Obj17b0700, ProjectDBData: from the included headers, labelled there
 #pragma once
 
@@ -23,7 +23,8 @@
 
 class BSAnimationGraphChannel;
 
-// guess: a pointer to the events of a behavior project that keep animations in step; null without project data.
+// guess: a pointer to the events of a behavior project that keep animations in step; null without project data. The bytes
+// test it once more after the choice, which a plain pointer that is tested in the functor does not give.
 class SyncAnimEventsPtr550ec0
 {
 public:
@@ -31,7 +32,7 @@ public:
 
     explicit operator bool() const { return events != nullptr; }
 
-    // Whether the project keeps an event of this name in step.
+    // Whether the project keeps an event of this name in step. The set always hands the stored name out with the answer.
     bool Contains(const BSFixedStringCS& a_name) const
     {
         BSFixedStringCS stored;
@@ -96,10 +97,12 @@ public:
         }
     }
 
-    std::uint64_t                                       unk10[6];    // 10
-    BSTSmallArray<BSTSmartPointer<BShkbAnimationGraph>> graphs;      // 40
-    std::uint64_t                                       unk58[9];    // 58
-    BSSpinLock                                          updateLock;  // A0
+    BSTArray<BSTSmartPointer<BSAnimationGraphChannel>>  boundChannels;   // 10
+    BSTArray<BSTSmartPointer<BSAnimationGraphChannel>>  bumpedChannels;  // 28
+    BSTSmallArray<BSTSmartPointer<BShkbAnimationGraph>> graphs;          // 40
+    BSTArray<BSTSmartPointer<BSAnimationGraphManager>>  subManagers;     // 58
+    std::uint64_t                                       unk70[6];        // 70; the variable cache
+    BSSpinLock                                          updateLock;      // A0
 };
 static_assert(offsetof(BSAnimationGraphManager, graphs) == 0x40, "BSAnimationGraphManager::graphs offset");
 static_assert(offsetof(BSAnimationGraphManager, updateLock) == 0xA0, "BSAnimationGraphManager::updateLock offset");

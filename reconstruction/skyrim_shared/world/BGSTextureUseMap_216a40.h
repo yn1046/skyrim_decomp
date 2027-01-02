@@ -60,7 +60,7 @@ inline std::uint32_t HandleOf(TESObjectREFR* a_ref)
     return a_ref ? a_ref->CreateRefHandle().value : g_invalidHandle219e55c.value;
 }
 
-// The references that the collecting leaves out.
+// The references that CollectTexUseDataRecursive leaves out.
 extern BSMapBase<ObjectRefHandle, bool>* g_leftOut21a3ec8;  // data at 0x21a3ec8
 
 // The reference whose objects are looked at.
@@ -75,7 +75,7 @@ public:
     {
     public:
         TextureUse(BGSTextureUseMap* a_useMap, TESObjectREFR* a_user) : useMap(a_useMap), user(a_user) {}
-        std::uint32_t Accept(NiSourceTexture* a_texture) override;  // 01, at 0x217820
+        std::uint32_t Accept(NiSourceTexture* a_texture) override;  // 01, at 0x217820; keeps nothing in this build, its body only returns zero
 
         BGSTextureUseMap* useMap;  // 08
         TESObjectREFR*    user;    // 10
