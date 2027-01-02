@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x437ed0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Modeled source ownership in a base, grouped the last channel with modifiers and scoped the growth adapter."
+      ],
+      "still_differs": "The constructor saves different registers and uses a different frame around the guarded channel searches.",
+      "suspected_cause": "The thread context and allocator guard lifetimes may change stack layout across both loops.",
+      "best_similarity": 38.36,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

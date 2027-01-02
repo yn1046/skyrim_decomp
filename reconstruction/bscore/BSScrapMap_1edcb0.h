@@ -1,13 +1,18 @@
-// Source exposure: mixed (the pinned image listing and its RTTI names; community declarations; CrashLogger PDB names).
-// Code origin: original reconstruction from the pinned image listing, except BSMapBase::clear, see Adapted bodies; names as labelled below.
+// Source exposure: mixed (the pinned image listing and its RTTI names; community declarations; CrashLogger PDB names; the public sibling fnv_decomp and a merged header that follows it).
+// Code origin: original reconstruction from the pinned image listing, except BSMapBase::clear and BSMapBase::RemoveAt, see Adapted bodies; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSScrapMap, BSMapBase, TEX_SWAP, TESObjectREFR, BGSImpactData, BGSTextureSet, TESGlobal, CombatBehaviorThread, BSPointerHandle, BSUntypedPointerHandle: EXE_RTTI
 // NiTMapItem, next, first, second, NiTMapBase::clear, NiTMapBase::hash_function, NiTMapBase::key_eq, NiTMapBase::assign_value, NiTMapBase::clear_value, NiTMapBase::malloc_value, NiTMapBase::free_value, NiTMapBase::_capacity, NiTMapBase::_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Adapted bodies: BSMapBase::clear, treated as adapted: shaped like NiTMapBase::clear (CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:268, MIT). Changes: the buckets keep their old heads and the size is a member of the map.
+// Adapted bodies: BSMapBase::RemoveAt, treated as adapted: the same steps as NiTMapBase::RemoveAt (the cited sibling file, CC0-1.0), which the merged bssystem/NiStream_ee3980.h follows as well. Changes: the members of this map, and the test for an empty bucket encloses the rest.
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nitmapbase.inl:92 (adapted: BSMapBase::RemoveAt; CC0-1.0)
 // ScrapHeap, a_mem: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ScrapHeap::Deallocate: CRASHLOGGER_PDB(59818@2026.10.24)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsaudio/bsaudiomanager_ob1_variant.cpp:2347 resembles BSMapBase::GetAt (found by the origin check; nothing was adapted from it; CC0-1.0)
+// RemoveAt: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// GetAt, GetCount, bucket, previous: GUESS(low); GetAt is the name of such a member in the merged headers
 // IndexBits, AgeBits, Handle, Key, T, a_key, a_lhs, a_rhs, a_value, a_mapped, item, old, i: GUESS(low)
-// BSUntypedPointerHandle::value, NiTMapBucket, head, _size, _heap: GUESS(low)
+// BSUntypedPointerHandle::value, a_other, NiTMapBucket, head, _size, _heap: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -25,6 +30,13 @@ template <int IndexBits, int AgeBits>
 class BSUntypedPointerHandle
 {
 public:
+    // A new handle names nothing and a copy names the same reference. The destructor is declared because the class has one of
+    // its own in the community headers. It clears the value there, which is left out here because
+    // the original does not do it: the value of a handle that goes away is never read again.
+    BSUntypedPointerHandle() : value(0) {}
+    BSUntypedPointerHandle(const BSUntypedPointerHandle& a_other) : value(a_other.value) {}
+    ~BSUntypedPointerHandle() {}
+
     std::uint32_t value;  // 00
 };
 
@@ -91,6 +103,56 @@ public:
         }
         _size = 0;
     }
+
+    // Gives the value that a key has; the value is left alone when the key is not in the map.
+    // The key comes by reference, unlike in RemoveAt: 0x216a40 looks up a handle, which is a class, without making a copy of it.
+    bool GetAt(const Key& a_key, T& a_value) const
+    {
+        const std::uint32_t bucket = hash_function(a_key);
+        NiTMapItem<Key, T>* item = _data[bucket].head;
+        while (item) {
+            if (key_eq(a_key, item->first)) {
+                a_value = item->second;
+                return true;
+            }
+            item = item->next;
+        }
+        return false;
+    }
+
+    // Takes a key and its value out of the map; false when the key is not in it.
+    bool RemoveAt(Key a_key)
+    {
+        const std::uint32_t bucket = hash_function(a_key);
+        NiTMapItem<Key, T>* item = _data[bucket].head;
+        if (item) {
+            // the first item hangs on the bucket, the others each on the one before
+            if (key_eq(a_key, item->first)) {
+                _data[bucket].head = item->next;
+                clear_value(item);
+                free_value(item);
+                --_size;
+                return true;
+            }
+            NiTMapItem<Key, T>* previous = item;
+            item = item->next;
+            while (item) {
+                if (key_eq(a_key, item->first)) {
+                    previous->next = item->next;
+                    clear_value(item);
+                    free_value(item);
+                    --_size;
+                    return true;
+                }
+                previous = item;
+                item = item->next;
+            }
+        }
+        return false;
+    }
+
+    // The number of keys in the map.
+    std::uint32_t GetCount() const { return _size; }
 
 protected:
     std::uint32_t         _capacity;  // 08

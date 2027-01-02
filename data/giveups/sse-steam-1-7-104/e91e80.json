@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe91e80",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Counted crossings in two 64-bin histograms using paged contours, rounded endpoints, and a quarter turn when the x total is smaller."
+      ],
+      "still_differs": "At 749/974 the histogram loops count down the remaining span rather than advancing each lower endpoint until it reaches the upper one.",
+      "suspected_cause": "The optimizer turns independent min and max bounds into a trip count. A conditional swap instead caused vectorization.",
+      "best_similarity": 76.9,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

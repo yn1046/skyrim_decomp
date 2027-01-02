@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x718980",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed package selection, retained handles, validated slot generation and tracked the player in the target list."
+      ],
+      "still_differs": "The selected handle and loop state use different registers, with unresolved calls in the fallback and timing paths.",
+      "suspected_cause": "The handle resolution and actor conversion helpers may leave different values live over selection calls.",
+      "best_similarity": 39.19,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

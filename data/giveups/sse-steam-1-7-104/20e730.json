@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x20e730",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Built a resource constructor with a pooled name, a scratch index and explicit release of retained stream references."
+      ],
+      "still_differs": "The best score included redundant name termination. Without it, stream release remains separate and resource flag updates differ.",
+      "suspected_cause": "The size of the reference decrement helper may prevent inlining at both cleanup sites.",
+      "best_similarity": 44.06,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

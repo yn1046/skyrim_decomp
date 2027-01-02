@@ -19,6 +19,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Used a real destructor with scoped allocation contexts, heap release by value and separate list and map teardown."
+      ],
+      "still_differs": "The scalar delete and the first bucket search differ, and the exception cleanup table does not match.",
+      "suspected_cause": "The null handling in the two container loops likely changes code positions within the cleanup ranges.",
+      "best_similarity": 93.85,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -19,6 +19,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a virtual Rectangle member, shared point owners and short property comparisons after extern names failed."
+      ],
+      "still_differs": "At 901/1114 the first number and rectangle share the same stack order as later edges, merging an extra assignment tail.",
+      "suspected_cause": "Different temporary lifetimes may separate the first scalar result from the next three, which share a return path.",
+      "best_similarity": 80.88,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

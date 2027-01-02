@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca15a0c3df67d31aa00616ba5171156ff5486c9bdb5ac815b6ed3edfac0df697.json",
+  "versions": [
+    {
+      "sha256": "ca15a0c3df67d31aa00616ba5171156ff5486c9bdb5ac815b6ed3edfac0df697",
+      "base": null,
+      "added": [
+        "?GetCurrentShoutLevel@PlayerCharacter@@UEAAHXZ",
+        "?g_speechRecognition32113e8@@3PEAUSpeechRecognition7580c0@@EA",
+        "?GetCurrentShoutLevel@Actor@@UEAAHXZ",
+        "?g_playerControls31a5698@@3PEAVPlayerControls@@EA",
+        "?Function7ae0c0@PlayerControls@@QEAA_NXZ",
+        "?Function6d9250@Actor@@QEAAHXZ",
+        "?GetCurrentShout@Actor@@QEAAPEAVTESShout@@XZ",
+        "?Function387df0@TESShout@@QEBAHXZ"
+      ]
+    }
+  ]
+}

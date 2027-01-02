@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a16331303aad14ef34fb32ea910466aebe49def4cec7cc4219e6b37e509915fd.json",
+  "versions": [
+    {
+      "sha256": "a16331303aad14ef34fb32ea910466aebe49def4cec7cc4219e6b37e509915fd",
+      "base": null,
+      "added": [
+        "?KeepVisible@BSTempEffectSPG@@QEAAXXZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetCell3D@TESObjectCELL@@QEBAPEAVNiNode@@XZ",
+        "?g_worldSceneGraph3230740@@3V?$NiPointer@VSceneGraph@@@@A",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z"
+      ]
+    }
+  ]
+}

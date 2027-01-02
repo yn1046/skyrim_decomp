@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdbd230",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared date and script headers, the separate leap test, the operating system clock and a distinct ordinary-year contribution."
+      ],
+      "still_differs": "At 940/1042 the multiplication by the ordinary year length runs early and the spill holds the count of four-year cycles instead of ordinary days.",
+      "suspected_cause": "Saving January as a single number reduces the frame. Repeating the expression causes the compiler to distribute the subtraction into the year delta.",
+      "best_similarity": 90.21,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

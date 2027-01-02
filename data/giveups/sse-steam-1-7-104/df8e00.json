@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdf8e00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Copied the image request, built a resource key and handled cache hits and misses. Tried GPtr adoption and scoped image creation."
+      ],
+      "still_differs": "322/1047 aligned. The key, location and handle are at different frame offsets and null allocation paths fold into the error block.",
+      "suspected_cause": "MSVC retained the heap in a register, changed the lifetimes of the owned temporaries and combined two tests after image creation.",
+      "best_similarity": 30.75,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

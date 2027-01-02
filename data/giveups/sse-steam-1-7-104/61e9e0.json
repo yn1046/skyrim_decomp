@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x61e9e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared save buffer, a signature writer, local and UTC file times and a counted preview image."
+      ],
+      "still_differs": "The player statistics load is scheduled later, and the time and image temporaries occupy different stack slots with fewer pointer stores.",
+      "suspected_cause": "The preview image copy constructor may differ from the shared smart pointer, shifting the lifetime and placement of nearby locals.",
+      "best_similarity": 92.93,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

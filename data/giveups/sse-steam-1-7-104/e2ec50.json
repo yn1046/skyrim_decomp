@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe2ec50",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Matched the font flag mask, cached the first matching index, reused loader states and modeled the two-resource result setter."
+      ],
+      "still_differs": "662/1049 aligned. Search loop matches, but the file opener uses a reused argument slot and the success flag moves after handle cleanup.",
+      "suspected_cause": "The lifetime of the three state temporaries changes stack placement. Returning a local success flag also changed the search registers.",
+      "best_similarity": 63.11,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,22 +1,25 @@
 # 0x1082d70 bhkShape::SaveBinary
 
-<!-- tags: wall/register-schedule -->
+<!-- tags: wall/control-flow, construct/serialization, abi/virtual -->
 
 - Function: 0x1082d70 bhkShape::SaveBinary
-- Label: GUESS(low)
-- Outcome: unsolved
-- Cause: register-allocation
-- Best score: 68/122 (aligned_matching_bytes)
-- Attempts: 3
+- Label: CRASHLOGGER_PDB(59818@2026.10.24)
+- Outcome: fixed
+- Cause: other
+- Best score: 122/122
+- Attempts: four earlier give-up records
 
 ## What differed
 
-The first byte swap reuses the value just stored. The settings and shape use opposite registers.
+The drafts stopped after the second change of the byte order.
 
 ## Spellings tried that did not help
 
-Compared direct material assignment, a copy of the word and a reference to the settings field.
+- A plain copy of the material around the two changes of the byte order.
+- A copy through the enumeration of the material, or through a value object.
+- A change of the byte order that does not read the material from memory again.
 
 ## Spelling that fixed it
 
-Unsolved. The original material and stored value may have distinct types.
+Change the byte order with the merged `ByteOrder::Swap`, and end with the virtual call in slot 2B, which frees the settings if this
+call created them.

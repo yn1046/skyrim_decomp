@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1085680",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used shared streams, scoped memory and separate vertex readers. Scaled points in place and copied the legacy triangle indices as four words."
+      ],
+      "still_differs": "At 949/1150 the face index copy uses integer registers and shares temporary storage with allocation metadata. The saved register set differs.",
+      "suspected_cause": "The old triangle record may have different alignment or copy semantics. Moving the read into a helper preserved the integer copy and frame layout.",
+      "best_similarity": 82.52,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
