@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x54d7a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Printed group details and relative transforms using a shared small array and a handle lookup with a local raw pointer."
+      ],
+      "still_differs": "The frame saves differ and the header handles a missing group safely where the original assumes valid metadata.",
+      "suspected_cause": "The header fallback and reference lifetime may change which registers stay live across formatting calls.",
+      "best_similarity": 57.95,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

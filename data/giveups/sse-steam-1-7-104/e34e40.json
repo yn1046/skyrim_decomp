@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe34e40",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used shared character classifiers in a wide style tokenizer. Tested an advance helper, captured characters and a constant end pointer."
+      ],
+      "still_differs": "At 709/1115 each classifier gets a separate table base. The column delta stays in a register longer, and the quoted loop reloads the limit less often.",
+      "suspected_cause": "The original table storage may be visible within one translation unit. The number loop already consumes dots before testing for another decimal point.",
+      "best_similarity": 63.59,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

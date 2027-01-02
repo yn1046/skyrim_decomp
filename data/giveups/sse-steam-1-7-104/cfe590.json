@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcfe590",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared UTF-8 codec and heap. Tested a visible string assignment body, fixed and signed lengths, a character helper and a switch."
+      ],
+      "still_differs": "At 305/1125 the switch reorders entity tests. The ordered conditionals instead combine several updates to the byte count at the end of the loop.",
+      "suspected_cause": "An out-of-line assignment with a visible body helps keep capacity and data live. The signed append still tests the encoded character length.",
+      "best_similarity": 27.11,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

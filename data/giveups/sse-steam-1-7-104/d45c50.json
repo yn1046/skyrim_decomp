@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd45c50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the topmost-level helper pattern, scalar matrix rows, typed context pointers, inline identity setup and a by-value display color."
+      ],
+      "still_differs": "1096/1133 aligned. The renderer and log assignment interleave differently with reads of the visible rectangle before BeginDisplay.",
+      "suspected_cause": "MSVC schedules rectangle loads ahead of the final log write. Isolating BeginDisplay helped only the tail of argument setup.",
+      "best_similarity": 96.73,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
