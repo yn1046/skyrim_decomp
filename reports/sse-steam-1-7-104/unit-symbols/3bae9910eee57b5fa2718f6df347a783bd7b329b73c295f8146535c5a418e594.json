@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@7f7fffff": {
+      "rva": 25089704,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Function12365f0@@YA_NPEBUSelector_12365f0@@AEAUMovementData_12365f0@@@Z": {
+      "rva": 19097072,
+      "size": 1245
+    },
+    "?g_selectAlways_12365f0@@3_NA": {
+      "rva": 34425512,
+      "size": null
+    },
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "?GetVelocity@MovementState_12365f0@@QEBAXAEAUPoint_12365f0@@_N@Z": {
+      "rva": 18702208,
+      "size": null
+    },
+    "?AngleBetween_12365f0@@YAMAEBUPoint_12365f0@@0@Z": {
+      "rva": 18933280,
+      "size": null
+    },
+    "?GetTransform@MovementState_12365f0@@QEBAXAEAUTransform_12365f0@@@Z": {
+      "rva": 18704112,
+      "size": null
+    },
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "?DirectionFromAngles_12365f0@@YAXAEBUPoint_12365f0@@AEAU1@@Z": {
+      "rva": 18932496,
+      "size": null
+    },
+    "?g_zeroPoint_12365f0@@3UPoint_12365f0@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?MatrixFromAngles_12365f0@@YAXMMMPEAUMatrix_12365f0@@@Z": {
+      "rva": 18932560,
+      "size": null
+    },
+    "??DMatrix_12365f0@@QEBA?AU0@AEBU0@@Z": {
+      "rva": 1926528,
+      "size": null
+    },
+    "?ToEulerAngles@Matrix_12365f0@@QEBA_NAEAM00@Z": {
+      "rva": 15595520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@7f7fffff",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function12365f0@@YA_NPEBUSelector_12365f0@@AEAUMovementData_12365f0@@@Z",
+        "rva": "0x12365f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_selectAlways_12365f0@@3_NA",
+        "rva": "0x20d4aa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetVelocity@MovementState_12365f0@@QEBAXAEAUPoint_12365f0@@_N@Z",
+        "rva": "0x11d5f80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AngleBetween_12365f0@@YAMAEBUPoint_12365f0@@0@Z",
+        "rva": "0x120e620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTransform@MovementState_12365f0@@QEBAXAEAUTransform_12365f0@@@Z",
+        "rva": "0x11d66f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DirectionFromAngles_12365f0@@YAXAEBUPoint_12365f0@@AEAU1@@Z",
+        "rva": "0x120e310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint_12365f0@@3UPoint_12365f0@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MatrixFromAngles_12365f0@@YAXMMMPEAUMatrix_12365f0@@@Z",
+        "rva": "0x120e350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??DMatrix_12365f0@@QEBA?AU0@AEBU0@@Z",
+        "rva": "0x1d6580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToEulerAngles@Matrix_12365f0@@QEBA_NAEAM00@Z",
+        "rva": "0xedf800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

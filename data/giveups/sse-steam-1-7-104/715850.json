@@ -6,6 +6,23 @@
     {
       "category": "register-schedule",
       "tried": [
+        "both orders of the compare, casts, accessors and helpers",
+        "other pointer types and orders of the statements"
+      ],
+      "still_differs": "one compare of the request with the current one takes its operands the other way round",
+      "suspected_cause": "another comparison operator of the counted pointer",
+      "best_similarity": 98.03,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
         "Used typed requests, shared smart pointers, a timer helper and a secondary handle base to model path replacement."
       ],
       "still_differs": "Some last reference releases retest the object before calling its destructor.",

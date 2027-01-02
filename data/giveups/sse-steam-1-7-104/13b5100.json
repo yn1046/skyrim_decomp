@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13b5100",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "kinds of the parameters",
+        "helpers for sending and counting, places of the initialisers"
+      ],
+      "still_differs": "the session pointer and the constant one have each other s register",
+      "suspected_cause": "layout twin of CompositeJob_130c810.h",
+      "best_similarity": 95.16,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

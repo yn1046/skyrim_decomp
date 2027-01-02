@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/be3daa1ac42b1654eca9d429b9d3688db20ed93e4a39cfc8b31db8db8c097d38.json",
+  "versions": [
+    {
+      "sha256": "be3daa1ac42b1654eca9d429b9d3688db20ed93e4a39cfc8b31db8db8c097d38",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "?Function596cf0@@YA_NV?$shared_ptr@UMessage596cf0@@@std@@@Z",
+        "?Handle251_59ab70@@YA_NV?$shared_ptr@UMessage596cf0@@@std@@@Z",
+        "?Handle252_59a760@@YA_NV?$shared_ptr@UMessage596cf0@@@std@@@Z",
+        "?Handle253_59a920@@YA_NV?$shared_ptr@UMessage596cf0@@@std@@@Z",
+        "??0ContentKey596cf0@@QEAA@XZ",
+        "?Parse59a2f0@@YAHV?$shared_ptr@UMessage596cf0@@@std@@AEAUContentKey596cf0@@AEA_K@Z",
+        "?Find597320@@YA_JAEBUContentKey596cf0@@HH@Z",
+        "??0ContentKey596cf0@@QEAA@AEBU0@@Z",
+        "?Notify5988a0@@YAXUContentKey596cf0@@_J@Z",
+        "?g_menu3210fb0@@3PEAVMenu596cf0@@EA",
+        "?OnMissing5985d0@@YAXXZ",
+        "?SetState@Menu596cf0@@QEAAXH@Z",
+        "??1ContentKey596cf0@@QEAA@XZ",
+        "??1?$shared_ptr@UMessage596cf0@@@std@@QEAA@XZ",
+        "?g_other3210eb8@@3PEAXEA",
+        "?OnError598f10@@YAXXZ",
+        "?OnFallback598cd0@@YAXH@Z",
+        "?OnComplete598760@@YAXHH@Z",
+        "?Notify598020@@YAXAEBUContentKey596cf0@@_J@Z",
+        "?OnMissing597d50@@YAXXZ",
+        "?OnError598e00@@YAXXZ",
+        "?OnFallback598330@@YAXXZ",
+        "?OnComplete597ee0@@YAXHH@Z",
+        "?Handle256_599280@@YA_NV?$shared_ptr@UMessage596cf0@@@std@@@Z",
+        "?Process599040@@YAXV?$shared_ptr@UMessage596cf0@@@std@@@Z"
+      ]
+    }
+  ]
+}

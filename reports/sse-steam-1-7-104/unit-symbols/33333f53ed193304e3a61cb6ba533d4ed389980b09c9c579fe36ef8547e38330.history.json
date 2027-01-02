@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/33333f53ed193304e3a61cb6ba533d4ed389980b09c9c579fe36ef8547e38330.json",
+  "versions": [
+    {
+      "sha256": "33333f53ed193304e3a61cb6ba533d4ed389980b09c9c579fe36ef8547e38330",
+      "base": null,
+      "added": [
+        "__real@40a999999999999a",
+        "__real@41a00000",
+        "?Function1184870@@YAXPEAVDrawTextManager_1184870@@PEAVDocView_1184870@@AEBUTextParams_1184870@@PEBVTextFormat_1184870@@PEBVParagraphFormat_1184870@@@Z",
+        "??0StringDH_1184870@@QEAA@PEAVMemoryHeap_1184870@@@Z",
+        "??4String_1184870@@QEAAAEAV0@AEBV0@@Z",
+        "?Release@ImageDesc_1184870@@QEAAXXZ",
+        "?Release@FontHandle_1184870@@QEAAXXZ",
+        "??4ParagraphFormat_1184870@@QEAAAEAV0@AEBV0@@Z",
+        "?SetBold@TextFormat_1184870@@QEAAX_N@Z",
+        "?SetItalic@TextFormat_1184870@@QEAAX_N@Z",
+        "?SetFontList@TextFormat_1184870@@QEAAXAEBVString_1184870@@@Z",
+        "?SetUnderline@TextFormat_1184870@@QEAAX_N@Z",
+        "?SetWordWrap@DocView_1184870@@QEAAXXZ",
+        "?SetTextFormat@DocView_1184870@@QEAAXAEBVTextFormat_1184870@@_K1@Z",
+        "?SetParagraphFormat@DocView_1184870@@QEAAXAEBVParagraphFormat_1184870@@_K1@Z",
+        "?SetDefaultTextFormat@StyledText_1184870@@QEAAXAEBVTextFormat_1184870@@@Z",
+        "?SetDefaultParagraphFormat@StyledText_1184870@@QEAAXAEBVParagraphFormat_1184870@@@Z",
+        "??1ParagraphFormat_1184870@@QEAA@XZ",
+        "?g_globalHeap_1184870@@3PEAVMemoryHeap_1184870@@EA"
+      ]
+    }
+  ]
+}

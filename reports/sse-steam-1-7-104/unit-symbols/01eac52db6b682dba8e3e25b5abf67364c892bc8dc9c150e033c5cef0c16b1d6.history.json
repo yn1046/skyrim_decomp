@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/01eac52db6b682dba8e3e25b5abf67364c892bc8dc9c150e033c5cef0c16b1d6.json",
+  "versions": [
+    {
+      "sha256": "01eac52db6b682dba8e3e25b5abf67364c892bc8dc9c150e033c5cef0c16b1d6",
+      "base": null,
+      "added": [
+        "__real@3c8efa35",
+        "__real@3fc90fdb",
+        "__xmm@80000000800000008000000080000000",
+        "__CxxFrameHandler3",
+        "?Function998060@@YAXPEAVWorldCameraState_998060@@AEBVNiPoint3@@@Z",
+        "?ResetDefaults@WorldCameraState_998060@@QEAAXXZ",
+        "?GetWorldMapData@TESWorldSpace@@QEAAPEAUWORLD_MAP_DATA@@XZ",
+        "??1RegionPointList_998060@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0RegionPointList_998060@@QEAA@_N@Z",
+        "??0RegionPoint_998060@@QEAA@MM@Z",
+        "?AddPoint@RegionPointList_998060@@QEAAXPEAVRegionPoint_998060@@M@Z",
+        "tanf",
+        "?g_zeroPoint331c658@@3UPoint2_998060@@B",
+        "?ClampOffset@WorldCameraState_998060@@QEAAXAEAUPoint2_998060@@AEBU2@@Z",
+        "?UpdateCamera@WorldCameraState_998060@@QEAAXXZ"
+      ]
+    }
+  ]
+}

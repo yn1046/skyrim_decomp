@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x94ce20",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "constructors of the script value for float and double",
+        "other forms of adding an argument"
+      ],
+      "still_differs": "two number temporaries share one place on the stack in the original",
+      "suspected_cause": "one inline function adds both numbers",
+      "best_similarity": 89.83,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ce801242c13eb1f0b884c39f0c252625dbd774bb0103c2ac644bd3c45570a9a2.json",
+  "versions": [
+    {
+      "sha256": "ce801242c13eb1f0b884c39f0c252625dbd774bb0103c2ac644bd3c45570a9a2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0EffectDepthOfField_15504c0@@QEAA@XZ",
+        "??0EffectBase_15504c0@@QEAA@XZ",
+        "??_7?$PrimitiveArray_15504c0@_N@@6B@",
+        "??_7EffectDepthOfField_15504c0@@6B@",
+        "??1TextureEntry_15504c0@@QEAA@XZ",
+        "??0TextureEntry_15504c0@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?AllocArray_15504c0@@YAPEAX_K@Z",
+        "?FreeArray_15504c0@@YAXPEAX@Z",
+        "?g_dofSrc0_15504c0@@3MA",
+        "?g_dofDst0_15504c0@@3MA",
+        "?g_dofSrc1_15504c0@@3MA",
+        "?g_dofDst1_15504c0@@3MA",
+        "?g_dofSrc2_15504c0@@3MA",
+        "?g_dofDst2_15504c0@@3MA",
+        "?g_dofSrc3_15504c0@@3MA",
+        "?g_dofDst3_15504c0@@3MA",
+        "?g_dofSrc4_15504c0@@3MA",
+        "?g_dofDst4_15504c0@@3MA",
+        "?g_dofSrc5_15504c0@@3MA",
+        "?g_dofDst5_15504c0@@3MA",
+        "?g_dofSrc6_15504c0@@3MA",
+        "?g_dofDst6_15504c0@@3MA",
+        "?g_dofActive_15504c0@@3_NA",
+        "??1EffectOption_15504c0@@UEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1EffectBase_15504c0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

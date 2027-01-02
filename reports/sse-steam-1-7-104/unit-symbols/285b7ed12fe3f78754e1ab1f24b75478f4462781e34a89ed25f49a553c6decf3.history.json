@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/285b7ed12fe3f78754e1ab1f24b75478f4462781e34a89ed25f49a553c6decf3.json",
+  "versions": [
+    {
+      "sha256": "285b7ed12fe3f78754e1ab1f24b75478f4462781e34a89ed25f49a553c6decf3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?BuildBNetModArchive@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??0Functionec2170@@QEAA@AEBVBSFixedString@@@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??0BSFixedString@@QEAA@$$QEAV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_format18432c4@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "??0BSSystemFileStorage@@QEAA@PEBDII@Z",
+        "?IsGood@BSSystemFileStorage@@QEAA_NXZ",
+        "?Functionec2310@@YAIAEAVBSSystemFileStorage@@AEBV?$BSTArray@UFunctionec2170@@@@@Z",
+        "??1BSSystemFileStorage@@UEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@UFunctionec2170@@@@QEAA@XZ",
+        "??1Functionec2170@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -4,6 +4,22 @@
   "rva": "0xd64200",
   "records": [
     {
+      "category": "layout-unknown",
+      "tried": [
+        "a complete draft with an own array"
+      ],
+      "still_differs": "the array is set to zero in another order in the original",
+      "suspected_cause": "the array class with its size policy",
+      "best_similarity": 61.09,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
       "category": "register-schedule",
       "tried": [
         "Used the shared two and three dimensional matrices, a rectangle containment test, a mask list and a reverse walk over children."

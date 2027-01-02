@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/71aaeffe3ad62260909dfffb4f2ae73f4433a4d510f312c2fd10850ebee112aa.json",
+  "versions": [
+    {
+      "sha256": "71aaeffe3ad62260909dfffb4f2ae73f4433a4d510f312c2fd10850ebee112aa",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function2103b0@@YA_NIIAEAI@Z",
+        "??1CursorItem_2103b0@@QEAA@XZ",
+        "??0CursorItem_2103b0@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?g_textTree_21a3e90@@3PEAUTextTree_2103b0@@EA",
+        "?Find_20f6e0@TextTree_2103b0@@QEAA_NPEAUBTreeCursor_2103b0@@PEB_K@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z"
+      ]
+    }
+  ]
+}

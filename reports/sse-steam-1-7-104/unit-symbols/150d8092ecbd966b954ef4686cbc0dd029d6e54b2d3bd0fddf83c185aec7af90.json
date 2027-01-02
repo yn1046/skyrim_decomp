@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiond18dc0@@YAXAEBUFnCall_d18dc0@@@Z": {
+      "rva": 13733312,
+      "size": 859
+    },
+    "?Arg@FnCall_d18dc0@@QEBAAEBUScriptValue_d18dc0@@I@Z": {
+      "rva": 13682672,
+      "size": null
+    },
+    "?ToObjectInterface@ScriptValue_d18dc0@@QEBAPEAUObjectInterface_d18dc0@@PEAUScriptEnv_d18dc0@@@Z": {
+      "rva": 13690352,
+      "size": null
+    },
+    "?ToString@ScriptValue_d18dc0@@QEBA?AUScriptString_d18dc0@@PEAUScriptEnv_d18dc0@@H_N@Z": {
+      "rva": 13691600,
+      "size": null
+    },
+    "?g_comma_d18dc0@@3QBDB": {
+      "rva": 25152000,
+      "size": null
+    },
+    "?SplitString_d18dc0@@YA?AV?$GCPtr_d18dc0@UArrayObject_d18dc0@@@@PEAUScriptEnv_d18dc0@@AEBUScriptString_d18dc0@@PEBDH@Z": {
+      "rva": 14368000,
+      "size": null
+    },
+    "?ReleaseInternal@GCBase_d18dc0@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "?ReleaseNode@StringNode_d18dc0@@QEAAXXZ": {
+      "rva": 13674464,
+      "size": null
+    },
+    "?ToObject@ScriptValue_d18dc0@@QEBAPEAUScriptObject_d18dc0@@PEAUScriptEnv_d18dc0@@@Z": {
+      "rva": 13689776,
+      "size": null
+    },
+    "?ToInt32@ScriptValue_d18dc0@@QEBAHPEAUScriptEnv_d18dc0@@@Z": {
+      "rva": 13688768,
+      "size": null
+    },
+    "?ToUInt32@ScriptValue_d18dc0@@QEBAIPEAUScriptEnv_d18dc0@@@Z": {
+      "rva": 13692912,
+      "size": null
+    },
+    "??_7PropFlagVisitor_d18dc0@@6B@": {
+      "rva": 27429584,
+      "size": null
+    },
+    "??1ScriptValue_d18dc0@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiond18dc0@@YAXAEBUFnCall_d18dc0@@@Z",
+        "rva": "0xd18dc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Arg@FnCall_d18dc0@@QEBAAEBUScriptValue_d18dc0@@I@Z",
+        "rva": "0xd0c7f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToObjectInterface@ScriptValue_d18dc0@@QEBAPEAUObjectInterface_d18dc0@@PEAUScriptEnv_d18dc0@@@Z",
+        "rva": "0xd0e5f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToString@ScriptValue_d18dc0@@QEBA?AUScriptString_d18dc0@@PEAUScriptEnv_d18dc0@@H_N@Z",
+        "rva": "0xd0ead0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_comma_d18dc0@@3QBDB",
+        "rva": "0x17fca00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SplitString_d18dc0@@YA?AV?$GCPtr_d18dc0@UArrayObject_d18dc0@@@@PEAUScriptEnv_d18dc0@@AEBUScriptString_d18dc0@@PEBDH@Z",
+        "rva": "0xdb3d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseInternal@GCBase_d18dc0@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNode@StringNode_d18dc0@@QEAAXXZ",
+        "rva": "0xd0a7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToObject@ScriptValue_d18dc0@@QEBAPEAUScriptObject_d18dc0@@PEAUScriptEnv_d18dc0@@@Z",
+        "rva": "0xd0e3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToInt32@ScriptValue_d18dc0@@QEBAHPEAUScriptEnv_d18dc0@@@Z",
+        "rva": "0xd0dfc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToUInt32@ScriptValue_d18dc0@@QEBAIPEAUScriptEnv_d18dc0@@@Z",
+        "rva": "0xd0eff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7PropFlagVisitor_d18dc0@@6B@",
+        "rva": "0x1a28ad0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ScriptValue_d18dc0@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}
