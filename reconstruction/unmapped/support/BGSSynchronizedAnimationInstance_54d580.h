@@ -30,7 +30,8 @@ static_assert(offsetof(SyncRecord54d580, generator) == 0x08, "SyncRecord54d580::
 static_assert(sizeof(SyncRecord54d580) == 0x18, "SyncRecord54d580 size");
 
 // An animation that several characters play together. Declared again because this view needs typed handles and generators in its records,
-// which FreeFunction_550580.h, BGSSynchronizedAnimationInstance_54d4c0.h and BGSSynchronizedAnimationInstance_54e8c0.h leave as plain numbers or stand-ins.
+// which FreeFunction_550580.h, BGSSynchronizedAnimationInstance54d400.h, BGSSynchronizedAnimationInstance_54d4c0.h and
+// BGSSynchronizedAnimationInstance_54e8c0.h leave as plain numbers or stand-ins.
 class BGSSynchronizedAnimationInstance : public hkReferencedObject
 {
 public:

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // hkaQuantizedAnimation_bfe880: EXE_RTTI STANDIN; hkaQuantizedAnimation under a name of its own, because the merged partial views of that class differ
-// data, endian, skeleton: GUESS(low) STANDIN; the bytes the builder packs, the word behind them and the skeleton
+// data, endian, skeleton: GUESS(low) STANDIN; the bytes the builder packs, the word behind them and the skeleton; the merged hkaQuantizedAnimation_c4b070.h has the first and the last as m_data and m_skeleton
 // TrackTolerances_bfe880, palette, transformIndices, slotIndices: GUESS(low); named for what the constructor does with them
 // Builder_bfe880: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; the constructor of hkaQuantizedAnimationBuilder, whose merged view declares none
 // DefaultTolerance_bfe880, ToleranceArray_bfe880, Allocate, ToleranceBlock_bfe880, elements, count, flags: GUESS(low)
@@ -55,6 +55,7 @@ struct DefaultTolerance_bfe880 : QuantizedBuild::Tolerance
 };
 
 // Room for a number of tolerances, as the builder takes them. It does not own its elements.
+// guess: two classes for one buffer. One class that also gives the block back does not match while the builder is only declared.
 struct ToleranceArray_bfe880 : QuantizedBuild::Storage<QuantizedBuild::Tolerance>
 {
     explicit ToleranceArray_bfe880(int a_count)

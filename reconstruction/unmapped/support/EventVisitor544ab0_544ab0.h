@@ -4,7 +4,7 @@
 // BShkbAnimationGraph, BShkbAnimationGraph::projectName: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared again because Actor_6b0340.h, BShkbAnimationGraph_bc9aa0.h and BShkbAnimationGraph_bc9cf0.h, which have the project name, bring other array templates
 // EventVisitor544ab0, EventVisitor544ab0::Function544ab0, projects, variables, files, eventName, foundAll, AnimationSet544050, AnimationSets544050, AnimationSets544050::Function544050, ProjectSets544ab0, FindSet, Context544050, Variables544050, graph: GUESS(low)
 // FileIds544ab0, ReserveIds544ab0, AppendIds544ab0, g_defaultFiles32045d8, unk<offset>: GUESS(low)
-// Source544ec0, Function544ec0: GUESS(low); the merged unmapped/support/FreeFunction_544ec0.h compares the function with an entry type of its own, which is not copied member by member
+// Source544ec0, outerIds, innerLists, Function544ec0: GUESS(low); the merged unmapped/support/FreeFunction_544ec0.h compares the function with an entry type of its own, which is not copied member by member; outerIds and innerLists are the members of its Source_544ec0, with the array class included here
 // EmptyString17eed0: GUESS(low); as in the merged unmapped/support/TESModel_1eaaf0.h
 // operator==, HashKeyce25f0, a_left, a_right, a_out, a_key, a_self, a_event, a_first, a_context, a_project, a_map, a_variables, a_graph, a_count, a_wanted, a_files, entry, sets, context, index, wanted, reserved, file, found, project, count, set: GUESS(low)
 // BSFixedString, BSTHashMap, BSTArray, BSTArrayBase, BSScrapArrayAllocator, BSTArrayHeapAllocator, BSTSmartPointer, BSResource::ID, ForEachResult: from the included headers, labelled there
@@ -51,11 +51,15 @@ struct Context544050
 // The names of some resource files.
 using FileIds544ab0 = BSTArray<BSResource::ID, BSScrapArrayAllocator>;
 
-// The animation files of one animation set. Partial view: nothing in it is read here.
+// The animation files of one animation set. Nothing in it is read here.
 struct Source544ec0
 {
-    std::uint8_t unk00[0x40];  // 00
+    BSTArray<std::uint32_t, BSTSmallArrayHeapAllocator<2 * sizeof(std::uint32_t)>> outerIds;  // 00
+    BSTArray<BSTArray<std::uint32_t, BSTArrayHeapAllocator>,
+        BSTSmallArrayHeapAllocator<sizeof(BSTArray<std::uint32_t, BSTArrayHeapAllocator>)>> innerLists;  // 18
 };
+static_assert(offsetof(Source544ec0, innerLists) == 0x18, "Source544ec0::innerLists offset");
+static_assert(sizeof(Source544ec0) == 0x40, "Source544ec0 size");
 
 // Appends the names of the files; tells whether the set has any.
 bool Function544ec0(const Source544ec0* a_self, FileIds544ab0* a_out);  // callee at 0x544ec0
@@ -98,7 +102,8 @@ inline const AnimationSet544050* FindSet(const BSFixedString& a_project, const B
     return nullptr;
 }
 
-// Makes room for a number of names; false without memory.
+// Makes room for a number of names; false without memory. BSTArray::Reserve does the same with its tests
+// the other way round; this caller does not match with it.
 inline bool ReserveIds544ab0(FileIds544ab0& a_out, std::uint32_t a_wanted)
 {
     if (a_out.QAllocSize() < a_wanted) {

@@ -12,7 +12,7 @@
 // TESObjectCELL::GetCell3D, NiAVObject::UpdateObjectUpwards: CRASHLOGGER_PDB(59818@2026.10.24); the second without its old-build address suffix
 // a_delta, BSTempEffectSPG::totalFadeTime, BSTempEffectSPG::fadeTime, BSTempEffectSPG::fadeIn: GUESS(low); as in the merged BSTempEffectSPG_4b4d70.h
 // NiAVObject::Slot25 to NiAVObject::Slot34, NiAVObject::unk10, NiAVObject::unk38, NiAVObject::localTranslate, NiAVObject::unk78: GUESS(low)
-// g_worldSceneGraph3230740: GUESS(low); the name and type most merged units use, for example skyrim_shared/world/BGSTerrainManager_516f50.h
+// g_worldSceneGraph3230740: GUESS(low); the name and type used most often in merged units, for example skyrim_shared/world/BGSTerrainManager_516f50.h
 // BSTempEffect, NiObject: from skyrim_shared/tempeffects/BSTempEffect.h, labelled there
 // PlayerCharacter, g_player3230778: from skyrim_shared/actors/PlayerCharacter_741580.h, labelled there
 // NiPointer, NiTObjectArray: from skyrim_shared/refs/BSPointerHandleLookup.h (through PlayerCharacter_741580.h) and gamebryo/nimain/NiTArray_150ed00.h, labelled there

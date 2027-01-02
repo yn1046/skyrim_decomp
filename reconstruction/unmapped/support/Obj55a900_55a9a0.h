@@ -22,7 +22,8 @@
 // The transform groups, stored under a number.
 using BlockMap55a9a0 = BSTHashMap<std::uint32_t, Block_55b7c0>;
 
-// noinline: the image calls this destructor out of line, at 0x55c1c0
+// noinline: the image calls this destructor out of line, at 0x55c1c0. The merged bsscript/Key55c1c0.cpp compiles that address as
+// KillTable of a table with unknown types; that the destructor does nothing else, so that both have one body, is a guess.
 extern template BSTScatterTable<std::uint32_t, Block_55b7c0>::~BSTScatterTable();
 
 // An array that gives its storage back at the end.
@@ -51,3 +52,4 @@ static_assert(offsetof(Obj55a900, items) == 0x30, "Obj55a900::items offset");
 static_assert(offsetof(Obj55a900, indices) == 0x48, "Obj55a900::indices offset");
 static_assert(offsetof(Obj55a900, unk60) == 0x60, "Obj55a900::unk60 offset");
 static_assert(offsetof(Obj55a900, unk68) == 0x68, "Obj55a900::unk68 offset");
+static_assert(sizeof(Obj55a900) == 0x70, "Obj55a900 size");

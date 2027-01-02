@@ -1,11 +1,11 @@
 // Source exposure: mixed (the pinned image listing; existing reconstructed declarations; community headers, run-time type information, CrashLogger PDB names and sibling sources through the included headers).
 // Code origin: original reconstruction from the pinned image listing; the append steps are adapted from the merged bscore/BSTArray_301750.h and the request view from the merged AnimationFileManagerSingleton_be77e0.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: EndArray_be9e90::AddMoved and EndArray_be9e90::ConstructMoved from BSTArray::Add and the merged bscore/BSTArray_301750.h, with an element that is moved instead of copied
+// Adapted bodies: EndArray_be9e90::AddMoved from BSTArray::Add of the merged bscore/BSTArray_301750.h, with an element that is moved instead of copied
 // LoadRequest_be9e90, files, loaded, id, callback, function, context, notify, unk00, unk58, unk61: GUESS(low) STANDIN; the request LoadRequest_be77e0 of AnimationFileManagerSingleton_be77e0.h, declared again because its lists hold plain pointers there and its array header does not go with the one included here
 // LoadRequest_be9e90::LoadFiles, LoadRequest_be9e90::FileHandle, a_priority, memoryContext, kAnimationMemoryContext, entry, option, result: GUESS(low)
 // kNone, kBusy: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); values of BSResource::ErrorCode, plain integers here as in AnimationFileManagerSingleton_be93f0.h
-// EndArray_be9e90, IsEmpty, Last, RemoveLast, ConstructMoved, AddMoved, a_start, a_count, a_item, item, index: GUESS(low) STANDIN
+// EndArray_be9e90, IsEmpty, Last, RemoveLast, AddMoved, a_item, index: GUESS(low) STANDIN
 // Functionbc5230, a_file, a_out, a_arg3, a_arg5, g_unk20c5ce0: GUESS(low); the names of AnimationFileManagerSingleton_be93f0.h, which passes null for the third and the fourth parameter and has no type for the handle
 // g_unk326fbb8: GUESS(low)
 // AutoMemContext: from bscore/AutoMemContext.h, labelled there
@@ -49,22 +49,12 @@ public:
         --this->_size;
     }
 
-    // Builds elements in raw storage, each from what the element before left in a_item.
-    void ConstructMoved(std::uint32_t a_start, std::uint32_t a_count, T&& a_item)
-    {
-        T* item = static_cast<T*>(this->data()) + a_start;
-        for (std::uint32_t i = 0; i < a_count; ++i) {
-            new (item) T(static_cast<T&&>(a_item));
-            ++item;
-        }
-    }
-
     // Appends an element that takes over a_item; without memory a_item stays as it is. Returns the index of the element, or kNoIndex.
     std::uint32_t AddMoved(T&& a_item)
     {
         const std::uint32_t index = this->AddUninitialized(BSTArrayAllocatorFunctor<BSTArrayHeapAllocator>(this), this->_capacity, sizeof(T));
         if (index != BSTArrayBase::kNoIndex) {
-            ConstructMoved(index, 1, static_cast<T&&>(a_item));
+            new (static_cast<T*>(this->data()) + index) T(static_cast<T&&>(a_item));
         }
         return index;
     }
