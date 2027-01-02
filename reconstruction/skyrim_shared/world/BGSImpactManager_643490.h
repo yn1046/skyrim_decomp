@@ -4,7 +4,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d10000_a_f4_mbstarray-nipoint3copy.cpp:125
 // BGSImpactManager, KnockAreaEffect, ApplyActorKnockEffect, apRefObject, apActor, arSourceLocation, afMagnitude, afRadius, afRadiusSquared: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // g_processLists219e570: GUESS(low); the process lists of the game
-// Actor, NiPoint3, ProcessLists, TESObjectREFR: from the included header, labelled there
+// Actor, ActorRefPtr, NiPoint3, PlayerCharacter, ProcessLists, TESObjectREFR, g_player3230778: from the included header, labelled there
 #pragma once
 
 #include "skyrim/ai/ProcessLists_786610.h"

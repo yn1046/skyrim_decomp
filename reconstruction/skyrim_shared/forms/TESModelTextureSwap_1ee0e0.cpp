@@ -30,6 +30,7 @@ bool TESModelTextureSwap::SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, T
             }
         } else if (ap3D->AsGeometry()) {
             TEX_SWAP* swap = nullptr;
+            // the lookup takes its key by reference; it gets a copy, not the counter that all levels of the walk share
             const int geomIndex = aiGeomIndex;
             if (apSwapMap->GetAt(geomIndex, swap) && swap) {
                 if (swap->textureSet == BGSTextureSet::GetEmptyTextureSet()) {

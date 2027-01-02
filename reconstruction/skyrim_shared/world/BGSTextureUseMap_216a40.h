@@ -44,7 +44,7 @@ public:
     // The base form the reference was placed from.
     TESBoundObject* GetBaseObject() const { return objectReference; }
 
-    // Tells whether the base object is a marker of the editor.
+    // Tells whether the base object is a marker of the editor. A reference can be without a base object; it counts as no marker.
     bool IsMarker() const { return objectReference && objectReference->IsMarker(); }
 
     std::uint8_t    unk30[0x10];      // 30
@@ -75,7 +75,7 @@ public:
     {
     public:
         TextureUse(BGSTextureUseMap* a_useMap, TESObjectREFR* a_user) : useMap(a_useMap), user(a_user) {}
-        std::uint32_t Accept(NiSourceTexture* a_texture) override;  // 01, at 0x217820; keeps nothing in this build, its body only returns zero
+        std::uint32_t Accept(NiSourceTexture* a_texture) override;  // 01, at 0x217820
 
         BGSTextureUseMap* useMap;  // 08
         TESObjectREFR*    user;    // 10
