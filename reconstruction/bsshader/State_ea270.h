@@ -1,14 +1,23 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the Fallout 4 sibling decompilation; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; the names of the state's members adapted from powerof3/CommonLibSSE@654e55f (GPL-3.0).
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // Declarations derived from powerof3/CommonLibSSE are GPL-3.0 (its licence).
 // BSGraphics::State: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); partial view, the merged headers with this struct lack the constructor and the destructor
 // frameCount, dynamicResolutionWidthRatio, dynamicResolutionHeightRatio, dynamicResolutionPreviousWidthRatio, dynamicResolutionPreviousHeightRatio, dynamicResolutionLock: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 // GetDynamicWidthRatio, GetDynamicHeightRatio, GetDynamicPreviousWidthRatio, GetDynamicPreviousHeightRatio, unk00, unk58, unk66, unk67, unk124: GUESS(low)
+// State::CalculateCameraViewProj: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
+
+class NiPoint3;
+struct NiFrustum;
+
+namespace DirectX
+{
+    struct XMMATRIX;
+}
 
 namespace BSGraphics
 {
@@ -17,6 +26,11 @@ namespace BSGraphics
     {
         State();   // callee at 0x101c190
         ~State();  // callee at 0x101c470
+
+        // Builds the view and projection matrices of a camera from its axes and frustum, and their product.
+        void CalculateCameraViewProj(DirectX::XMMATRIX& a_view, DirectX::XMMATRIX& a_projection,
+                                     DirectX::XMMATRIX& a_viewProjection, const NiPoint3& a_forward, const NiPoint3& a_up,
+                                     const NiPoint3& a_right, const NiFrustum& a_frustum) const;  // compared: 0x101d400
 
         // The used part of the targets; all of them while dynamic resolution is locked.
         float GetDynamicWidthRatio() const { return dynamicResolutionLock ? 1.0f : dynamicResolutionWidthRatio; }
