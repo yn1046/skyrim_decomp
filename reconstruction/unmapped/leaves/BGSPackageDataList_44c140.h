@@ -1,11 +1,12 @@
-// Source exposure: mixed (community headers; CrashLogger layout; the Fallout 4 sibling decompilation; the pinned image listing).
-// Code origin: the two inline bodies named below are adapted from momusdigital/f4_decomp@ac7151ed (CC0-1.0); checked against the pinned image.
+// Source exposure: mixed (community headers; CrashLogger layout; the Fallout 4 sibling decompilation; merged units; the pinned image listing).
+// Code origin: the two inline bodies named below are adapted from momusdigital/f4_decomp@ac7151ed (CC0-1.0); FindData has the form of the merged BGSPackageDataList_44ca00.cpp, which is adapted from fo4-private@1b765c70 (author-permission); checked against the pinned image.
 // Adapted bodies: BGSPackageDataList::FindData, BGSPackageDataList::SwapWithNext
 // BGSPackageDataList: SIBLING(fo4-private@1b765c70, author-permission) CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSPackageDataList::InitItems, BGSPackageDataList::GetByUID, BGSPackageDataList::GetUIDForData, BGSPackageDataList::FindData: SIBLING(fo4-private@1b765c70, author-permission)
 // BGSPackageDataList::MoveTowardFront: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the bodies of FindData and SwapWithNext are steps of it
 // BGSPackageDataList::IsValidIndex, BGSPackageDataList::SwapWithNext: GUESS(low); named after what they do
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406a0000_7_o2.cpp:170
+// Sibling source: fo4-private@1b765c70 src/Shared/AI/BGSNamedPackageData.cpp:121 (BGSPackageDataList::FindData, through the merged BGSPackageDataList_44ca00.cpp; the file itself was not opened)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // IPackageData, IPackageData::InitPackage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN OBSERVED; NG declares InitPackage without a parameter, the listing passes the owner form
 // BGSPackageDataList::data, BGSPackageDataList::uids, BGSPackageDataList::dataSize, BGSPackageDataList::nextUID: CRASHLOGGER_PDB(59818@2026.10.24)

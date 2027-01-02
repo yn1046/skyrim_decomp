@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "2c22a405fc60072b242e3db8601a38b10bc89008b2543cda5a9e385cc276cda9",
+        "object_sha256": "e0b93752dc517b5e1389f149b008dc8dc61a8ede595464be166142fafb0a8573",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/unmapped/leaves/BGSPackageDataList_44c140.cpp",
@@ -36,7 +36,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "b6ae3f6cdd84403cc5ece44d3bdcf32c9354e5a5",
+    "base_sha": "937c22d3565d03d8b9e12e63d42c9116b2e5524e",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -47,7 +47,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "43e3270d54c07b324bd99606c16483f5a37e87cf",
+    "head_sha": "f81626cbf0aad4ad5502e4ee868d81050943e70e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -60,10 +60,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53352617892,
+    "run_id": 53357216170,
     "rva": "0x44c140",
     "schema": 2,
-    "source_sha256": "ae4733704aec12c7e21adae042d0219fd853ee9db17cc5245169890122406453",
+    "source_sha256": "80ba97ba953a0bb55ee51ca17191a5d46eb8620dde961cfc98686c7c4b0d5129",
     "status": "pass",
     "symbols": [
       "?GetUIDForData@BGSPackageDataList@@QEBAEPEBVIPackageData@@@Z"
@@ -99,7 +99,7 @@
         "candidate": {
           "code_section_sha256": "f3315d3b4c3416d41300dfc9ae5d2b28720e280c19e7550fd1898133ce2f9c20",
           "code_sections": 1,
-          "object_sha256": "2c22a405fc60072b242e3db8601a38b10bc89008b2543cda5a9e385cc276cda9"
+          "object_sha256": "e0b93752dc517b5e1389f149b008dc8dc61a8ede595464be166142fafb0a8573"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -160,7 +160,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/leaves/BGSPackageDataList_44c140.cpp",
-          "source_revision": "ae4733704aec12c7e21adae042d0219fd853ee9db17cc5245169890122406453"
+          "source_revision": "80ba97ba953a0bb55ee51ca17191a5d46eb8620dde961cfc98686c7c4b0d5129"
         },
         "symbol_map_sha256": "3195b348505c7f35fb8cf666624c02cc749edcda4d385cbf58e2e521f376f2fa",
         "target": {
@@ -173,7 +173,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/leaves/BGSPackageDataList_44c140.cpp",
-    "digest": "ae4733704aec12c7e21adae042d0219fd853ee9db17cc5245169890122406453",
+    "digest": "80ba97ba953a0bb55ee51ca17191a5d46eb8620dde961cfc98686c7c4b0d5129",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/unmapped/leaves/BGSPackageDataList_44c140.cpp",

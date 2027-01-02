@@ -33102,6 +33102,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/leaves/BGSPackageDataList_44bcd0` | `Function44bcd0` (GUESS) | `sse-steam-1-7-104` / `0x44bcd0` / 53 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x44bcd0.json` | matched | full | - |
 | `unmapped/support/Obj44bd10_44bd10` | `Function44bd10` (GUESS) | `sse-steam-1-7-104` / `0x44bd10` / 162 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x44bd10.json` | matched | full | - |
 | `unmapped/leaves/BGSPackageDataList_44c140` | `Function44c140` (GUESS) | `sse-steam-1-7-104` / `0x44c140` / 112 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x44c140.json` | matched | full | - |
+| `skyrim/ai/BGSPackageDataList_44c1c0` | `Function44c1c0` (GUESS) | `sse-steam-1-7-104` / `0x44c1c0` / 152 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x44c1c0.json` | matched | full | - |
 | `unmapped/support/FreeFunction_44c300` | `Function44c300` (GUESS) | `sse-steam-1-7-104` / `0x44c300` / 216 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x44c300.json` | matched | full | - |
 | `skyrim/ai/BGSPackageDataList_44c3e0` | `Function44c3e0` (GUESS) | `sse-steam-1-7-104` / `0x44c3e0` / 112 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x44c3e0.json` | matched | full | - |
 | `skyrim/ai/BGSPackageDataList_44c460` | `Function44c460` (GUESS) | `sse-steam-1-7-104` / `0x44c460` / 91 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x44c460.json` | matched | full | - |
