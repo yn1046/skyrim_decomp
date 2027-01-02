@@ -6,6 +6,8 @@
 // Convert, Converted, SetConverted, pParentFmt, IsConverted, Precision, Width, PrefixChar, SeparatorChar, ShowSign: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BigLetters, BlankPrefix, AlignLeft, SharpSign, ValueStr, PresentationType, FmtDecimal, FmtScientific, FmtSignificant: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Type, Value, Len, Buff: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1421b0000_6_o2.cpp:1328
+// NumericBase::ULong2String, NumericBase::ULongLong2String: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // UnkNN: GUESS(low) STANDIN; NN is the number of the virtual slot
 // a_dest, a_destSize, a_format: GUESS(low) STANDIN; parameter names
 #pragma once
@@ -44,6 +46,9 @@ public:
 class NumericBase
 {
 public:
+    void ULong2String(char*, unsigned long, bool, unsigned);  // 0xd742c0
+    void ULongLong2String(char*, std::uint64_t, bool, unsigned);
+
     unsigned int Precision : 5;
     unsigned int Width : 5;
     char         PrefixChar : 7;
