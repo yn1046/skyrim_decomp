@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3f9650",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used packed quaternion rotation, two guarded limit setters and a scoped slider description with a counted joint constructor."
+      ],
+      "still_differs": "The packed rotation intermediates occupy different stack slots.",
+      "suspected_cause": "The compiler may spill the two temporary axes differently across the rotation setup calls.",
+      "best_similarity": 33.67,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

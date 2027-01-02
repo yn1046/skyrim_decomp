@@ -12,7 +12,7 @@ void hkaSplineCompressedAnimation::samplePartialTracks(float a_time, std::uint32
 {
     AddTimerCommand(g_timerSamplePartialSpline1a16018);
     const std::uint32_t numIntervals = static_cast<std::uint32_t>(GetNumOriginalFrames() - 1);
-    float               scaled = (a_time / duration) * static_cast<float>(numIntervals);
+    const float         scaled = (a_time / duration) * static_cast<float>(numIntervals);
     const std::uint32_t maxFrame = numIntervals - 1;
     std::uint32_t       frame = static_cast<std::uint32_t>(scaled);
     float               delta;
@@ -21,17 +21,10 @@ void hkaSplineCompressedAnimation::samplePartialTracks(float a_time, std::uint32
         delta = 1.0f;
         frame = maxFrame;
     } else {
-        scaled -= static_cast<float>(frame);
-        delta = 0.0f;
-        if (scaled >= 0.0f) {
-            delta = (scaled < 1.0f) ? scaled : 1.0f;
-        }
+        delta = ClampToUnit(scaled - static_cast<float>(frame));
     }
 
-    const std::int32_t rawBlock = static_cast<std::int32_t>(frame / static_cast<std::uint32_t>(maxFramesPerBlock - 1));
-    const std::int32_t nonNegBlock = (rawBlock > 0) ? rawBlock : 0;
-    const std::int32_t lastBlock = numBlocks - 1;
-    const std::int32_t block = (nonNegBlock < lastBlock) ? nonNegBlock : lastBlock;
+    const std::int32_t block = ClampIndex(static_cast<std::int32_t>(frame / static_cast<std::uint32_t>(maxFramesPerBlock - 1)), numBlocks);
 
     frame -= static_cast<std::uint32_t>(block * (maxFramesPerBlock - 1));
     const float        localTime = (static_cast<float>(frame) + delta) * frameDuration;
