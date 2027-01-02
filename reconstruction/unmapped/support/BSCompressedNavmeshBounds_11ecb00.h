@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSCompressedNavmeshBounds: CRASHLOGGER_PDB(59818@2026.10.24)
 // NavMeshBoundsTriangle, NavMeshBoundsVertex, BoundingBoxMin, BoundingBoxMax, pTriangles, pVertices, uiNumTriangles, uiNumVertices: as in the merged BSCompressedNavmeshBounds_11ecc00.h, labelled there
+// FromBSNavmeshBounds, arBounds: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged BSCompressedNavmeshBounds_11ecc00.h
 // NiPoint3, g_zeroPoint331c458: from gamebryo/nimain/NiPoint3_331c458.h, labelled there; the community calls the global NiPoint3::Zero
 #pragma once
 
@@ -11,6 +12,8 @@
 
 #include "gamebryo/nimain/NiPoint3_331c458.h"
 
+struct BSNavmeshBounds;
+
 // The bounds of a navmesh packed into bytes. The merged BSCompressedNavmeshBounds_11ecc00.h lacks the constructor.
 struct BSCompressedNavmeshBounds
 {
@@ -18,6 +21,7 @@ struct BSCompressedNavmeshBounds
     struct NavMeshBoundsVertex;
 
     BSCompressedNavmeshBounds();  // compared: 0x11ecb00
+    void FromBSNavmeshBounds(const BSNavmeshBounds& arBounds);  // callee at 0x11ecc00
 
     NiPoint3               BoundingBoxMin;  // 00
     NiPoint3               BoundingBoxMax;  // 0C

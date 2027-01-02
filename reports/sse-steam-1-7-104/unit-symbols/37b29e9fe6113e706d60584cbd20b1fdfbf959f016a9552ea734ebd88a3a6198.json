@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function116b6e0@UI@@QEAAXAEBVBSFixedString@@_N@Z": {
+      "rva": 18265824,
+      "size": 141
+    },
+    "?Function116b9c0@UI@@QEAAXAEBVBSFixedString@@@Z": {
+      "rva": 18266560,
+      "size": 151
+    },
+    "?GetAt@?$BSTHashMap@VBSFixedString@@UUIMenuEntry@@@@QEBA_NAEBVBSFixedString@@AEAUUIMenuEntry@@@Z": {
+      "rva": 18271648,
+      "size": null
+    },
+    "?Release@GRefCountImpl@@QEAAXXZ": {
+      "rva": 13578832,
+      "size": null
+    },
+    "??1UIMenuEntry@@QEAA@XZ": {
+      "rva": 18270592,
+      "size": null
+    },
+    "?Function116f0e0@IMenu@@QEAAXXZ": {
+      "rva": 18280672,
+      "size": null
+    },
+    "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$PointerMapTraits@VBSFixedString@@UUIMenuEntry@@@@@@QEAA_NAEBVBSFixedString@@AEBUUIMenuEntry@@AEAUNoOpPreviousValueFunctor@@@Z": {
+      "rva": 18268080,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function116b6e0@UI@@QEAAXAEBVBSFixedString@@_N@Z",
+        "rva": "0x116b6e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function116b9c0@UI@@QEAAXAEBVBSFixedString@@@Z",
+        "rva": "0x116b9c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAt@?$BSTHashMap@VBSFixedString@@UUIMenuEntry@@@@QEBA_NAEBVBSFixedString@@AEAUUIMenuEntry@@@Z",
+        "rva": "0x116cda0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GRefCountImpl@@QEAAXXZ",
+        "rva": "0xcf3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1UIMenuEntry@@QEAA@XZ",
+        "rva": "0x116c980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function116f0e0@IMenu@@QEAAXXZ",
+        "rva": "0x116f0e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$PointerMapTraits@VBSFixedString@@UUIMenuEntry@@@@@@QEAA_NAEBVBSFixedString@@AEBUUIMenuEntry@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "rva": "0x116bfb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

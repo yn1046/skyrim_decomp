@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/42f7ad723546b65b17257b3fb726d59095352e51c49ee70d73458a6437295963.json",
+  "versions": [
+    {
+      "sha256": "42f7ad723546b65b17257b3fb726d59095352e51c49ee70d73458a6437295963",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function616160@@YA_NPEAUSaveGame_616160@@PEAUForm_616160@@PEAULoadBuf_616160@@@Z",
+        "?g_loadFlags_tls_0x670@@3IA",
+        "?Find_616160@FormMap_616160@@QEAA_NIPEAUFormEntryHandle_616160@@@Z",
+        "?GetType_616160@FormEntry_616160@@QEAAIXZ",
+        "?g_formTypes_616160@@3PAUFormTypeInfo_616160@@A",
+        "?g_unknownType_616160@@3QBDB",
+        "?g_fmtTypeMismatch_616160@@3QBDB",
+        "?LogError_616160@@YAXPEBDZZ",
+        "?Remove_616160@FormMap_616160@@QEAAXI@Z",
+        "?PrepareBuffer_616160@FormEntrySlot_616160@@QEAAXPEAULoadBuf_616160@@@Z",
+        "?GetFlags_616160@FormMap_616160@@QEAA_NIPEAI@Z",
+        "?BeginLoad_616160@LoadBuf_616160@@QEAAIPEAUForm_616160@@I@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?GetWorld_616160@Form_616160@@QEAAPEAU1@XZ",
+        "?RemoveReference@CellReferences_616160@@QEAAXII@Z",
+        "?RemoveReference@ReferencesMap_616160@@QEAAXIIAEBUNiPoint3@@@Z",
+        "?g_fmtNoParent_616160@@3QBDB",
+        "?Remove@MovedReferences_616160@@QEAA_NI@Z",
+        "?FinishLoad_616160@SaveGame_616160@@QEAAX_N@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x88e5b0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "a draft with equal bytes on the merged combat classes, set aside in self-review",
+        "an inline predicate for the ally"
+      ],
+      "still_differs": "the loop asks a flag of the state again that the code around it has asked already",
+      "suspected_cause": "a general inline function of the original that asks for the flag itself",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

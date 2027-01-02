@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@41a00000": {
+      "rva": 28688012,
+      "size": null
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?GetMember@StageCtorInterfacedb0a70@@QEAA_NPEAUStringContextdb0a70@@AEBUStringRefdb0a70@@PEAUValuedb0a70@@@Z": {
+      "rva": 14355056,
+      "size": 852
+    },
+    "?ResolveLowercase@StringNodedb0a70@@QEAAXXZ": {
+      "rva": 13675040,
+      "size": null
+    },
+    "?DropRefs@Valuedb0a70@@QEAAXXZ": {
+      "rva": 13684080,
+      "size": null
+    },
+    "?g_scaleModeKey@@3QBDB": {
+      "rva": 27472048,
+      "size": null
+    },
+    "?CreateStringNode@StringManagerdb0a70@@QEAAPEAUStringNodedb0a70@@PEBD_KI@Z": {
+      "rva": 13671200,
+      "size": null
+    },
+    "?ReleaseNode@StringNodedb0a70@@QEAAXXZ": {
+      "rva": 13674464,
+      "size": null
+    },
+    "?g_scaleMode1@@3QBDB": {
+      "rva": 27472128,
+      "size": null
+    },
+    "?g_scaleMode3@@3QBDB": {
+      "rva": 27472112,
+      "size": null
+    },
+    "?g_scaleMode2@@3QBDB": {
+      "rva": 27472096,
+      "size": null
+    },
+    "?g_scaleMode0@@3QBDB": {
+      "rva": 27472088,
+      "size": null
+    },
+    "?g_alignKey@@3QBDB": {
+      "rva": 27472060,
+      "size": null
+    },
+    "?g_align1@@3QBDB": {
+      "rva": 27472136,
+      "size": null
+    },
+    "?g_align2@@3QBDB": {
+      "rva": 27472140,
+      "size": null
+    },
+    "?g_align3@@3QBDB": {
+      "rva": 27472144,
+      "size": null
+    },
+    "?g_align4@@3QBDB": {
+      "rva": 25432556,
+      "size": null
+    },
+    "?g_align5@@3QBDB": {
+      "rva": 27472148,
+      "size": null
+    },
+    "?g_align6@@3QBDB": {
+      "rva": 27472152,
+      "size": null
+    },
+    "?g_align7@@3QBDB": {
+      "rva": 27472156,
+      "size": null
+    },
+    "?g_align8@@3QBDB": {
+      "rva": 27472160,
+      "size": null
+    },
+    "?g_emptyText@@3QBDB": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?GetMemberBase@StageCtorInterfacedb0a70@@QEAA_NPEAUStringContextdb0a70@@AEBUStringRefdb0a70@@PEAUValuedb0a70@@@Z": {
+      "rva": 13707664,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@41a00000",
+        "rva": "0x1b5be8c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMember@StageCtorInterfacedb0a70@@QEAA_NPEAUStringContextdb0a70@@AEBUStringRefdb0a70@@PEAUValuedb0a70@@@Z",
+        "rva": "0xdb0a70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResolveLowercase@StringNodedb0a70@@QEAAXXZ",
+        "rva": "0xd0aa20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DropRefs@Valuedb0a70@@QEAAXXZ",
+        "rva": "0xd0cd70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleModeKey@@3QBDB",
+        "rva": "0x1a330b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateStringNode@StringManagerdb0a70@@QEAAPEAUStringNodedb0a70@@PEBD_KI@Z",
+        "rva": "0xd09b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNode@StringNodedb0a70@@QEAAXXZ",
+        "rva": "0xd0a7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleMode1@@3QBDB",
+        "rva": "0x1a33100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleMode3@@3QBDB",
+        "rva": "0x1a330f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleMode2@@3QBDB",
+        "rva": "0x1a330e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleMode0@@3QBDB",
+        "rva": "0x1a330d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_alignKey@@3QBDB",
+        "rva": "0x1a330bc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align1@@3QBDB",
+        "rva": "0x1a33108",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align2@@3QBDB",
+        "rva": "0x1a3310c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align3@@3QBDB",
+        "rva": "0x1a33110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align4@@3QBDB",
+        "rva": "0x18411ec",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align5@@3QBDB",
+        "rva": "0x1a33114",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align6@@3QBDB",
+        "rva": "0x1a33118",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align7@@3QBDB",
+        "rva": "0x1a3311c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_align8@@3QBDB",
+        "rva": "0x1a33120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_emptyText@@3QBDB",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMemberBase@StageCtorInterfacedb0a70@@QEAA_NPEAUStringContextdb0a70@@AEBUStringRefdb0a70@@PEAUValuedb0a70@@@Z",
+        "rva": "0xd12990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

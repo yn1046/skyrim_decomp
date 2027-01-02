@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x715850",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "both orders of the compare, casts, accessors and helpers",
+        "other pointer types and orders of the statements"
+      ],
+      "still_differs": "one compare of the request with the current one takes its operands the other way round",
+      "suspected_cause": "another comparison operator of the counted pointer",
+      "best_similarity": 98.03,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

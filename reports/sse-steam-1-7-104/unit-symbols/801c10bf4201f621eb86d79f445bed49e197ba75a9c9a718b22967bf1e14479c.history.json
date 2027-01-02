@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/801c10bf4201f621eb86d79f445bed49e197ba75a9c9a718b22967bf1e14479c.json",
+  "versions": [
+    {
+      "sha256": "801c10bf4201f621eb86d79f445bed49e197ba75a9c9a718b22967bf1e14479c",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__imp_GetCurrentThreadId",
+        "?Function424410@BSFaceGenAnimationData@@QEAAX_N0@Z",
+        "?Reset@BSFaceGenAnimationData@@QEAAXM_N000@Z",
+        "?Lock@SpinLock424410@@QEAAXI@Z",
+        "?Function4249c0@BSFaceGenAnimationData@@QEAAXXZ",
+        "?Function430870@BSFaceGenKeyframeMultiple424410@@QEAA_NM@Z",
+        "?Function4246c0@BSFaceGenAnimationData@@QEAAXPEBM@Z",
+        "?Function246fe0@@YAXPEAUEntry424410@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6641ebb78e00a7c0cd237e0f8a51e7014fa6ae7f34f5a4506294a530098e139e.json",
+  "versions": [
+    {
+      "sha256": "6641ebb78e00a7c0cd237e0f8a51e7014fa6ae7f34f5a4506294a530098e139e",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?WriteBytes14082b0@@YA?AVJsonWriter1300540@@AEBVBytesNode14082b0@@@Z",
+        "__security_cookie",
+        "?Function13da690@@YA_K_K@Z",
+        "??$_Resize@V<lambda_e7066c1af4c51a8117cfa2738d28ecb3>@@@?$vector@DU?$Alloc_1268070@D@@@std@@AEAAX_KV<lambda_e7066c1af4c51a8117cfa2738d28ecb3>@@@Z",
+        "?Copy@CheckedCopy1408590@@SAHPEAX_KPEBX1@Z",
+        "memset",
+        "?EncodeBase64_13da400@@YA_KPEBXPEAD_KH@Z",
+        "??0JsonWriter1300540@@QEAA@XZ",
+        "?SetValue@TextBuffer1407990@@QEAAXPEBD@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "__security_check_cookie",
+        "??1EncodedText14082b0@@QEAA@XZ",
+        "??1JsonWriter1300540@@QEAA@XZ"
+      ]
+    }
+  ]
+}

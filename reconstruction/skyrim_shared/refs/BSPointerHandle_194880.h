@@ -10,6 +10,7 @@
 // BSHandleRefObject::DecRefCount, kRefCountMask, BSPointerHandle, BSPointerHandleManagerInterface, GetSmartPointer, a_handle, a_rhs: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSPointerHandle::handle, BSPointerHandleSmartPointer, HandleManager17ebe0, HandleEntry, HandleEntry::flags, HandleEntry::unk04, HandleEntry::ptr, g_handleTable, BSPointerHandleLookup, Lookup, kIndexMask, kAgeMask, kInUseBit, kIndexShift, index, age, entry, a_object, a_out, T, Manager: STANDIN GUESS(low); the names of the merged skyrim_shared/refs/BSPointerHandleLookup.h
 // That merged header has the handle without constructors, and brings a pointer that cannot be copied and a counted base without its own base; the units here copy pointers and pass handles by value.
+// BSPointerHandle::operator bool: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the name only
 // DeleteThis, NiPointer, NiRefObject: from the included headers, labelled there
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140010000_9_f4_mbstarray.cpp:35 resembles BSPointerHandle::operator= (found by the origin check; nothing was adapted from it; CC0-1.0)
 #pragma once
@@ -54,6 +55,9 @@ public:
         handle = a_rhs.handle;
         return *this;
     }
+
+    // Whether the handle stands for anything.
+    explicit operator bool() const { return handle != 0; }
 
     std::uint32_t handle;  // 00
 };

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6da271bae418136144f8a5e76a580986cc7bfa64f3f0737d18aa56f4216244fa.json",
+  "versions": [
+    {
+      "sha256": "6da271bae418136144f8a5e76a580986cc7bfa64f3f0737d18aa56f4216244fa",
+      "base": null,
+      "added": [
+        "__imp_WaitForSingleObjectEx",
+        "__imp_SetEvent",
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Function15954f0@@YAXPEAUMonitor_15954f0@@@Z",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?Pop@EntryRing_15954f0@@QEAAPEAUEntry_15954f0@@XZ",
+        "?Push@EntryRing_15954f0@@QEAAXPEAUEntry_15954f0@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

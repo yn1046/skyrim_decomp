@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/18152886281ed77df67d96a8208991737482fb37824123098d582cc0f82ed222.json",
+  "versions": [
+    {
+      "sha256": "18152886281ed77df67d96a8208991737482fb37824123098d582cc0f82ed222",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function141e1b0@@YAXPEAUCallback_141e1b0@@PEAUResponse_141e1b0@@@Z",
+        "__security_cookie",
+        "?g_status1000_141e1b0@@3QBDB",
+        "?g_status1001_141e1b0@@3QBDB",
+        "?g_status1002_141e1b0@@3QBDB",
+        "?g_status1003_141e1b0@@3QBDB",
+        "?g_status1007_141e1b0@@3QBDB",
+        "?g_status1008_141e1b0@@3QBDB",
+        "?g_status1009_141e1b0@@3QBDB",
+        "??_C@_00CNPNBAHC@@",
+        "?g_twoTextFormat_141e1b0@@3QBDB",
+        "?Format@?$InlineString_141e1b0@$0EA@$0A@@@QEAAAEAU1@PEBDZZ",
+        "?Append@?$InlineString_141e1b0@$0EA@$00@@QEAAXPEBD_K@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "??0?$InlineString_141e1b0@$0CAA@$00@@QEAA@PEBD@Z",
+        "?SetMessage@Result_141e1b0@@QEAAX$$QEAUText200_141e1b0@@@Z",
+        "?Append@?$InlineString_141e1b0@$0CAA@$00@@QEAAXPEBD_K@Z",
+        "?HandleSuccess@Callback_141e1b0@@QEAAXPEAUPayload_141e1b0@@@Z",
+        "?Lock_141e1b0@@YAXPEAULockObj_141e1b0@@@Z",
+        "??$_Emplace_reallocate@U?$Holder_141e1b0@UQueuedResult_141e1b0@@@@@?$vector@U?$Holder_141e1b0@UQueuedResult_141e1b0@@@@V?$StdAllocator12dba20@U?$Holder_141e1b0@UQueuedResult_141e1b0@@@@@@@std@@QEAAPEAU?$Holder_141e1b0@UQueuedResult_141e1b0@@@@QEAU2@$$QEAU2@@Z",
+        "?Unlock_141e1b0@@YAXPEAULockObj_141e1b0@@@Z",
+        "__security_check_cookie",
+        "??1?$InlineString_141e1b0@$0EA@$0A@@@QEAA@XZ",
+        "??1?$InlineString_141e1b0@$0EA@$00@@QEAA@XZ",
+        "??1Text200_141e1b0@@QEAA@XZ",
+        "??1?$Holder_141e1b0@UQueuedResult_141e1b0@@@@QEAA@XZ",
+        "??1?$vector@DV?$StdAllocator12dba20@D@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}
