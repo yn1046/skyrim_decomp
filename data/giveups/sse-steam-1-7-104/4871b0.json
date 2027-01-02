@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4871b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Modeled the path request with two handle resolutions, a scoped allocation context and separate direct and special paths."
+      ],
+      "still_differs": "Several saved registers differ across the initial resolution and path update, with different cleanup call boundaries.",
+      "suspected_cause": "The pointer assignment and temporary path lifetimes likely affect the compiler inlining budget.",
+      "best_similarity": 48.34,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

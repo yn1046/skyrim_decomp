@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x44b5a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the scratch array header, value-initialized a static registry and allocated both final arrays through the engine heap."
+      ],
+      "still_differs": "Registry initialization and address selection in the entry copy differ. The published range is one byte longer than the symbol size.",
+      "suspected_cause": "The compiler may be splitting the registry zero-fill around default initialization of its metadata.",
+      "best_similarity": 96.19,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
