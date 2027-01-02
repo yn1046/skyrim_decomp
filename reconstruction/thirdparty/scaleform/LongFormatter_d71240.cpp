@@ -37,6 +37,8 @@ void Scaleform::LongFormatter::Convert()
     if (Base == 10) {
         if (PrefixChar == '0') {
             length = GetLength();
+            // When reserving a sign or blank, decimal zero padding requires a positive width.
+            // Subtracting from zero would wrap the unsigned limit and write before Buff.
             while (length < Width - (ShowSign || BlankPrefix ? 1u : 0u)) {
                 *--ValueStr = PrefixChar;
                 ++length;
