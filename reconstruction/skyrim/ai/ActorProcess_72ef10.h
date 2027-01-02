@@ -1,10 +1,9 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names and layout; a name of a 2013 linker map (sibling symbol map); sibling sources momusdigital/fnv_decomp@2b07cb3e, momusdigital/f3_decomp@f5bac1b5 and momusdigital/f4_decomp@ac7151ed; merged units of this project; the pinned image listing).
 // Code origin: reconstructed from the pinned image listing; the list bodies are adapted as named under Adapted bodies.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: BSSimpleList::~BSSimpleList, GetItem, RemoveAll, RemoveHead, IsEmpty and Remove, the template as in the merged skyrim/ai/ActorProcess_726820.h
+// Adapted bodies: BSSimpleList::~BSSimpleList, RemoveAll, RemoveHead, IsEmpty and Remove, the template as in the merged skyrim/ai/ActorProcess_726820.h
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/bssimplelist.inl:62
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/bssimplelist.inl:81
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:5561 (BSSimpleList::GetItem; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140390000_8_o2.cpp:557
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e605f0.cpp:162 (BSSimpleList::RemoveHead resembles it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/bssimplelist.cpp:91 resembles BSSimpleList::~BSSimpleList (found by the origin check after drafting; not opened; nothing was adapted from it; CC0-1.0)
@@ -16,7 +15,6 @@
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTList.h:188, for BSSimpleList::~BSSimpleList (found by the origin check after drafting; not opened; nothing was adapted from it; MIT)
 // BSSimpleList, BSSimpleList::item, BSSimpleList::next, node: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSSimpleList::RemoveAll, BSSimpleList::RemoveHead, BSSimpleList::IsEmpty: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
-// BSSimpleList::GetItem: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
 // BSSimpleList::Remove: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSSimpleList::DestroyCallback, a_item, a_destroy, a_context, previous, after: GUESS(low)
 // ActorProcess, ActorProcess::middleLow, ActorProcess::middleHigh, ActorProcess::high, ActorProcess::currentPackage, ActorPackage, ActorPackage::packageLock, ActorPackage::package, ActorPackage::modifiedPackageFlag, MiddleLowProcessData, MiddleLowProcessData::hourPackageEvaluated, MiddleHighProcessData, runOncePackage, objects: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; only the members used here are declared
@@ -25,6 +23,7 @@
 // hRef, pObject, bSteal, bKill: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/ActorProcess_726820.h
 // iAmount, ObjectRefHandle::handle: STANDIN GUESS(low); as in the merged skyrim/ai/ActorProcess_726820.h
 // ObjectRefHandle, Actor::actorState1, GetSitSleepState, GetActorBase: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorPackage::Clear: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/ActorProcess_6eac50.h
 // GetCurrentPackage: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESForm, FormType, FormType::NPC, TESForm::formType: from skyrim_shared/forms/TESForm.h, labelled there
 // Calendar, Calendar::GetHour, g_calendar21a05d0: from skyrim_shared/world/Calendar_785fe0.h, labelled there
@@ -59,9 +58,6 @@ public:
 
     // An empty list is a head without an item and without a next link.
     bool IsEmpty() const { return !next && !item; }
-
-    // The first element.
-    T GetItem() const { return item; }
 
     // Drops every element; the other nodes go to the callback, or are deleted when there is none.
     void RemoveAll(DestroyCallback a_destroy, void* a_context)  // out-of-line copy: 0x17f6b0

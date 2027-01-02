@@ -1,7 +1,8 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB names; CommonLibSSE-NG declarations and adapted body through the included headers).
 // Code origin: original reconstruction from the pinned image listing, with the adapted body listed below; no Scaleform SDK source was used.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// GASTransformObject, GASTransformObject::GetMemberRaw: STANDIN GUESS(low); slot 0x04 of the script interface; CrashLogger calls the function GetSpecialTransformProperty
+// GASTransformObject, GASTransformObject::GetMemberRaw: STANDIN GUESS(low); slot 0x04 of the script interface
+// GetSpecialTransformProperty, the name of the function there: CRASHLOGGER_PDB(59818@2026.10.24); not used, the slot has the name of the base
 // GASTransformObject::ResolveTarget, GASTransformObject::ConcatenateColorTransforms, GASTransformObject::ConcatenateMatrices: GUESS(low)
 // GASTransformObject::movieRoot, GASTransformObject::target, GASTransformObject::matrix, GASTransformObject::colorTransform, GASTransformObject::pixelBounds: GUESS(low)
 // CharacterMatrixdaaaf0, CharacterMatrixdaaaf0::CharacterMatrixdaaaf0, CharacterMatrixdaaaf0::Prepend: GUESS(low) STANDIN
@@ -38,7 +39,7 @@ public:
         ty = a_other.ty;
     }
 
-    void Prepend(const CharacterMatrixdaaaf0& a_first);     // callee at 0xd039e0
+    CharacterMatrixdaaaf0& Prepend(const CharacterMatrixdaaaf0& a_first);  // callee at 0xd039e0
 };
 
 // A character on the display list. Partial view.

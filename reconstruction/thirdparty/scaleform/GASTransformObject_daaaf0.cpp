@@ -5,6 +5,7 @@
 // 0xdaaaf0 GASTransformObject::GetMemberRaw
 // CI hash: 0xdaaaf0 ?GetMemberRaw@GASTransformObject@@UEAA_NPEAVGASEnvironment@@AEBVASConstString@@PEAVGASValue@@@Z
 // Adapted bodies, MIT and treated as adapted: CollectedPtr::~CollectedPtr, shaped like CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GPtr.h:77.
+// RoundToPixels, a_twips, kTwipsPerPixel: GUESS(low)
 #include "GASTransformObject_daaaf0.h"
 
 #include <cstring>

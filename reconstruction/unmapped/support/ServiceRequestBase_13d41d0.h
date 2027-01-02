@@ -9,8 +9,6 @@
 // FixedText13d4ab0: from unmapped/buffers/FixedText13d4ab0.h, labelled there
 // Parts1384710: GUESS(low) STANDIN; as in unmapped/buffers/InlineWideText12ddcc0.cpp
 // begin, end: GUESS(low)
-// Unk_0F: GUESS(low) STANDIN; the name of unmapped/support/ServiceRequest.h
-// HttpTarget13de1f0, Function13de1f0, hasNoTimeout, timeout, hasTimeout, a_target, a_callback, a_isRefresh, a_request: GUESS(low); by their use in 0x13de1f0
 // Adapted bodies: none.
 #pragma once
 
@@ -126,8 +124,6 @@ struct RequestMark : FixedText<0x20>
     std::size_t Length() const { return length; }
 };
 
-struct HttpTarget13de1f0;
-
 // ServiceRequestBase with the lists of fields whose values are replaced by stars when the message is logged.
 // guess: the last two lists do for the answer what the first two do for the request.
 // ServiceRequest.h keeps this part as unnamed bytes (unk01378), so the class there cannot express these functions.
@@ -150,7 +146,6 @@ public:
     virtual std::size_t    GetBodyLength2() const;                      // 0C
     virtual bool           Unk_0D() const;                              // 0D
     virtual const wchar_t* GetUnk3B8() const;                           // 0E, the path
-    virtual bool           Unk_0F() const;                              // 0F
 
     void HideRequestList(const char* a_field);    // compared: 0x13d41d0
     void HideRequestValue(const char* a_field);   // at 0x13d4330, declared only
@@ -165,9 +160,6 @@ public:
     // guess: writes the JSON body with the values of the hidden fields replaced.
     void WriteBody13d5330(FixedText13d4ab0& a_out);  // callee at 0x13d5330
 
-    // Opens the request on a connection, sets it up and adds its headers. Returns 0 or the error.
-    std::uint64_t Function13de1f0(const HttpTarget13de1f0& a_target, void* a_callback, bool a_isRefresh, void** a_request);  // compared: 0x13de1f0
-
     // The name of this request's method as it is sent.
     const wchar_t* MethodName() const { return g_methodNames20d61a0[method]; }
 
@@ -175,17 +167,14 @@ public:
     std::int32_t                method;           // 003B0, the place of its name in g_methodNames20d61a0
     InlineText<wchar_t, 0x7D0>  unk003B8;         // 003B8
     HeaderList13772d0           headers;          // 01378
-    bool                        hasNoTimeout;     // 21798
-    std::uint64_t               timeout;          // 217A0
-    bool                        hasTimeout;       // 217A8
-    std::uint8_t                unk217A9[0x17];   // 217A9
+    std::uint8_t                unk21798[0x28];   // 21798
     bool                        hidesHeaders;     // 217C0, set: the log never shows the values of secret headers
     RequestMark                 hiddenAfter;      // 217C8, what follows this text in the log line is replaced by stars
     FieldNameList<10> hiddenRequestValues;   // 217F8
     FieldNameList<10> hiddenRequestLists;    // 219E0
     FieldNameList<10> hiddenResponseValues;  // 21BC8
     FieldNameList<10> hiddenResponseLists;   // 21DB0
-    bool              unk21F98;              // 21F98
+    std::uint64_t     unk21F98;              // 21F98
     std::uint64_t     playerId;              // 21FA0, 0: the request is for no player
     std::uint64_t     secondPlayerId;        // 21FA8
     std::uint64_t     outputPlayerId;        // 21FB0
