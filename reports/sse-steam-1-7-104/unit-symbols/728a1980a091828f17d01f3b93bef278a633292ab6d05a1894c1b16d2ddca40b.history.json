@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/728a1980a091828f17d01f3b93bef278a633292ab6d05a1894c1b16d2ddca40b.json",
+  "versions": [
+    {
+      "sha256": "728a1980a091828f17d01f3b93bef278a633292ab6d05a1894c1b16d2ddca40b",
+      "base": null,
+      "added": [
+        "?Start@ThreadStarter1345dd0@@QEAAPEAUStartedThread1345dd0@@_K@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7ThreadTask1347f50@@6B@",
+        "?g_text1af1b70@@3QBDB",
+        "?Launch1385700@StartedThread1345dd0@@QEAA_KPEBDI0@Z"
+      ]
+    }
+  ]
+}

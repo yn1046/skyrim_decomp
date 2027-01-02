@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "b669b3c205c2708b0ad5636ca71422d1ce3e1cb8b042e5f001239b12597bcc1b",
+        "object_sha256": "4134681cfcd5cf90b7775b1766aee53292a7bfb16d5670af488c806b229e6908",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsinput/BSInputDeviceManager_cf97b0.cpp",
@@ -37,7 +37,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a7791fe1b01167070684a5a93a8f475e81c2f5e7",
+    "base_sha": "03d097a37ddd80f4f83ad030e72c3bb9df6d5ef5",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -48,7 +48,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "7c50cb2040a4367adbe02561416453234d49bfc0",
+    "head_sha": "68d989975595e6ff487b589dfe7d9e364e130fda",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -61,10 +61,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53348840639,
+    "run_id": 53360062734,
     "rva": "0xcf97b0",
     "schema": 2,
-    "source_sha256": "5207fa57c8c0defc40b700c3c905c7f1608de7321f2293f5c333d2d6aab0514d",
+    "source_sha256": "ca25feb34f350d83596028e5de8e075925d39b84d8e007e26168dd1142419a81",
     "status": "pass",
     "symbols": [
       "?Functioncf97b0@BSInputDeviceManager@@QEAA_NXZ"
@@ -99,7 +99,7 @@
         "candidate": {
           "code_section_sha256": "9d9a5113b42150b12ab26a9ef47ee6f0e9fea35a254de83e037f11a4bd49df0e",
           "code_sections": 1,
-          "object_sha256": "b669b3c205c2708b0ad5636ca71422d1ce3e1cb8b042e5f001239b12597bcc1b"
+          "object_sha256": "4134681cfcd5cf90b7775b1766aee53292a7bfb16d5670af488c806b229e6908"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -162,7 +162,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsinput/BSInputDeviceManager_cf97b0.cpp",
-          "source_revision": "5207fa57c8c0defc40b700c3c905c7f1608de7321f2293f5c333d2d6aab0514d"
+          "source_revision": "ca25feb34f350d83596028e5de8e075925d39b84d8e007e26168dd1142419a81"
         },
         "symbol_map_sha256": "f51248f119218191a78d5a5d6d0d3505564bf892c3351a1c78cb591444758c69",
         "target": {
@@ -175,7 +175,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bsinput/BSInputDeviceManager_cf97b0.cpp",
-    "digest": "5207fa57c8c0defc40b700c3c905c7f1608de7321f2293f5c333d2d6aab0514d",
+    "digest": "ca25feb34f350d83596028e5de8e075925d39b84d8e007e26168dd1142419a81",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsinput/BSInputDeviceManager_cf97b0.cpp",
