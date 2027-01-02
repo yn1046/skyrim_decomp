@@ -7,8 +7,7 @@
 // textureUsage, GRect, GImage, GImageInfo, image, targetWidth, targetHeight, releaseImage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ImageTexUsage, kWrap, format, width, height, pitch, data, dataSize, mipMapCount, colorMap, GColor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GAtomicInt: from GFxSpriteDef_d5a700.h, labelled there
-// GTextureMapRect, GTextureUpdateRect, AddRef, Release: GUESS(low)
-// format, width, height, pitch, data, dataSize, mipMapCount, unk20, GetRow, a_row: GUESS(low); the members as in unmapped/support/FreeFunction_e696f0.h
+// GTextureMapRect, GTextureUpdateRect, AddRef, Release, GetRow, a_row: GUESS(low)
 #pragma once
 
 #include "GFxSpriteDef_d5a700.h"
@@ -114,6 +113,9 @@ static_assert(sizeof(GImageInfoBaseImpl) == 0x28, "GImageInfoBaseImpl size");
 class GImageBase
 {
 public:
+    // Gives the first pixel of a row.
+    std::uint8_t* GetRow(std::uint32_t a_row) { return data + a_row * pitch; }
+
     std::uint32_t      format;       // 00
     std::uint32_t      width;        // 04
     std::uint32_t      height;       // 08
@@ -127,18 +129,6 @@ static_assert(sizeof(GImageBase) == 0x38, "GImageBase size");
 
 // A picture in the memory of the program that counts its owners.
 class GImage : public GRefCountNTSImpl, public GImageBase
-// Describes a block of pixels: their format, their size and where they are.
-    // Gives the first pixel of a row.
-    std::uint8_t* GetRow(std::uint32_t a_row) { return data + a_row * pitch; }
-    std::uint32_t format;       // 00
-    std::uint32_t width;        // 04
-    std::uint32_t height;       // 08
-    std::uint32_t pitch;        // 0C, the bytes from one row to the next
-    std::uint8_t* data;         // 10
-    std::uint32_t dataSize;     // 18
-    std::uint32_t mipMapCount;  // 1C
-    std::uint64_t unk20[3];     // 20
-// Pixels in the memory of the program, shared by counted references.
 {
 };
 static_assert(sizeof(GImage) == 0x48, "GImage size");
