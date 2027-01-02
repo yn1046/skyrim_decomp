@@ -19,4 +19,4 @@ Compared the receiver owners, argument stack and two invocation paths using the 
 
 ## Spelling that fixed it
 
-Keep the array owner local to argument preparation. In the frame constructor set the ownership flags and clear the two pointers before recording the environment, count and stack index.
+Declare the array owner after preparing the receiver. Keep it alive through invocation, stack cleanup and result assignment. In the frame constructor set the ownership flags and clear the two pointers before recording the environment, count and stack index.
