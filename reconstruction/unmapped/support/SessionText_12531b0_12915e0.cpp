@@ -1,6 +1,6 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; through the included headers: community headers, CrashLogger PDB names and the public Fallout 4 sibling decompilation).
 // Code origin: original, from the pinned image listing; the shared types come from the included merged headers.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x12915e0 SessionText_12531b0::GetText
 // CI hash: 0x12915e0 ?GetText@SessionText_12531b0@@QEAAXAEAUFixedText_12531b0@@@Z

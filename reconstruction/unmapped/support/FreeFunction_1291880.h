@@ -44,7 +44,7 @@ struct FixedText_1291880
         }
     }
 
-    // Formats into the string. Returns the length of the uncut text, or -1 when the formatting fails.
+    // Formats into the string.
     int Format(const char* a_format, ...);  // callee at 0x1291c00, declared only
 
     char          buffer[kCapacity];  // 00

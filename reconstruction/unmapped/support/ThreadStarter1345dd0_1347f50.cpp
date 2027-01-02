@@ -6,7 +6,8 @@
 // Adapted bodies: StartedThread1345dd0::Start, from Owner13446c0::Function13446c0 (unmapped/support/Owner13446c0_13446c0.cpp) of this project
 #include "ThreadStarter1345dd0_1347f50.h"
 
-// Starts a_count threads, each for one element of the pool, and returns what it keeps of them; null without a pool or when the pool has fewer elements.
+// Starts a_count threads, each for one element of the pool, and returns what it keeps of them; null without a pool, or when the last thread would be more than one element past the end of it.
+// BUG: the test is off by one: it lets the last thread have the place just after the last element.
 // BUG: the places in the returned array are counted from the first element of the pool, not from firstIndex.
 StartedThread1345dd0* ThreadStarter1345dd0::Start(std::size_t a_count)
 {

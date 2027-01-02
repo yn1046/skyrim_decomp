@@ -4,14 +4,12 @@
 // Adapted bodies: none
 // BNETRequester::BundlePreviewRequestResponse, BSPlatform::Vccs::BundlePreviewInfo: EXE_RTTI; the second name comes from a std::function table, its use as the content here is inferred
 // BundlePreviewRequestResponse::content: GUESS(low)
-// StdElement1287910: from the included header, labelled there
 // BundlePreviewInfo::Amount, BundlePreviewInfo::Entry, text and the other members: GUESS(low) STANDIN; types and offsets come from its copy constructor and destructor, the meanings are unknown
 #pragma once
 
 #include <string>
 #include <vector>
 
-#include "../../std/StdElement1287910.h"
 #include "BNETRequester_5f8e60.h"
 
 namespace BSPlatform
@@ -22,7 +20,7 @@ namespace Vccs
 class BundlePreviewInfo
 {
 public:
-    using Entry = StdElement1287910;  // a text and two lists
+    struct Entry;  // 0x40 bytes, holds a text and two lists
 
     // A text between two pairs of numbers.
     struct Amount
@@ -35,7 +33,7 @@ public:
     };
     static_assert(sizeof(Amount) == 0x30, "Amount size");
 
-    BundlePreviewInfo(const BundlePreviewInfo& a_other);  // compared: 0x1286690
+    BundlePreviewInfo(const BundlePreviewInfo& a_other);  // callee at 0x1286690, declared only
     ~BundlePreviewInfo();
 
     BSStringT_5f8e60 unk00;     // 000
