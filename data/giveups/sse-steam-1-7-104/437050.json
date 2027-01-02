@@ -35,6 +35,23 @@
         "kind": "note",
         "ref": "docs/cookbook-notes/437050-morph-vertex-runs.md"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "a draft with equal bytes on the merged face classes, set aside in self-review",
+        "the test of the number of runs inside the accessor"
+      ],
+      "still_differs": "the same test without effect as in 0x437520",
+      "suspected_cause": "the same accessor",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

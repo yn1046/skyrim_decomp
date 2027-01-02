@@ -1,14 +1,10 @@
-// Source exposure: mixed (Fallout 4 sibling decompilation; community declarations; the executable's run-time type information; the pinned image listing).
+// Source exposure: mixed (Fallout 4 sibling decompilation; community declarations; the pinned image listing).
 // Code origin: the body is adapted from the Fallout 4 decompilation; layout, offsets and callees come from the pinned image listing.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140680000_4_f4.cpp:127
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSFaceGenBaseMorphExtraData, NiExtraData, BSDynamicTriShape, BSGeometry: EXE_RTTI
 // BSFaceGenBaseMorphExtraData::BSFaceGenBaseMorphExtraData, BSGeometry::AsDynamicTriShape: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // NiRefObject, NiRefObject::_refCount, NiExtraData::name, BSFixedString, BSFixedString::_data, NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140680000_2_f4.cpp:105 (the name of AccessBaseVerts only; CC0-1.0)
-// BSFaceGenBaseMorphExtraData::AccessBaseVerts: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// BSFaceGenBaseMorphExtraData::Get, a_object: GUESS(low)
-// BSDynamicTriShape::Functionefd7c0, a_positions, a_updateBound, a_accessor: GUESS(low); as in gamebryo/nimain/BSDynamicTriShape.h, which compares the function
 // TriFileData, TriFileData::extraVertices, VertexArray, VertexArray::data, VertexArray::capacity, VertexArray::size, VertexArray::Data: GUESS(low)
 // BSDynamicTriShape::LockDynamicData, BSDynamicTriShape::UnlockDynamicData, UnpackVertices_1018b60, g_baseMorphDataName31e76a8: GUESS(low)
 // BSGeometry::Slot01 to BSGeometry::Slot0B, BSGeometry::unk08, BSGeometry::vertexCount, TriFileData::unk00, a_name, a_vertices, a_out, a_count: GUESS(low)
@@ -63,7 +59,6 @@ public:
 static_assert(sizeof(NiExtraData) == 0x18, "NiExtraData size");
 
 class BSDynamicTriShape;
-class NiAVObject;
 
 // Partial view: only the cast and the number of vertices.
 class BSGeometry
@@ -93,7 +88,6 @@ class BSDynamicTriShape : public BSGeometry
 public:
     void* LockDynamicData();    // callee at 0xefd6b0, declared only
     void  UnlockDynamicData();  // callee at 0xefd710, declared only
-    void  Functionefd7c0(const NiPoint3* a_positions, bool a_updateBound);  // callee at 0xefd7c0, declared only
 };
 
 // Unpacks the vertices of a mesh into points.
@@ -136,12 +130,6 @@ class BSFaceGenBaseMorphExtraData : public NiExtraData
 public:
     BSFaceGenBaseMorphExtraData(BSGeometry* a_mesh, const TriFileData& a_data);  // compared: 0x438a50
     ~BSFaceGenBaseMorphExtraData() override;                                     // 00
-
-    // The unchanged vertices that an object carries, or null without an object. The image expands this step, test included, in
-    // the functions at 0x437520 and 0x437b80, which apply the two kinds of morphs.
-    static BSFaceGenBaseMorphExtraData* Get(const NiAVObject* a_object);
-
-    NiPoint3* AccessBaseVerts(CompactingStoreAccessor& a_accessor) const;  // callee at 0x438cd0, declared only
 
     NiPoint3*     vertexData;        // 18
     std::uint32_t vertexCount;       // 20

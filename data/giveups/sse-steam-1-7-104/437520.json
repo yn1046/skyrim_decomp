@@ -35,6 +35,23 @@
         "kind": "note",
         "ref": "docs/cookbook-notes/437520-morph-value-index.md"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "a draft with equal bytes on the merged face classes, set aside in self-review",
+        "the test of the number of runs inside the accessor, and other orders of the reads"
+      ],
+      "still_differs": "the original tests the number of runs before it forms the address of the list, a test without effect that the match needs",
+      "suspected_cause": "an accessor of the original that gets the number",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
