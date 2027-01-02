@@ -29,7 +29,8 @@
 // a_isStealing, a_setOwner, a_removeOwner: GUESS(low); after abStealing, abowner and abRemoveOwnership in the code of the cited sibling body
 // Function23a960, AsActor, GetFormFlag, kActorFormType, ItemsInList, GetFirstExtraList, FindEntry, a_bit, a_size, a_charge, a_changes, a_extra, a_extraList, a_node, a_unk2, a_extraNode, a_isLast, a_isRestart, a_keepQuestItems, a_moveTo, a_reference, a_dropLocation, a_rotation, a_refFormID, unk*: GUESS(low)
 // searching, node, extraNode, extra, ref, lock: GUESS(low); locals, like entry of FindEntry and count of ItemsInList
-// ExtraDataList::GetLeveledItem, ExtraDataList::Function16eca0, InventoryEntryData::GetCountDelta, InventoryEntryData::SetCountDelta, InventoryChanges::Function23c830: GUESS(low)
+// InventoryEntryData::GetCountDelta, InventoryEntryData::SetCountDelta: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); as in the merged ItemList_930a00.h
+// ExtraDataList::GetLeveledItem, ExtraDataList::Function16eca0, InventoryChanges::Function23c830: GUESS(low)
 #pragma once
 
 #include <cstddef>

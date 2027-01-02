@@ -13,7 +13,7 @@
 // CallPropertyAccessor, QueueFunctionCall, RemoveStack, NewStack, NewStack::NewStack: GUESS(low)
 // Register, Add, g_idWarning14bcb20: GUESS(low); as in the merged unmapped/support/ScriptStackRegistry14bcb20.h
 // ArgumentStorage, ArgumentCount, ArgumentCount::IAllocatorFunctor, ArgumentCount::size, ArgumentStorage::data, ArgumentStorage::capacity, ArgumentArray, ArgumentArray::Reserve, ArgumentArray::Add: GUESS(low) STANDIN
-// ArgumentCount::InitialReserve: CRASHLOGGER_PDB(59818@2026.10.24)
+// InitialReserve: CRASHLOGGER_PDB(59818@2026.10.24); there BSTArrayBase::InitialReserve
 // ArgumentCount::AddUninitialized: SYMBOLS(tesv-2013-map); as BSTArrayBase::AddUninitialized in the included bsscript/BSTHashMap_14b0e40.h
 // Function14c9aa0, a_object, a_unused: GUESS(low); as in the merged bsscript/FreeFunction_14c9aa0.h
 // IFuncCallQuery: from bsscript/CodeTasklet_14d16e0.h, labelled there

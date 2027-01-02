@@ -5,7 +5,8 @@
 // The adapted body of ActorMover::BuildRequest: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140f219a0.cpp:412
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1411daf60.cpp:234 resembles MovementParameters::operator new (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
-// ActorMover, ActorMover::BuildRequest: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/movement/ActorMover_78fd60.h
+// ActorMover: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim/ai/movement/ActorMover_78fd60.h
+// ActorMover::BuildRequest: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/movement/ActorMover_78fd60.h
 // MovementParameters, MovementParameters::MovementParameters, PlayerCharacter::IsActorFollowingPlayer: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // PlayerCharacter: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MovementParameters::maxSpeed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the name of a member of another class there

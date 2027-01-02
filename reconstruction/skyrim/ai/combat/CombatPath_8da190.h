@@ -35,10 +35,12 @@
 // BSPathingAvoidNode: CRASHLOGGER_PDB(59818@2026.10.24); declared only
 // BSPathingAvoidNodeArray, BSPathingGoal::SetGoalRadius, Actor::GetNormalizedAcceleration, Actor::GetNormalizedDeceleration, Actor::GetNormalizedAngleAcceleration: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSTSmartPointer<BSPathingAvoidNodeArray>, _ptr, a_ptr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the form of the merged skyrim_shared/pathfinding/BSPathingRequest_11cbb10.h
-// IMovementParameters::GetSpeed, IMovementParameters::GetAcceleration, IMovementParameters::GetDeceleration, IMovementParameters::GetAngleAcceleration, IMovementParameters::GetMaxRotationSpeed, IMovementParameters::GetType: GUESS(low); as in the merged skyrim/ai/combat/CombatPath_8d9950.h
+// IMovementParameters::GetSpeed: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/movement/MovementAgentPathFollowerStandard_11d0630.h
+// IMovementParameters::GetAcceleration, IMovementParameters::GetDeceleration, IMovementParameters::GetAngleAcceleration, IMovementParameters::GetMaxRotationSpeed, IMovementParameters::GetType: GUESS(low); as in the merged skyrim/ai/combat/CombatPath_8d9950.h
 // Actor::equippedWeight, Actor::boolFlags, Actor::IsAMount, Actor::GetHandle, Actor::GetRace: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kIsAMountBit: GUESS(low); the place of the flag kIsAMount of the community header
-// Actor::GetStrideScale6860d0, Actor::Function673b90, Actor::Function674540, BSPathingGoal::SetLocation, SetFlag, Release: GUESS(low)
+// Actor::GetStrideScale6860d0, Actor::Function673b90, Actor::Function674540, BSPathingGoal::SetLocation, SetFlag: GUESS(low)
+// BSTSmartPointer::Release: GUESS(low); after BSTSmartPointerIntrusiveRefCount::Release, which it calls
 // a_location, a_radius, a_set, a_object, a_actorID, a_doubled, a_plain, a_outRider, ownerData, old: GUESS(low)
 // Adapted bodies: BSTSmartPointer<BSPathingAvoidNodeArray>::operator=, from the merged skyrim_shared/pathfinding/BSPathingRequest_11cbb10.h; the null test of its destructor and BSPathingGoal::SetLocation, after AvoidNodesPtr and SetEnd of f4g_140f219a0.cpp (CC0-1.0); the release of BSPathingAvoidNodeArray follows the merged unmapped/support/Base502970_4ee980.cpp, its destructor the merged unmapped/support/Owner46cf60_46cf60.cpp. BSTSmartPointer::operator= resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:141 (found by the origin check; not opened; nothing was adapted from it; MIT)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140f219a0.cpp:119

@@ -25,8 +25,9 @@
 // SizeOf32: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Entry::next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CategoryMap: GUESS(low) STANDIN; the name of the merged skyrim/interface/ConstructibleObjectMenu_9194a0.h, whose table has no lookup; the image copies it with the constructor that bscore/BSTHashMap_8919f0.h compares
+// Begin, End: SYMBOLS(tesv-2013-map); as in the merged skyrim/interface/CraftingSubMenu_918c30.h
 // CategoryMap::Entry, CategoryMap::Table, CategoryMap::Find, CategoryMap::unk00, table, Entry::key, Entry::value, Table::unk00, capacity, freeCount, lastFree, sentinel, Table::unk18, Table::entries: GUESS(low)
-// BSTArrayPosition, BSTArrayWithPositions, AddFromArgument, Sort, Begin, End, GetCreatedItem, Function917370, Function91fa20: GUESS(low)
+// BSTArrayPosition, BSTArrayWithPositions, AddFromArgument, Sort, GetCreatedItem, Function917370, Function91fa20: GUESS(low)
 // kAlchemyItemFormType, kConstructibleObjectFormType, kFormTypeCount, kFoodFilter, kOtherFilter, kLastFilterBit: GUESS(low); the two form types have the values of the community list
 // g_dataHandler219ded8, g_string196f638, g_string1973b00: GUESS(low); the names of merged units
 // MagicItem::Unk53, MagicItem::Unk54, MagicItem::Unk55, MagicItem::Unk56, MagicItem::Unk57, MagicItem::Unk58, MagicItem::Unk59, MagicItem::Unk5A, MagicItem::Unk5B, MagicItem::Unk5C, unk000, unk080, unk20, unk48, a_argument, a_compare, a_crc, a_data, a_entries, a_first, a_flag, a_item, a_key, a_last, a_left, a_object, a_other, a_right, a_value: GUESS(low)
