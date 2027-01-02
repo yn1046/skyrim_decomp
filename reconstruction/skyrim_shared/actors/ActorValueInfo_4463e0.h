@@ -15,6 +15,9 @@
 
 #include "bscore/MemoryManager.h"
 
+class TESFile;
+template <class T>
+class BSScrapArray;
 class ActorValueInfo;
 class BGSPerk;
 
@@ -38,6 +41,11 @@ public:
 
     BGSSkillPerkTreeNode(std::int32_t a_index, ActorValueInfo* a_avInfo);  // callee at 0x446920
     virtual ~BGSSkillPerkTreeNode();
+
+    // LoadNode, Function645710, a_mod, a_tree: GUESS(low)
+    bool LoadNode(TESFile* a_mod);  // callee at 0x645790
+    // The node table in skyrim_shared/forms/BGSSkillPerkTreeNode_645710.h has a scrap heap before its array.
+    void Function645710(BSScrapArray<BGSSkillPerkTreeNode*>* a_tree);  // callee at 0x645710
 
     std::uint32_t   index;               // 08
     std::uint32_t   unk0C;               // 0C
