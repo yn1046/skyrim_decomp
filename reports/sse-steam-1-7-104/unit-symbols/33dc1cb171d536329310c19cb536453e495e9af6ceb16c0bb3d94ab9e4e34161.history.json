@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/33dc1cb171d536329310c19cb536453e495e9af6ceb16c0bb3d94ab9e4e34161.json",
+  "versions": [
+    {
+      "sha256": "33dc1cb171d536329310c19cb536453e495e9af6ceb16c0bb3d94ab9e4e34161",
+      "base": null,
+      "added": [
+        "__xmm@000000000000000f0000000000000000",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "?Functiona6e170@ContentSerializer_a6e170@@QEAAXAEBUContentRecord_a6e170@@AEAVValue@Json@@@Z",
+        "??0Value@Json@@QEAA@W4ValueType@1@@Z",
+        "??0Value@Json@@QEAA@PEBD@Z",
+        "?g_strFiles@@3QBDB",
+        "??AValue@Json@@QEAAAEAV01@PEBD@Z",
+        "??AValue@Json@@QEAAAEAV01@I@Z",
+        "??4Value@Json@@QEAAAEAV01@V01@@Z",
+        "??0Value@Json@@QEAA@_K@Z",
+        "?g_strFilesSize@@3QBDB",
+        "??0NumberedText_a6dbd0@@QEAA@AEBU0@@Z",
+        "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z",
+        "??_C@_01LFCBOECM@?4@",
+        "?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "??0Value@Json@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "?g_strVersion@@3QBDB",
+        "??3@YAXPEAX_K@Z",
+        "?g_strTitle@@3QBDB",
+        "?g_strTimestamp@@3QBDB",
+        "??0Value@Json@@QEAA@_N@Z",
+        "?g_strAchievementSafe@@3QBDB",
+        "??0Value@Json@@QEAA@AEBV01@@Z",
+        "??1NumberedText_a6dbd0@@QEAA@XZ",
+        "??1Value@Json@@QEAA@XZ",
+        "??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/209c53176020d093ea65757f0a7cc9250bd9ba7e7f4d750956b9d03b1bee26be.json",
+  "versions": [
+    {
+      "sha256": "209c53176020d093ea65757f0a7cc9250bd9ba7e7f4d750956b9d03b1bee26be",
+      "base": null,
+      "added": [
+        "__real@41a00000",
+        "?Functiondff1d0@@YAPEAVTextFormat_dff1d0@@PEBV1@PEAV1@AEBV1@@Z",
+        "??0StringDH_dff1d0@@QEAA@PEAX@Z",
+        "?CompareNoCase_dff1d0@@YAHPEBD0@Z",
+        "?GetFontList@TextFormat_dff1d0@@QEBAAEBVString_dff1d0@@XZ",
+        "?SetFontList@TextFormat_dff1d0@@QEAAXAEBVString_dff1d0@@@Z",
+        "?GetFontHandle@TextFormat_dff1d0@@QEBAPEAVFontHandle_dff1d0@@XZ",
+        "?Release@FontHandle_dff1d0@@QEAAXXZ",
+        "?GetLength@String_dff1d0@@QEBA_KXZ",
+        "??4String_dff1d0@@QEAAAEAV0@AEBV0@@Z",
+        "?GetImage@TextFormat_dff1d0@@QEBAPEAVImage_dff1d0@@XZ",
+        "?Release@Image_dff1d0@@QEAAXXZ",
+        "?CopyFrom@StringDH_dff1d0@@QEAAXAEBVString_dff1d0@@PEAX@Z",
+        "?g_stringHeap_dff1d0@@3PEAVStringHeap_dff1d0@@EA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b9608b21b2b579e2d5fa7223a06216e46265e982c309803d159c5803640d4d76.json",
+  "versions": [
+    {
+      "sha256": "b9608b21b2b579e2d5fa7223a06216e46265e982c309803d159c5803640d4d76",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@bf800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function473620@BGSProcedureGuard473620@@QEAAXPEAUProcedureArgs473620@@@Z",
+        "?GetProcessLevel@Actor473620@@QEAAHXZ",
+        "?GetParam@ParamList473620@@QEAAPEAXIPEAX@Z",
+        "?GetTargType@PackageTarget473620@@QEBAHXZ",
+        "?GetForm@PackageTarget473620@@QEBAPEAXXZ",
+        "?GetValue@PackageTarget473620@@QEBAIXZ",
+        "?GetArg@PackageTarget473620@@QEBAPEAXXZ",
+        "?FindTarget302050@@YAPEAXPEAVActor473620@@PEAX@Z",
+        "?GetSmartPointer@HandleManager17ebe0_473620@@SA_NAEAV?$Handle473620@VRefObject473620@@@@AEAV?$SmartPtr473620@VRefObject473620@@@@@Z",
+        "?GetReferenceHandle@ExtraDataList473620@@QEBA?AV?$Handle473620@VRefObject473620@@@@XZ",
+        "?GetSmartPointer@HandleManager17ed00_473620@@SA_NAEBV?$Handle473620@VRefObject473620@@@@AEAV?$SmartPtr473620@VRefObject473620@@@@@Z",
+        "?g_invalidHandle219e55c@@3IB",
+        "?CreateRefHandle17e640@@YAXAEAV?$Handle473620@VRefObject473620@@@@PEAVRefObject473620@@@Z",
+        "?SetTarget@AIProcess473620@@QEAAXPEAVActor473620@@AEBV?$Handle473620@VRefObject473620@@@@@Z",
+        "?g_milliseconds3275610@@3IA",
+        "?SetGuardedBy@ExtraDataList473620@@QEAAXPEAVActor473620@@I_N@Z",
+        "??0GuardTargetFinder473620@@QEAA@PEAVActor473620@@PEAXPEAVRefObject473620@@PEAVPackageTarget473620@@MPEBUPoint3_473620@@0@Z",
+        "?GetKnowledgeLock@AIProcess473620@@QEAAAEAVReadWriteLock473620@@XZ",
+        "?LockForRead@ReadWriteLock473620@@QEAAXXZ",
+        "?GetKnowledgeArray@AIProcess473620@@QEAAAEAUKnowledgeArray473620@@XZ",
+        "?Visit@GuardTargetFinder473620@@QEAAIIAEBQEAX@Z",
+        "?UnlockForRead@ReadWriteLock473620@@QEAAXXZ",
+        "?HasPlayerHostilityOverride@AIProcess473620@@QEAA_NXZ",
+        "?g_player3230778@@3PEAVActor473620@@EA",
+        "?CheckPlayer@GuardTargetFinder473620@@QEAA_NPEAVActor473620@@@Z",
+        "?SetPlayerHostilityOverride@AIProcess473620@@QEAAX_N@Z",
+        "?CreateActorHandle17e4b0@@YAXAEAV?$Handle473620@VActor473620@@@@PEAVActor473620@@@Z",
+        "?StopMoving@Actor473620@@QEAAXM@Z",
+        "?RequestRotate@Actor473620@@QEAA_NUPoint3_473620@@M@Z",
+        "?WarnIntruder@Actor473620@@QEAAXV?$Handle473620@VActor473620@@@@PEAVLocationData473620@@V?$Handle473620@VRefObject473620@@@@MMMPEAVPackageTarget473620@@@Z",
+        "??1?$HandleSmartPtr473620@VHandleManager17ebe0_473620@@@@QEAA@XZ",
+        "??1?$HandleSmartPtr473620@VHandleManager17ed00_473620@@@@QEAA@XZ",
+        "??1?$SmartPtr473620@VRefObject473620@@@@QEAA@XZ",
+        "??1ReadLockGuard473620@@QEAA@XZ"
+      ]
+    }
+  ]
+}

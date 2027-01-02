@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1e0b35ed9c89470082199e59723f5967456bc71c9d8b70494ac67918a73960f1.json",
+  "versions": [
+    {
+      "sha256": "1e0b35ed9c89470082199e59723f5967456bc71c9d8b70494ac67918a73960f1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function55e200@@YAXPEAURangedAttackState_55e200@@@Z",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_currentAITime_55e200@@3MA",
+        "?g_maxHoldTime_55e200@@3MA",
+        "?GetContext@RangedAttackState_55e200@@QEBAPEAVCombatBehaviorContextRanged_55e200@@XZ",
+        "?CancelRelease@CombatBehaviorContextRanged_55e200@@QEAAXXZ",
+        "?IsWithinAimRadius@CombatProjectileAimController_55e200@@QEBA_NXZ",
+        "?g_aimTolerance_55e200@@3MA",
+        "?PlayCombatAnimation_55e200@@YA_NPEAVActor@@H@Z",
+        "?UpdateAim@CombatProjectileAimController_55e200@@QEAAXXZ",
+        "?g_combatManager_55e200@@3PEAVCombatManager_55e200@@EA",
+        "?StartDialogue@CombatManager_55e200@@QEAAXPEAVCombatController@@II_N@Z",
+        "?PrepareRelease@CombatBehaviorContextRanged_55e200@@QEAAXXZ",
+        "?ComputeHoldTime_55e200@@YAMPEAVActor@@0@Z",
+        "?Ascend@CombatBehaviorThread@@QEAAXXZ",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

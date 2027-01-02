@@ -10,8 +10,8 @@
 CombatEquipment::CombatEquipment() : items(kInitialItemCapacity)
 {
     slot = 0;
-    unk1C = 0.0f;
-    unk20 = gCombatEquipmentDefaultRange;
-    unk24 = gCombatEquipmentDefaultRange;
-    unk28 = 0.0f;
+    maxRange = 0.0f;
+    optimalRange = gCombatEquipmentDefaultRange;
+    minRange = gCombatEquipmentDefaultRange;
+    score = 0.0f;
 }

@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?PerformCellNodeAttach@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@PEAVNiNode@@@Z": {
+      "rva": 2983744,
+      "size": 439
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?GetNiNode@TESObjectREFR@@QEAAPEAVNiAVObject@@XZ": {
+      "rva": 3063008,
+      "size": null
+    },
+    "?EnterReferenceListLock@TESObjectCELL@@QEAAXXZ": {
+      "rva": 2932432,
+      "size": null
+    },
+    "?GetCell3D@TESObjectCELL@@QEBAPEAVNiNode@@XZ": {
+      "rva": 2876256,
+      "size": null
+    },
+    "?g_shadowSceneNode@@3PEAVShadowSceneNode@@EA": {
+      "rva": 34433200,
+      "size": null
+    },
+    "?StageAlwaysRenderChildRemove@BSPortalGraph@@QEAAXPEAVNiAVObject@@@Z": {
+      "rva": 16622816,
+      "size": null
+    },
+    "?AttachObjectToMultibounds@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@_N1@Z": {
+      "rva": 2925104,
+      "size": null
+    },
+    "?g_actor31df300@@3PEAVTESObjectREFR@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?GetLight@TESObjectREFR@@QEAAPEAUREFR_LIGHT@@XZ": {
+      "rva": 3044704,
+      "size": null
+    },
+    "?AddLight@ShadowSceneNode@@QEAAXPEAVNiLight@@_N@Z": {
+      "rva": 22071216,
+      "size": null
+    },
+    "?Function6d7510@Actor@@QEAAXPEAVShadowSceneNode@@@Z": {
+      "rva": 7173392,
+      "size": null
+    },
+    "?AttachObjectToList@ShadowSceneNode@@QEAAXPEAVNiAVObject@@_N@Z": {
+      "rva": 22079360,
+      "size": null
+    },
+    "?ExitReferenceListLock@TESObjectCELL@@QEAAXXZ": {
+      "rva": 2932464,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PerformCellNodeAttach@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@PEAVNiNode@@@Z",
+        "rva": "0x2d8740",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNiNode@TESObjectREFR@@QEAAPEAVNiAVObject@@XZ",
+        "rva": "0x2ebce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EnterReferenceListLock@TESObjectCELL@@QEAAXXZ",
+        "rva": "0x2cbed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCell3D@TESObjectCELL@@QEBAPEAVNiNode@@XZ",
+        "rva": "0x2be360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_shadowSceneNode@@3PEAVShadowSceneNode@@EA",
+        "rva": "0x20d68b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StageAlwaysRenderChildRemove@BSPortalGraph@@QEAAXPEAVNiAVObject@@@Z",
+        "rva": "0xfda4e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AttachObjectToMultibounds@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@_N1@Z",
+        "rva": "0x2ca230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_actor31df300@@3PEAVTESObjectREFR@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLight@TESObjectREFR@@QEAAPEAUREFR_LIGHT@@XZ",
+        "rva": "0x2e7560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddLight@ShadowSceneNode@@QEAAXPEAVNiLight@@_N@Z",
+        "rva": "0x150c7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6d7510@Actor@@QEAAXPEAVShadowSceneNode@@@Z",
+        "rva": "0x6d7510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AttachObjectToList@ShadowSceneNode@@QEAAXPEAVNiAVObject@@_N@Z",
+        "rva": "0x150e780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ExitReferenceListLock@TESObjectCELL@@QEAAXXZ",
+        "rva": "0x2cbef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

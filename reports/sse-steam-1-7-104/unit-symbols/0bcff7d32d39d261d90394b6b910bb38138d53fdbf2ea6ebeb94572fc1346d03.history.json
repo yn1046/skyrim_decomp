@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0bcff7d32d39d261d90394b6b910bb38138d53fdbf2ea6ebeb94572fc1346d03.json",
+  "versions": [
+    {
+      "sha256": "0bcff7d32d39d261d90394b6b910bb38138d53fdbf2ea6ebeb94572fc1346d03",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function14d54c0@@YA_NAEBVCodeTasklet@Internal@BSScript@@AEBVArgument@ByteCode@3@AEAVVariable@3@@Z",
+        "?GetNoneValue_14d54c0@@YAAEBVVariable@BSScript@@XZ",
+        "?EmptyString@@YAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?GetIdentifier@Argument@ByteCode@BSScript@@QEBAXPEAVBSFixedString@@@Z",
+        "?g_identifierFormat@@3QBDB",
+        "?FormatErrorText@@YAHPEAD_KPEBDZZ",
+        "?FormatError@BSScript@@YAXPEBVStack@1@PEBDW4Severity@ErrorLogger@1@PEADI@Z",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?GetStringLiteral_14d54c0@@YAXAEBVArgument@ByteCode@BSScript@@PEAVBSFixedString@@@Z",
+        "?SetString_14d54c0@@YAXAEAVVariable@BSScript@@AEBVBSFixedString@@@Z",
+        "??4Variable@BSScript@@QEAAAEAV01@AEBV01@@Z",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "?GetIntLiteral@Argument@ByteCode@BSScript@@QEBAXPEAH@Z",
+        "?GetFloatLiteral_14d54c0@@YAXAEBVArgument@ByteCode@BSScript@@PEAM@Z",
+        "?GetBoolLiteral_14d54c0@@YAXAEBVArgument@ByteCode@BSScript@@PEA_N@Z",
+        "?GetLocalVarIndex@Argument@ByteCode@BSScript@@QEBAXPEAH@Z",
+        "?GetStackFrameVariable@Stack@BSScript@@QEAAAEAVVariable@2@PEBVStackFrame@2@II@Z",
+        "?GetMemberVarIndex@Argument@ByteCode@BSScript@@QEBAXPEAH@Z",
+        "?IsObject_14d54c0@@YA_NAEBVVariable@BSScript@@AEAVVirtualMachine@Internal@2@@Z",
+        "?IsNoneObject@BSScript@@YA_NAEBVVariable@1@@Z",
+        "?AsObject@Variable@BSScript@@QEBAAEBV?$BSTSmartPointer@VObject@BSScript@@@@XZ",
+        "?MakeStateValue_14d54c0@@YA?AVVariable@BSScript@@AEBVBSFixedString@@AEAVVirtualMachine@Internal@2@@Z",
+        "?g_staticStateReadError_1b2c570@@3QBDB",
+        "??1IdentifierName@BSScript@@QEAA@XZ",
+        "??1Variable@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

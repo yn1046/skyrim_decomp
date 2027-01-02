@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1c0fe5b9d194d22fe81f8524acc6eb07565a1575dd9a8a205ef099abc1eb4e08.json",
+  "versions": [
+    {
+      "sha256": "1c0fe5b9d194d22fe81f8524acc6eb07565a1575dd9a8a205ef099abc1eb4e08",
+      "base": null,
+      "added": [
+        "__imp_isalpha",
+        "__imp_atoi",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "?Function5889f0@@YA?AV?$shared_ptr@UImage_5889f0@@@std@@PEBD@Z",
+        "strchr",
+        "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z",
+        "?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@_KD@Z",
+        "??0Info_597c20@@QEAA@PEBD@Z",
+        "?Lookup_5869a0@@YAPEAUContent_5889f0@@AEBUInfo_597c20@@@Z",
+        "??4?$shared_ptr@UImage_5889f0@@@std@@QEAAAEAV01@$$QEAV01@@Z",
+        "??1Info_597c20@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$shared_ptr@UImage_5889f0@@@std@@QEAA@XZ",
+        "??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

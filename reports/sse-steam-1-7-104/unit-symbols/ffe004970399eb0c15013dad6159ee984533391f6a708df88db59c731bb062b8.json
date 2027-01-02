@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f000000": {
+      "rva": 28687892,
+      "size": null
+    },
+    "__real@40000000": {
+      "rva": 28687940,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Functione325f0@@YAXPEAUTextPainter_e325f0@@MMMMPEBURectF_e325f0@@HW4LineStyle_e325f0@@IPEBUMatrixF_e325f0@@3@Z": {
+      "rva": 14886384,
+      "size": 1297
+    },
+    "floorf": {
+      "rva": 22714960,
+      "size": null
+    },
+    "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??0StrokeShape_e325f0@@QEAA@XZ": {
+      "rva": 14706944,
+      "size": null
+    },
+    "?Release_cf3270@StrokeShape_e325f0@@QEAAXXZ": {
+      "rva": 13578864,
+      "size": null
+    },
+    "?BeginFill_e07370@StrokeShape_e325f0@@QEAAXI@Z": {
+      "rva": 14709616,
+      "size": null
+    },
+    "?Transform_d03e90@MatrixF_e325f0@@QEBAXPEAUPointF_e325f0@@AEBU2@@Z": {
+      "rva": 13647504,
+      "size": null
+    },
+    "?MoveTo_e070a0@StrokeShape_e325f0@@QEAAXMM@Z": {
+      "rva": 14708896,
+      "size": null
+    },
+    "?LineTo_e07070@StrokeShape_e325f0@@QEAAXMM@Z": {
+      "rva": 14708848,
+      "size": null
+    },
+    "?EndPath_e06d70@StrokeShape_e325f0@@QEAAXXZ": {
+      "rva": 14708080,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f000000",
+        "rva": "0x1b5be14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@40000000",
+        "rva": "0x1b5be44",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functione325f0@@YAXPEAUTextPainter_e325f0@@MMMMPEBURectF_e325f0@@HW4LineStyle_e325f0@@IPEBUMatrixF_e325f0@@3@Z",
+        "rva": "0xe325f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "floorf",
+        "rva": "0x15a9a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0StrokeShape_e325f0@@QEAA@XZ",
+        "rva": "0xe06900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release_cf3270@StrokeShape_e325f0@@QEAAXXZ",
+        "rva": "0xcf3270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BeginFill_e07370@StrokeShape_e325f0@@QEAAXI@Z",
+        "rva": "0xe07370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Transform_d03e90@MatrixF_e325f0@@QEBAXPEAUPointF_e325f0@@AEBU2@@Z",
+        "rva": "0xd03e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveTo_e070a0@StrokeShape_e325f0@@QEAAXMM@Z",
+        "rva": "0xe070a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LineTo_e07070@StrokeShape_e325f0@@QEAAXMM@Z",
+        "rva": "0xe07070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EndPath_e06d70@StrokeShape_e325f0@@QEAAXXZ",
+        "rva": "0xe06d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

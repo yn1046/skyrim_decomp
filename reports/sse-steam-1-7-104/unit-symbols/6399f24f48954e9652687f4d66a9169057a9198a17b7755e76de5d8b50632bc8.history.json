@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6399f24f48954e9652687f4d66a9169057a9198a17b7755e76de5d8b50632bc8.json",
+  "versions": [
+    {
+      "sha256": "6399f24f48954e9652687f4d66a9169057a9198a17b7755e76de5d8b50632bc8",
+      "base": null,
+      "added": [
+        "?Function167b80@@YAXPEAVExtraDataList@@PEAVTESObjectREFR@@@Z",
+        "?GetByType@ExtraDataList@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?RemoveLinkedRefChild@@YAXPEAVExtraDataList@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z"
+      ]
+    }
+  ]
+}

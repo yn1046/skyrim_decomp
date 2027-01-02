@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0a83d997f3a1dba42eb491341555a7e443ece657e37fdbeacf51381829f99894.json",
+  "versions": [
+    {
+      "sha256": "0a83d997f3a1dba42eb491341555a7e443ece657e37fdbeacf51381829f99894",
+      "base": null,
+      "added": [
+        "__real@40a00000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function123a350@BSPathSmootherPOVSearch@@QEAAXXZ",
+        "?g_marker3250778@@3PEAVMarker_11d4880@@EA",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?Function11deea0@BSNavmesh@@QEBAPEAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_KI@Z",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@UPathPoint123a350@@@@QEAA@XZ",
+        "??1?$BSScrapArray@PEAVBSNavmesh@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

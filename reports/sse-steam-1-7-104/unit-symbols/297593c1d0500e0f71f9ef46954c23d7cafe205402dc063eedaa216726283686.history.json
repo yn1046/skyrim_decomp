@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/297593c1d0500e0f71f9ef46954c23d7cafe205402dc063eedaa216726283686.json",
+  "versions": [
+    {
+      "sha256": "297593c1d0500e0f71f9ef46954c23d7cafe205402dc063eedaa216726283686",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@38d1b717",
+        "__real@3f800000",
+        "?DamageHealth@Actor@@QEAA_NMPEAV1@_N@Z",
+        "?Function674030@Actor@@QEAA_NPEAV1@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?Function421cc0@@YAMHH_N@Z",
+        "?Function560f50@CombatController@@QEAAXPEAVActor@@M@Z",
+        "?AddTrackedDamage@AIProcess@@QEAAXPEBXM@Z",
+        "?ModActorValue@Actor@@QEAAXW4ACTOR_VALUE_MODIFIER@@W4ActorValue@@MPEAV1@@Z",
+        "?IsTaskPoolRequired@@YA_NXZ",
+        "?g_taskQueue3242650@@3PEAVTaskQueueInterface@@EA",
+        "?Function6675a0@TaskQueueInterface@@QEAAXIPEAVTESObjectREFR@@ZZ",
+        "?DamageObject@TESObjectREFR@@UEAAXM_N@Z"
+      ]
+    }
+  ]
+}

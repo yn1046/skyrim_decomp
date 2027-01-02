@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14a1660",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "inline members, templates, one lookup for both",
+        "helpers for the loops, all recipes"
+      ],
+      "still_differs": "two lookups of local entries stay out of line in ours",
+      "suspected_cause": "inline budget of the original file",
+      "best_similarity": 29.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

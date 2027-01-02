@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9edc3b7b3e890a9f9bd0cf19bf6295e0a5e21bcfa48e4b4328c7ed1a6c9467e6.json",
+  "versions": [
+    {
+      "sha256": "9edc3b7b3e890a9f9bd0cf19bf6295e0a5e21bcfa48e4b4328c7ed1a6c9467e6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1297da0@@YAXAEBURequest_1297da0@@AEAUFilter_1297da0@@@Z",
+        "?g_empty_1297da0@@3QBDB",
+        "?Get@?$Optional_1297da0@V?$FixedText_1297da0@$0BAA@@@@@QEAAAEAV?$FixedText_1297da0@$0BAA@@@XZ",
+        "?Append@?$FixedText_1297da0@$0BAA@@@QEAAXPEBD@Z",
+        "?Get@?$Optional_1297da0@V?$FixedText_1297da0@$0CA@@@@@QEAAAEAV?$FixedText_1297da0@$0CA@@@XZ",
+        "?Append@?$FixedText_1297da0@$0CA@@@QEAAXPEBD@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?GetPlatforms_1297da0@@YAXIPEAV?$BSTArray@_KVBSTArrayHeapAllocator@@@@@Z",
+        "??$_Emplace_reallocate@AEB_K@?$vector@_KU?$HookAllocator12655f0@_K@@@std@@QEAAPEA_KQEA_KAEB_K@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "?g_warningText_1297da0@@3QBDB",
+        "?g_warningFormat_1297da0@@3QBDB",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?_Reallocate_exactly@?$vector@_KU?$HookAllocator12655f0@_K@@@std@@AEAAX_K@Z",
+        "??$_Emplace_reallocate@_K@?$vector@_KU?$HookAllocator12655f0@_K@@@std@@QEAAPEA_KQEA_K$$QEA_K@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?Get@?$Optional_1297da0@VFixedVector_1297da0@@@@QEAAAEAVFixedVector_1297da0@@XZ",
+        "??4FixedVector_1297da0@@QEAAAEAV0@AEBV0@@Z",
+        "??0?$vector@_KU?$HookAllocator12655f0@_K@@@std@@QEAA@AEBV01@@Z",
+        "?Get@?$Optional_1297da0@H@@QEAAAEAHXZ",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "?_Xlength@?$vector@_KU?$HookAllocator12655f0@_K@@@std@@CAXXZ",
+        "??1FixedVector_1297da0@@QEAA@XZ",
+        "??1ModePlatforms_1297da0@@QEAA@XZ",
+        "??1?$vector@DU?$HookAllocator12655f0@D@@@std@@QEAA@XZ",
+        "??1?$vector@_KU?$HookAllocator12655f0@_K@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

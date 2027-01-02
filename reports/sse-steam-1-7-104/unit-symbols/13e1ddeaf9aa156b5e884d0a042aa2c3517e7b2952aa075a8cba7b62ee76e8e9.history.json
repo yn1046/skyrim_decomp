@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/13e1ddeaf9aa156b5e884d0a042aa2c3517e7b2952aa075a8cba7b62ee76e8e9.json",
+  "versions": [
+    {
+      "sha256": "13e1ddeaf9aa156b5e884d0a042aa2c3517e7b2952aa075a8cba7b62ee76e8e9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEach@UDistantTerrainModelPrinter@@@?$EntryTable4294b0@UDistantTerrainDatabase@@@@QEAAXAEAUDistantTerrainModelPrinter@@@Z",
+        "?g_removedEntry20b3360@@3VTerrainChunkEntry511680@@A",
+        "?g_unnamedModelText@@3QBDB",
+        "?g_modelLineFormat@@3QBDB",
+        "?BSsprintf@@YAHPEAD_KPEBDZZ",
+        "?AdvanceChars@NiBinaryStream@@QEAAXPEBD@Z",
+        "?unk@Global31fd0e8@@2PEAXEA",
+        "?Function514ca0@QueuedTaskQueue51c340@@QEAAXPEAVQueuedTaskEntry51c340@@H@Z",
+        "??1?$EntryHandle4294b0@UDistantTerrainDatabase@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}
