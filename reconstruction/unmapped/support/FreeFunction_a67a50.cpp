@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers through the included header; the pinned image listing).
+// Source exposure: mixed (community declarations and sibling names through skyrim_shared/refs/BSPointerHandleLookup.h, labelled there; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; pointer handle lookup from BSPointerHandleLookup.h.
 // SPDX-License-Identifier: CC0-1.0
 // 0xa67a50 Functiona67a50

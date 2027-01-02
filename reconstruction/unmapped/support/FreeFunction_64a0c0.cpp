@@ -1,35 +1,30 @@
-// Source exposure: binary-analysis (the pinned image listing only).
-// Code origin: original reconstruction from the pinned image listing
+// Source exposure: mixed (pinned image listing and shared declarations with CrashLogger PDB, symbol, community and sibling names through Obj649e00.h, labelled there).
+// Code origin: original reconstruction from the pinned image listing using shared declarations from Obj649e00.h.
 // SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x64a0c0 Function64a0c0
-// Adapted bodies: none
+// Adapted bodies: none.
 #include "FreeFunction_64a0c0.h"
 
-// Finds an item by key, submits its data to the manager, maps the status code, and notifies any callback.
-std::uint32_t Function64a0c0(Owner_64a0c0* self, std::uint64_t key, void* arg2)
+// Finds the queued request matching handle, submits it to the service, maps the status code, and notifies any callback.
+int Function64a0c0(Obj649e00* self, std::int64_t handle, Names649e00& names)
 {
-    std::uint32_t result = 3;
-    std::uint32_t found = static_cast<std::uint32_t>(-1);
-    for (std::uint32_t i = 0; i < self->items.size; ++i)
+    int result = 3;
+    unsigned index = BSTArrayBase::kNoIndex;
+    for (unsigned i = 0; i < self->requests.QSize(); ++i)
     {
-        if (self->items[i].key60 == key)
+        if (self->requests[i].handle == handle)
         {
-            found = i;
+            index = i;
             break;
         }
     }
 
-    if (found != static_cast<std::uint32_t>(-1))
+    if (index != BSTArrayBase::kNoIndex)
     {
-        self->items[found].flag78 = true;
-
-        Temp_64a0c0 temp;
-        CopyField_ce7ac0(&temp, &self->items[found].data48);
-
-        Item_64a0c0& item = self->items[found];
-        bool flag = item.flag79;
-        const char* name = item.name00.c_str();
-        switch (Submit_608d30(g_manager_3210eb0, arg2, &item.data20, &temp, name, flag))
+        self->requests[index].done = true;
+        switch (g_service3210eb0->Send(names, self->requests[index].data, self->requests[index].Text(),
+            self->requests[index].First(), self->requests[index].Option()))
         {
             case 0:
                 result = 0;
@@ -56,9 +51,8 @@ std::uint32_t Function64a0c0(Owner_64a0c0* self, std::uint64_t key, void* arg2)
 
         if (self->callback)
         {
-            std::uint32_t status = result;
-            const char* cbName = self->items[found].name10.c_str();
-            self->callback->Notify(&status, &cbName);
+            const char* name = self->requests[index].Second();
+            self->callback(result, name);
         }
     }
 
