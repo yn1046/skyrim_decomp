@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9c4590",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared hash maps, a retained runtime object and one scratch message. Bound the reference cleanup from the unwind states."
+      ],
+      "still_differs": "The temporary values use fewer initialization stores and the compiler keeps the original context in a different register.",
+      "suspected_cause": "The generic value and smart pointer probably have different construction boundaries.",
+      "best_similarity": 52.29,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

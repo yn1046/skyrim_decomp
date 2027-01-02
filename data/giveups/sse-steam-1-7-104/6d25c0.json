@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6d25c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed the typed ray query, interpolated the hit, and laid out the controller vector by component."
+      ],
+      "still_differs": "The compiler uses a smaller frame, saves fewer vector registers and omits the unused hit coordinate copies.",
+      "suspected_cause": "The original vector conversion and line segment helpers likely create additional temporaries.",
+      "best_similarity": 35.76,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

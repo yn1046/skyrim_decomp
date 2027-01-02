@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10e98a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared chunk, geometry and array types, a longest-axis helper, a saved upper bound and a shape key helper."
+      ],
+      "still_differs": "773/1165 aligned. The split path comes before the single chunk emission and the minimum corner is carried across the material test.",
+      "suspected_cause": "MSVC moved the common split setup beside the mixed-material case. An early return after recursion and reversing the leaf condition did not help.",
+      "best_similarity": 66.35,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

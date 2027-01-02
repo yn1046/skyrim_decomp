@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x577690",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Decoded from a memory context, flipped rows by component and uploaded RGBA through a shared scratch allocation."
+      ],
+      "still_differs": "The row swap and RGB expansion use different loop registers and the callback frame is larger.",
+      "suspected_cause": "The pixel traversal and callback wrapper probably keep different pointers live across the upload.",
+      "best_similarity": 38.12,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

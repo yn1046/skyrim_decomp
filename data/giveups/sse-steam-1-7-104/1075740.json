@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1075740",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Inlined parent inversion and composition, with a lazy model accessor, componentwise quaternion normalization and fast floating point."
+      ],
+      "still_differs": "339/1172 aligned. The pose index is shared across the cache update and local read. SIMD saves and dot product scheduling differ.",
+      "suspected_cause": "The compiler reuses an existing transform offset instead of widening the bone index again after clearing the dirty flag.",
+      "best_similarity": 28.92,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

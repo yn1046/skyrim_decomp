@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9278f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared array templates, passed index pairs by reference and combined the insertion fallback with the array call."
+      ],
+      "still_differs": "The binary search saves different locals and the allocator callback addresses move outside the inner loop.",
+      "suspected_cause": "Live index pairs and loop bounds may drive the changed register use.",
+      "best_similarity": 47.88,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

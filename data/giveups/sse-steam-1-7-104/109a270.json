@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x109a270",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a typed contact list, a borrowed ID, extra property access, a SIMD dot helper and a member-wise copy into a new contact slot."
+      ],
+      "still_differs": "522/1181 aligned. The contact copy uses the right fields but the property lookup and normalized direction use different saved registers.",
+      "suspected_cause": "Reading the ID by reference delays its load. The compiler still keeps the skip flag out of the stack and packs the frame more tightly.",
+      "best_similarity": 44.2,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

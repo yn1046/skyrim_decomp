@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10723d0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared constraint types, a matcher allocator with constructor cleanup and two stack buffers rounded to 128 bytes."
+      ],
+      "still_differs": "1055/1187 aligned. Hinge motor handling keeps an extra null value and shifts the later pose loop. The last equal-size build differs in EH references.",
+      "suspected_cause": "The allocation cleanup needs class-specific delete. Calculating the block end before the slab tests helps MSVC share a widened size across both buffers.",
+      "best_similarity": 88.88,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

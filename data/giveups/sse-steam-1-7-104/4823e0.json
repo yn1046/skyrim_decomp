@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4823e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared path location and array and moved reference activation into the default entry constructor."
+      ],
+      "still_differs": "The compiler uses different register saves and shortens the two reference cleanup blocks.",
+      "suspected_cause": "The selected path location and handle lifetimes likely affect register allocation during both appends.",
+      "best_similarity": 44.54,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

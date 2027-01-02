@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10d2a60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared collision and timer helpers, a snapshot of the relative transform and scoped slab buffers with a reverse sphere loop."
+      ],
+      "still_differs": "693/1162 aligned. The transform loop uses the opposite pointer as its base and the input and second body use different saved registers.",
+      "suspected_cause": "Taking a transform snapshot restored vector loads ahead of the loop. The index and two buffer lifetimes still alter allocation across the field query.",
+      "best_similarity": 59.64,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x70a780",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Modeled the memory context, partner handle, sound guard and reference-counted dialogue line with a category mask."
+      ],
+      "still_differs": "The partner lookup and temporary line release save different locals and the failure paths share a different exit.",
+      "suspected_cause": "The ownership of the returned line and the order of the fallback tests probably change the cleanup paths.",
+      "best_similarity": 30.47,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
