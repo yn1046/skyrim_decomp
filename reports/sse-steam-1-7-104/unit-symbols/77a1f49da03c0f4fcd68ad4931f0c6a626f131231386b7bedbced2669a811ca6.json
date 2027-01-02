@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@bf800000": {
+      "rva": 25045024,
+      "size": null
+    },
+    "__real@42c80000": {
+      "rva": 28688148,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Function1d5580@@YAHPEAVTESObjectREFR_1d5580@@@Z": {
+      "rva": 1922432,
+      "size": 273
+    },
+    "?GetDestructibleForm@TESBoundObject_1d6010@@SAPEAVBGSDestructibleObjectForm_1d6010@@PEAV1@@Z": {
+      "rva": 1914000,
+      "size": null
+    },
+    "?Function170dc0@ExtraDataList@@QEAAMXZ": {
+      "rva": 1510848,
+      "size": null
+    },
+    "?sub_1401834A0@BGSDestructibleObjectForm_1d6010@@QEBAIPEAVTESObjectREFR_1d6010@@@Z": {
+      "rva": 1914512,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@bf800000",
+        "rva": "0x17e2820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@42c80000",
+        "rva": "0x1b5bf14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1d5580@@YAHPEAVTESObjectREFR_1d5580@@@Z",
+        "rva": "0x1d5580",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDestructibleForm@TESBoundObject_1d6010@@SAPEAVBGSDestructibleObjectForm_1d6010@@PEAV1@@Z",
+        "rva": "0x1d3490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function170dc0@ExtraDataList@@QEAAMXZ",
+        "rva": "0x170dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_1401834A0@BGSDestructibleObjectForm_1d6010@@QEBAIPEAVTESObjectREFR_1d6010@@@Z",
+        "rva": "0x1d3690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

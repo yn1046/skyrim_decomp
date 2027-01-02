@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fae05608f9e0614556472da5b1d080ee565ea1313aea12f7bf77523f29a6ccaf.json",
+  "versions": [
+    {
+      "sha256": "fae05608f9e0614556472da5b1d080ee565ea1313aea12f7bf77523f29a6ccaf",
+      "base": null,
+      "added": [
+        "?Functiond26aa0@@YA_NPEBUValue_d26aa0@@PEAU1@0PEAUEnvironment_d26aa0@@PEBDPEAD3@Z",
+        "?EnterPage@ValueStack_d26aa0@@QEAAXXZ",
+        "??0Value_d26aa0@@QEAA@AEBU0@@Z",
+        "??1Value_d26aa0@@QEAA@XZ",
+        "?g_badWideFormat_1a28e98@@3QBDB",
+        "?CreateString@StringManager_d26aa0@@QEAAPEAUStringNode_d26aa0@@PEBD@Z",
+        "?CreateWideString@StringManager_d26aa0@@QEAAPEAUStringNode_d26aa0@@PEB_W@Z",
+        "?ReleaseNode@StringNode_d26aa0@@QEAAXXZ",
+        "?g_badLongFormat_1a28ed8@@3QBDB",
+        "?g_badFormat_1a28f18@@3QBDB",
+        "?g_badCharacter_1a28f50@@3QBDB",
+        "?LogScriptError@Environment_d26aa0@@QEAAXPEBDZZ",
+        "??4Value_d26aa0@@QEAAAEAU0@AEBU0@@Z",
+        "?InvokeWithStackArguments@@YA_NPEBUValue_d26aa0@@PEAU1@0PEAUEnvironment_d26aa0@@HIPEBD@Z",
+        "?LeavePage@ValueStack_d26aa0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

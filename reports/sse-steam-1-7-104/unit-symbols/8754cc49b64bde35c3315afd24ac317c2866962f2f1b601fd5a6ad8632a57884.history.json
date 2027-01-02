@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8754cc49b64bde35c3315afd24ac317c2866962f2f1b601fd5a6ad8632a57884.json",
+  "versions": [
+    {
+      "sha256": "8754cc49b64bde35c3315afd24ac317c2866962f2f1b601fd5a6ad8632a57884",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?Function8fee70@@YAXPEAUCameraState_8fee70@@AEAUPoint_8fee70@@AEAUMatrix_8fee70@@@Z",
+        "?g_frameTime_8fee70@@3MA",
+        "?FromRotation@Quaternion_8fee70@@QEAAXAEBUMatrix_8fee70@@@Z",
+        "?g_identity_8fee70@@3UQuaternion_8fee70@@B",
+        "?Slerp@Quaternion_8fee70@@QEAAXMAEBU1@0@Z",
+        "?ToRotation@Quaternion_8fee70@@QEBAXAEAUMatrix_8fee70@@@Z"
+      ]
+    }
+  ]
+}

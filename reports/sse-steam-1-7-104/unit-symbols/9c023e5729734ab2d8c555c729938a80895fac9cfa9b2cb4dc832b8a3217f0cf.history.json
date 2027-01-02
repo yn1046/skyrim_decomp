@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9c023e5729734ab2d8c555c729938a80895fac9cfa9b2cb4dc832b8a3217f0cf.json",
+  "versions": [
+    {
+      "sha256": "9c023e5729734ab2d8c555c729938a80895fac9cfa9b2cb4dc832b8a3217f0cf",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?ReadChunkHeader@TESFile@@AEAA_NXZ",
+        "?g_tes4RecordType@@3IA",
+        "?Function1cee60@TESFile@@AEAAXXZ",
+        "?g_threadSafeFiles@@3_NA",
+        "memcpy",
+        "memset",
+        "?Read@BSFile@@QEAAIPEAXI@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

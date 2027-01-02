@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/391a369066e4298e0893bd6916e842c93f96bf5484c0d2149ed327701a3ea458.json",
+  "versions": [
+    {
+      "sha256": "391a369066e4298e0893bd6916e842c93f96bf5484c0d2149ed327701a3ea458",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot03@LoginOperation_13aa050@@UEAAXXZ",
+        "?Function1305a60@PlayerHolder_13aa050@@QEBA?AV?$shared_ptr@VLoginPlayer_13aa050@@@std@@XZ",
+        "?Function1308510@LoginPlayer_13aa050@@QEAA_N_N@Z",
+        "?GetText1308c10@LoginPlayer_13aa050@@QEAAPEBDXZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??_7?$CallbackImpl@$00V?$FixedString@$0HNA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@VHttpResponseInfo@3@@detail@bnet@@6B@",
+        "??_7?$CopyableCallable@V<lambda_03e052ca434db7f990f595d971f5af2f>@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$FixedString@$0HNA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@VHttpResponseInfo@3@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?DestroyHandler_13abeb0@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$FixedString@$0HNA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@VHttpResponseInfo@3@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@V?$FixedString@$0HNA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@VHttpResponseInfo@3@@bnet@@6B@",
+        "?DeleteCallback_13a6b10@@YAXPEAV?$Callback@V?$FixedString@$0HNA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@VHttpResponseInfo@3@@bnet@@@Z",
+        "??0Request1414f30_13aa050@@QEAA@PEBD$$QEAV?$UniquePtr@V?$Callback@V?$FixedString@$0HNA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@VHttpResponseInfo@3@@bnet@@@bnet@@@Z",
+        "?DeleteRequest_13a6e50@@YAXPEAVRequest1414f30_13aa050@@@Z",
+        "?MakeRequestJob_13e55a0@@YA?AV?$UniquePtr@VRequestJob_13aa050@@@bnet@@$$QEAV?$UniquePtr@VServiceRequestBase@@@2@VCallbackQueues_13aa050@@@Z",
+        "?Function13084a0@LoginPlayer_13aa050@@QEAA_NXZ",
+        "?Complete_13ab230@LoginOperation_13aa050@@QEAAXXZ",
+        "?Slot03@JobComposite130a960@@UEAAXXZ",
+        "??1?$shared_ptr@VLoginPlayer_13aa050@@@std@@QEAA@XZ",
+        "??1?$UniquePtr@V?$Callback@V?$FixedString@$0HNA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@VHttpResponseInfo@3@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VRequest1414f30_13aa050@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VRequestJob_13aa050@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

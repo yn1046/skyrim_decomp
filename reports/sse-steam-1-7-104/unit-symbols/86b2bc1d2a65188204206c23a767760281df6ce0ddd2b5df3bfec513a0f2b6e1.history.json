@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/86b2bc1d2a65188204206c23a767760281df6ce0ddd2b5df3bfec513a0f2b6e1.json",
+  "versions": [
+    {
+      "sha256": "86b2bc1d2a65188204206c23a767760281df6ce0ddd2b5df3bfec513a0f2b6e1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function5abe20@@YAX_N0@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_installedContent_3210eb0@@3PEAVInstalledContent_5abe20@@EA",
+        "?Function608210@InstalledContent_5abe20@@QEAAIAEAVEntryArray_5abe20@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@String_5abe20@@QEAAXPEBDI@Z",
+        "?Function125b1d0@@YA_NUContentKey_5abe20@@@Z",
+        "?Function5869a0@@YAPEAVMarketplaceFile_5abe20@@PEAUContentKey_5abe20@@@Z",
+        "?Function589680@MarketplaceFile_5abe20@@QEAA_NXZ",
+        "?Function125b020@ContentKey_5abe20@@QEBA_NXZ",
+        "??1ContentKey_5abe20@@QEAA@XZ",
+        "?g_loadOrderMgr_21a36f8@@3PEAVLoadOrderMgr_5abe20@@EA",
+        "?Functiona690f0@LoadOrderMgr_5abe20@@QEAAIUContentKey_5abe20@@_N@Z",
+        "?Function15c1d80@@YA_NXZ",
+        "?Function589070@ContentKey_5abe20@@QEAAX_N@Z",
+        "?g_notify_3211180@@3PEAVNotifyTarget_5abe20@@EA",
+        "?Function57f9f0@NotifyTarget_5abe20@@QEAAXXZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1EntryArray_5abe20@@QEAA@XZ",
+        "??1String_5abe20@@QEAA@XZ"
+      ]
+    }
+  ]
+}

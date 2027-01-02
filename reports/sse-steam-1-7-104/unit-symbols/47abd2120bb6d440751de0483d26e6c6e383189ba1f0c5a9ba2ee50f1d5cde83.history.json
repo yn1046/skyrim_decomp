@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/47abd2120bb6d440751de0483d26e6c6e383189ba1f0c5a9ba2ee50f1d5cde83.json",
+  "versions": [
+    {
+      "sha256": "47abd2120bb6d440751de0483d26e6c6e383189ba1f0c5a9ba2ee50f1d5cde83",
+      "base": null,
+      "added": [
+        "?Function34b150@ScriptCompiler_34b150@@QEAAHPEAUScriptCompileData_34b150@@@Z",
+        "?g_memState_34b150@@3IA",
+        "?g_memMgr_34b150@@3VMemoryManager_34b150@@A",
+        "?InitOnce@MemoryManager_34b150@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager_34b150@@QEAAPEAX_KH_N@Z",
+        "memset",
+        "?GetNextLine@ScriptCompiler_34b150@@SAIPEAUScriptCompileData_34b150@@PEAUScriptLine_34b150@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?ParseToken@ScriptCompiler_34b150@@SAHPEAUScriptCompileData_34b150@@PEAUScriptToken_34b150@@PEBDPEAI_N4@Z",
+        "?g_errUnknownCmd_34b150@@3QBDB",
+        "?ScriptError@ScriptCompiler_34b150@@SAXPEAUScriptCompileData_34b150@@PEBDZZ",
+        "?g_errDisallowedCmd_34b150@@3QBDB",
+        "?g_errNotCmd_34b150@@3QBDB",
+        "?CopyBuffer_34b150@@YAXPEAD_KPEBD1@Z",
+        "?Set@ScriptName_34b150@@QEAA_NPEBDI@Z",
+        "?g_errMissingExpr_34b150@@3QBDB",
+        "?g_errMissingName_34b150@@3QBDB"
+      ]
+    }
+  ]
+}

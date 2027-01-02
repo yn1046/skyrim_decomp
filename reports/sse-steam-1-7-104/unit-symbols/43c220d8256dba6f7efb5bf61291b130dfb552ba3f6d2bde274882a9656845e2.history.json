@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/43c220d8256dba6f7efb5bf61291b130dfb552ba3f6d2bde274882a9656845e2.json",
+  "versions": [
+    {
+      "sha256": "43c220d8256dba6f7efb5bf61291b130dfb552ba3f6d2bde274882a9656845e2",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functiona43770@Functor_a43770@@UEAA?AVVariable_a43770@@XZ",
+        "?GetSmartPointer@?$HandleManager17ebe0@VRef_a43770@@@@SA_NAEBV?$BSPointerHandle@VRef_a43770@@@@AEAV?$NiPointer@VRef_a43770@@@@@Z",
+        "?GetbhkWorld@Cell_a43770@@QEAAPEAXXZ",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??RSetPhysicsWorldFunctor_a43770@@QEAAIPEAUGraphSlot_a43770@@@Z",
+        "??RAddToWorldFunctor_a43770@@QEAAIPEAUGraphSlot_a43770@@@Z",
+        "??RRemoveFromWorldFunctor_a43770@@QEAAIPEAUGraphSlot_a43770@@@Z",
+        "?kText19aae20@@3QBDB",
+        "?GetNoneVariable_9f1e30@@YAAEBVVariable_a43770@@XZ",
+        "?Assign@Variable_a43770@@QEAAXAEBV1@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VRef_a43770@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VRef_a43770@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VAnimGraphManager_a43770@@@@QEAA@XZ",
+        "??1ScopedCtx_147420@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "?g_tlsMemCtx@@3IA"
+      ]
+    }
+  ]
+}

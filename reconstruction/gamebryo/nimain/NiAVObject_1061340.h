@@ -1,5 +1,9 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; merged units; the FNV, Fallout 3 and Fallout 4 siblings, named by the origin check only; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Adapted bodies: NiPointer::~NiPointer, from the merged gamebryo/nimain/NiPointer.h
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer (nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 resembles NiPointer::~NiPointer (nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140300000_4_o2.cpp:963 resembles NiPointer::~NiPointer (nothing was adapted from it; CC0-1.0)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiObject, NiAVObject, NiNode: EXE_RTTI
 // NiPointer, NiTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -14,6 +18,7 @@
 #include "NiObject_201d80.h"
 #include "NiTArray_150ed00.h"
 
+// A sphere around an object.
 struct NiBound
 {
     // 00
@@ -22,15 +27,26 @@ struct NiBound
     float radius;
 };
 
+// A smart pointer that holds one reference to its object.
 template <class T>
 class NiPointer
 {
 public:
+    // Gives the reference back.
+    ~NiPointer()
+    {
+        if (_ptr) {
+            _ptr->DecRefCount();
+        }
+    }
+
+    // The object, or null.
     T* get() const { return _ptr; }
 
     T* _ptr;
 };
 
+// What a visitor asks of the walk after each object.
 enum class WalkResult1061340 : std::uint32_t
 {
     kContinue = 0,
@@ -48,6 +64,7 @@ struct SceneVisitor1061340
     void* unk00;
 };
 
+// An object with a place in the scene graph.
 class NiAVObject : public NiObject
 {
 public:
@@ -89,6 +106,7 @@ public:
 };
 static_assert(0x110 == sizeof(NiAVObject), "scene object part ends at 0x110");
 
+// A scene object that holds other scene objects.
 class NiNode : public NiAVObject
 {
 public:

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/76895b780e511665e0255fd2ddcedb553d532bf29247c40d0162537a053014da.json",
+  "versions": [
+    {
+      "sha256": "76895b780e511665e0255fd2ddcedb553d532bf29247c40d0162537a053014da",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function141eb40@@YAXPEAXGG_KPEBUStringSpan_141eb40@@@Z",
+        "__security_cookie",
+        "?IsLoggingEnabled_141eb40@@YA_NXZ",
+        "?g_logChannelA_141eb40@@3HA",
+        "?GetLogLevel_141eb40@@YAHH@Z",
+        "?g_searchKey_141eb40@@3QBDB",
+        "?FindSubstr_141eb40@@YAPEBDPEBD0@Z",
+        "?append@?$FixedString@$0IAA@$00$00V?$StdAllocator@D@impl@bnet@@@impl@bnet@@QEAAXPEBD_K@Z",
+        "?FindChar_141eb40@@YAPEADPEBDD_N@Z",
+        "?g_logChannelB_141eb40@@3HA",
+        "?IsLogSuppressed_141eb40@@YA_NHH@Z",
+        "?g_errArg_141eb40@@3QBDB",
+        "?g_errFmt_141eb40@@3QBDB",
+        "?LogErrPrimary_141eb40@@YAXIPEBDZZ",
+        "?ShouldEchoLog_141eb40@@YA_NHH@Z",
+        "?LogErrEcho_141eb40@@YAXIPEBDZZ",
+        "memset",
+        "?g_fmtLarge_141eb40@@3QBDB",
+        "?LogMsgPrimary_141eb40@@YAXIPEBDZZ",
+        "?LogMsgEcho_141eb40@@YAXIPEBDZZ",
+        "?g_fmtSmall_141eb40@@3QBDB",
+        "?g_fmtNoLimit_141eb40@@3QBDB",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "??1?$FixedString@$0IAA@$00$00V?$StdAllocator@D@impl@bnet@@@impl@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f364b0db2ad761028f63cf35ba99fe429a66bb0f7dbb38a1f11efc39686e0937.json",
+  "versions": [
+    {
+      "sha256": "f364b0db2ad761028f63cf35ba99fe429a66bb0f7dbb38a1f11efc39686e0937",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendEvent@VirtualMachine@Internal@BSScript@@UEAAX_KAEBVBSFixedString@@PEAVIFunctionArguments@3@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?Lookup@?$BSTHashMap@_KV?$BSTSmallSharedArray@VAttachedScript@Internal@BSScript@@@@@@QEBA_NAEB_KAEAV?$BSTSmallSharedArray@VAttachedScript@Internal@BSScript@@@@@Z",
+        "??1?$BSTSmartPointer@VObject@BSScript@@@@QEAA@XZ",
+        "?ScrapAlloc_14b3800@@YA_NPEAVBSScrapArrayAllocator@@II@Z",
+        "?ScrapRealloc_14b3800@@YA_NPEAVBSScrapArrayAllocator@@IIIII@Z",
+        "?IncRef@Object@BSScript@@QEAAXXZ",
+        "?DecRef@Object@BSScript@@QEAAIXZ",
+        "??1Object@BSScript@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArray@V?$BSTSmartPointer@VObject@BSScript@@@@VBSScrapArrayAllocator@@@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSTSmallSharedArray@VAttachedScript@Internal@BSScript@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIStackCallbackFunctor@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

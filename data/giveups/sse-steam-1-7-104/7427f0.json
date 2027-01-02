@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7427f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the maximum as a ternary, a macro, an inline helper by value and by reference, std::max",
+        "the wanted height and the water height as locals, parameters and members, in every order",
+        "the position as three floats, a point, a vector of four",
+        "the camera height read before, inside and after the comparison",
+        "the base call as a tail call, a stored result, an early return"
+      ],
+      "still_differs": "the size is the same; only the wanted height and the water height trade places. With std::max and a separate variable they are in the right places, but the maximum becomes a branch",
+      "suspected_cause": "where the maximum is taken relative to the copy of the water height; fast floating point is needed for the maximum",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
