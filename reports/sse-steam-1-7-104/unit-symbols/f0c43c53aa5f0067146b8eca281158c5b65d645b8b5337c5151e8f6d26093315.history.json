@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0c43c53aa5f0067146b8eca281158c5b65d645b8b5337c5151e8f6d26093315.json",
+  "versions": [
+    {
+      "sha256": "f0c43c53aa5f0067146b8eca281158c5b65d645b8b5337c5151e8f6d26093315",
+      "base": null,
+      "added": [
+        "?Apply@GASFunctionObject@@SAXAEBUScriptCall@@@Z",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "?Arg@ScriptCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToObjectInterface_d0e5f0@GASValue@@QEBAPEAVGASObjectInterface@@PEAVGASEnvironment@@@Z",
+        "?ToCharacter@@YAPEAVGFxASCharacter@@PEAVGASObjectInterface@@@Z",
+        "?ToObject_d0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "?EnterPage@?$PagedStackcf69d0@VGASValue@@@@QEAAXXZ",
+        "?AssignFrom_d0b700@GASValue@@QEAAXAEBV1@@Z",
+        "??_7ScriptCall@@6B@",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ",
+        "?LeavePage@?$PagedStackcf69d0@VGASValue@@@@QEAAXXZ",
+        "??4GASValue@@QEAAXAEBV0@@Z",
+        "?Release_cf3270@RefCountBase@@QEAAXXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/395fe25024d0de20a557c795fdda21eba9600ac93b33de1d74aa3a33b2cd3cab.json",
+  "versions": [
+    {
+      "sha256": "395fe25024d0de20a557c795fdda21eba9600ac93b33de1d74aa3a33b2cd3cab",
+      "base": null,
+      "added": [
+        "?Function152de80@@YAXPEAUShader_152de80@@PEAURenderPass_152de80@@I@Z",
+        "?g_currentVertexShader_152de80@@3PEAUVertexShader_152de80@@EA",
+        "?g_currentPixelShader_152de80@@3PEAUPixelShader_152de80@@EA",
+        "?g_context_152de80@@3PEAUDeviceContext_152de80@@EA",
+        "?Function15170c0@@YAXPEAUMatrix4x4_152de80@@PEBUNiTransform_152de80@@@Z",
+        "?g_viewProjection_152de80@@3UMatrix4x4_152de80@@B",
+        "D3DXMatrixMultiplyTranspose",
+        "?g_alphaScale_152de80@@3MA",
+        "?g_modeFactor_152de80@@3MA",
+        "?g_modeAlphaScale_152de80@@3MA",
+        "?g_vertexParam_152de80@@3MA",
+        "?g_vertexVec_152de80@@3UFloat4_152de80@@A",
+        "?g_textures_152de80@@3PAPEAXA",
+        "?g_textureModified_152de80@@3IA",
+        "?g_textureAddressMode_152de80@@3PAIA",
+        "?g_samplerModified_152de80@@3IA",
+        "?g_textureFilterMode_152de80@@3PAIA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/51ca169c83556ef4ccdc324c5744330e809b7177f2af9b7a458b8c0d63814f32.json",
+  "versions": [
+    {
+      "sha256": "51ca169c83556ef4ccdc324c5744330e809b7177f2af9b7a458b8c0d63814f32",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?ScriptRectangleIntersection@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?CheckThisPtr_d0c840@GASFnCall@@QEBA_NW4ScriptObjectType@@@Z",
+        "?g_className_1a2d4e8@@3QBDB",
+        "?ThisPtrError_d0dd80@GASFnCall@@QEBAXPEBD0H@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToObject_d0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "?GetNumbers_da8cf0@GASRectangleObject@@QEAAXPEAVGASEnvironment@@PEAURectNumbers@@@Z",
+        "?GetRectangleValuesda8620@@YAXPEAVGASEnvironment@@PEAVGASObject@@PEAVGASValue@@@Z",
+        "?ToNumber_d0e090@GASValue@@QEBANPEAVGASEnvironment@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "??0RectangleObject_da9060@@QEAA@PEAVGASEnvironment@@@Z",
+        "?SetNumbers_da9780@GASRectangleObject@@QEAAXPEAVGASEnvironment@@AEBURectNumbers@@@Z",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

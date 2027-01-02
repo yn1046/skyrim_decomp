@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/25735eab5c4c531d0b3a4715c5128a57da9ec9d0ab1ab0a6f3f722e817075cc2.json",
+  "versions": [
+    {
+      "sha256": "25735eab5c4c531d0b3a4715c5128a57da9ec9d0ab1ab0a6f3f722e817075cc2",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function1389c40@@YA?AVJsonWriter1300540@@PEBUEntryList_1389c40@@@Z",
+        "__security_cookie",
+        "??0JsonWriter1300540@@QEAA@XZ",
+        "?BeginRootArray_1300d00@@YAXPEAVJsonWriter1300540@@@Z",
+        "?BeginObjectInArray_1301190@@YAXPEAVJsonWriter1300540@@@Z",
+        "?Separate@JsonWriter1300540@@QEAAXXZ",
+        "?g_key1_1afe610@@3QBDB",
+        "?AddName@JsonWriter1300540@@QEAAXPEBD@Z",
+        "??0ToValue_1389c40@@QEAA@H@Z",
+        "??4JsonText_1389c40@@QEAAAEAV0@$$QEAUToValue_1389c40@@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?Append@JsonWriter1300540@@QEAAXPEBD@Z",
+        "?g_key2_1afe620@@3QBDB",
+        "?g_key3_184215c@@3QBDB",
+        "?BeginArray@JsonWriter1300540@@QEAAXPEBD@Z",
+        "?AddUint16Element_1389a40@@YAXPEAVJsonWriter1300540@@G@Z",
+        "?EndArray@JsonWriter1300540@@QEAAXXZ",
+        "?g_key4_18443f4@@3QBDB",
+        "?EndObject@JsonWriter1300540@@QEAAXXZ",
+        "__security_check_cookie",
+        "??1JsonWriter1300540@@QEAA@XZ",
+        "??1JsonText_1389c40@@QEAA@XZ",
+        "??1ToValue_1389c40@@QEAA@XZ",
+        "??1?$EmptyText139e8f0@$0HAI@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd66250",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Used a weak sprite lookup, signed array subscripts, an inline built-in flag test and shared lazy initialization for three clip setters."
+      ],
+      "still_differs": "929/1109 aligned. The proxy lookup branches differently. Even with equal length the verifier reports missing unwind coverage.",
+      "suspected_cause": "Conditional sharing in the proxy lookup shifts the save ranges. Enabling C++ EH added a frame slot absent from the target.",
+      "best_similarity": 83.77,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
