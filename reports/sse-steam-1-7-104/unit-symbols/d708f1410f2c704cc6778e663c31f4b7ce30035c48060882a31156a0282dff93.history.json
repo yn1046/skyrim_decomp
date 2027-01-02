@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d708f1410f2c704cc6778e663c31f4b7ce30035c48060882a31156a0282dff93.json",
+  "versions": [
+    {
+      "sha256": "d708f1410f2c704cc6778e663c31f4b7ce30035c48060882a31156a0282dff93",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PreSave@Stack@BSScript@@QEBAXAEAVIVMSaveLoadInterface@2@AEAVIVirtualMachine@2@@Z",
+        "?PreSave@Variable@BSScript@@QEBAXAEAVIVMSaveLoadInterface@2@@Z",
+        "?AddToStringTable@WritableStringTable@BSScript@@QEAAXAEBVBSFixedString@@@Z",
+        "??0Function@UnlinkedTypes@BSScript@@QEAA@XZ",
+        "?UnlinkFunction14a1a00@BSScript@@YA_NAEBV?$BSTSmartPointer@VIFunction@BSScript@@UBSTSmartPointerIntrusiveRefCount@@@@AEBV?$BSTSmartPointer@VObjectTypeInfo@BSScript@@UBSTSmartPointerIntrusiveRefCount@@@@AEAVIVirtualMachine@1@AEAVFunction@UnlinkedTypes@1@@Z",
+        "?AddToStringTable@Function@UnlinkedTypes@BSScript@@QEBAXPEAVWritableStringTable@3@@Z",
+        "??1InstructionStream@UnlinkedTypes@BSScript@@QEAA@XZ",
+        "??1StringArray@UnlinkedTypes@BSScript@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1Function@UnlinkedTypes@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}
