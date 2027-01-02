@@ -1,5 +1,5 @@
 // Source exposure: mixed (the executable's run-time type information; the pinned image listing; the public Fallout: New Vegas sibling decompilation; names of the public Fallout 4 sibling decompilation through merged headers; the public Fallout 3 and the anonymous Fallout 4 sibling through the included headers; CrashLogger PDB names and community declarations through the included shared headers).
-// Code origin: original reconstruction from the pinned image listing; the function was named, and its steps checked, after the cited sibling body; names as labelled in the header
+// Code origin: first reconstructed from the pinned image listing, then named and adapted after the cited sibling body; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: LicenseRef-Author-Permission
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout/ai/sandboxpackage.cpp:263 (SandBoxActorPackageData::InitLoadGame, CC0-1.0)

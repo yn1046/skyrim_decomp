@@ -39,6 +39,8 @@ bool IsMovementAnimationDriven(const Actor* a_subject);  // callee at 0x687ac0, 
 float Function8f20c0(Actor* a_actor, Actor* a_target);  // callee at 0x8f20c0
 
 // Goes far enough past one side of a line.
+// NOTE: the merged CombatPathingGoalPolicyFlankDistant_8939c0.h lists one more float at 1C; the constructor used here sets none there, and
+// with that member the function does not match.
 class CombatPathingGoalPolicyFlankDistant
 {
 public:

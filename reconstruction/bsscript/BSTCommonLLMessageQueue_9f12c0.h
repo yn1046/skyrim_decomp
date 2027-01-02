@@ -1,5 +1,5 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; CrashLogger PDB names and layout; community headers; the public Fallout 4 sibling decompilation).
-// Code origin: the free list and its allocation are adapted from the public Fallout 4 sibling; the push is reconstructed from the pinned image listing and compared with the sibling's; names as labelled below
+// Code origin: the free list, its allocation and the push are adapted from the public Fallout 4 sibling and checked against the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142740000_e_f4.cpp:252
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142740000_e_f4.cpp:260
@@ -11,7 +11,7 @@
 // Adapted bodies: BSTFreeList::Lock, BSTFreeList::Unlock, BSTFreeList::Allocate, BSTFreeListElem::ConstructElem and BSTCommonLLMessageQueue::DoTryPush, from the f4_decomp sibling (CC0-1.0); the destructor of BSTSmartPointer runs through the included header, whose own lines credit it
 // BSTCommonLLMessageQueue, BSTSmartPointer, DelayFunctorPtr, freeList, head, tail, DoTryPush, a_message: from the included BSTCommonLLMessageQueue_9ec440.h, labelled there
 // BSTFreeList, BSTFreeListElem, BSTFreeListElem::elem, BSTFreeListElem::next, BSTFreeList::lock, BSTFreeList::free: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSTFreeList::Lock, BSTFreeList::Unlock, BSTFreeList::Allocate, BSTFreeListElem::ConstructElem: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BSTFreeList::Lock, BSTFreeList::Unlock, BSTFreeList::Allocate, BSTFreeListElem::ConstructElem, the body of BSTCommonLLMessageQueue::DoTryPush: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // a_elem, a_value, found, pushed: GUESS(low)
 #pragma once
 

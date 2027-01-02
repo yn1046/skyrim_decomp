@@ -6,15 +6,15 @@
 // Adapted bodies: none
 #include "TESObjectREFR_2d42f0.h"
 
-// Returns false when a_ref is null, disabled or deleted; with a_checkState also for an actor that CheckFlag675c30 picks.
-// The same source as the inline definition in skyrim_shared/world/CellReferenceTable_2cfbb0.h, which one caller expands.
+// Returns false when a_ref is null, disabled or deleted; with a_checkState also for an actor that Function675c30 picks.
+// The same source, line for line, as the inline definition in skyrim_shared/world/CellReferenceTable_2cfbb0.h, which one caller expands.
 bool TESObjectREFR::sub_14027A490(const TESObjectREFR* a_ref, bool a_checkState)
 {
     bool result = false;
     if (a_ref && !a_ref->IsDisabled() && !a_ref->IsDeleted()) {
         if (a_checkState) {
-            const TESObjectREFR* const actor = a_ref->formType1A == 0x3E ? a_ref : nullptr;
-            result = actor ? !actor->CheckFlag675c30() : true;
+            const Actor* const actor = a_ref->formType == kFormTypeActorCharacter ? static_cast<const Actor*>(a_ref) : nullptr;
+            result = actor ? !actor->Function675c30() : true;
         } else {
             result = true;
         }

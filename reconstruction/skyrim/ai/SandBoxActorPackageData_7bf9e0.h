@@ -1,5 +1,5 @@
 // Source exposure: mixed (the executable's run-time type information; the pinned image listing; the public Fallout: New Vegas sibling decompilation; names of the public Fallout 4 sibling decompilation through merged headers; the public Fallout 3 and the anonymous Fallout 4 sibling through the included headers; CrashLogger PDB names and community declarations through the included shared headers).
-// Code origin: original reconstruction from the pinned image listing; the function was named, and its steps checked, after the cited sibling body
+// Code origin: first reconstructed from the pinned image listing, then named and adapted after the cited sibling body
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: LicenseRef-Author-Permission
 // Adapted bodies: SandBoxActorPackageData::InitLoadGame, from the cited sibling. From the included headers, credited there: BSTArray::DestructItems (bscore/BSTArray_ce0a20.h), NiPointer::~NiPointer (gamebryo/nimain/NiPointer.h)
