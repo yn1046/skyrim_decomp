@@ -5,6 +5,8 @@
 // Adapted bodies: none
 // 0x3db930 ForEachAlias_3db930
 // CI hash: 0x3db930 ?ForEachAlias_3db930@@YA?AW4ForEachResult@BSContainer@@AEBV?$BSTArray@PEAVBGSBaseAlias@@VBSTArrayHeapAllocator@@@@AEBUClearCachedText@@@Z
+// 0x3d31d0 Function3d31d0
+// CI hash: 0x3d31d0 ?Function3d31d0@@YA?AW4ForEachResult@BSContainer@@AEBVTESQuest@@@Z
 #include "FreeFunction_3db930.h"
 
 // Hands every alias of the list to the functor.
@@ -16,8 +18,7 @@ BSContainer::ForEachResult ForEachAlias_3db930(const BSTArray<BGSBaseAlias*>& a_
     return BSContainer::ForEachResult::kContinue;
 }
 
-// 0x3d31d0 Function3d31d0
-// Adapted bodies: none. Calls the traversal defined above.
+// Clear the cached text associated with each quest alias.
 BSContainer::ForEachResult Function3d31d0(const TESQuest& quest)
 {
     ClearCachedText clear;
