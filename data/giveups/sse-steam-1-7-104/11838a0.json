@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11838a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared filter defaults, packed blur values and a common offset calculation for glow and drop shadow."
+      ],
+      "still_differs": "Initializing the shadow colors at the end matches the defaults. The flags and the first blur value are read at different points.",
+      "suspected_cause": "The shadow setter may take packed blur components and flags separately from the source filter.",
+      "best_similarity": 87.75,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8f0655b59be0d0cfd2b331f08abd32d4fee20f35f0e1e09fd981105056d7a9db.json",
+  "versions": [
+    {
+      "sha256": "8f0655b59be0d0cfd2b331f08abd32d4fee20f35f0e1e09fd981105056d7a9db",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?PickObject@bhkWorld@@UEAA_NAEAUbhkPickData@@@Z",
+        "?g_pickEnabled@@3_NA",
+        "?g_useAlt@@3_NA",
+        "?g_altLimit@@3MA",
+        "?g_limit@@3MA",
+        "?g_stepTime3336520@@3MA",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_pickTimer@@3QBDB",
+        "?g_worldLockEnabled@@3_NA",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?g_zeroRay@@3T__m128@@B",
+        "?g_epsilon@@3T__m128@@B",
+        "??_7hkpWorldRayCaster@@6B@",
+        "?sub_140B28060@hkpWorldRayCaster@@QEAAXPEBVhkpBroadPhase@@AEBUhkpWorldRayCastInput@@PEBVhkpCollisionFilter@@PEBXAEAVhkpRayHitCollector@@@Z",
+        "?castRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAVhkpRayHitCollector@@@Z",
+        "?CastRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAUhkpWorldRayCastOutput@@@Z",
+        "?Sort@hkpAllRayHitCollector@@QEAAXXZ",
+        "?Sort@hkpAllRayHitTempCollector@@QEAAXXZ",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?g_timerEnd@@3QBDB",
+        "??1Guard104be80@@QEAA@XZ",
+        "??1hkpWorldRayCaster@@UEAA@XZ"
+      ]
+    }
+  ]
+}
