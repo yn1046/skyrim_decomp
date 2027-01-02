@@ -25,7 +25,7 @@
 // ObjectRefHandle, Actor::actorState1, GetSitSleepState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetActorBase: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a member of Actor there
 // ActorPackage::Clear: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/ActorProcess_6eac50.h
-// GetCurrentPackage: CRASHLOGGER_PDB(59818@2026.10.24)
+// ActorProcess::GetCurrentActorPackage: GUESS(low); as in the merged skyrim_shared/actors/Actor_696060.h
 // TESForm, FormType, FormType::NPC, TESForm::formType: from skyrim_shared/forms/TESForm.h, labelled there
 // Calendar, Calendar::GetHour, g_calendar21a05d0: from skyrim_shared/world/Calendar_785fe0.h, labelled there
 // TESPackage, TESNPC, TESObjectREFR, Actor, TESBoundObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members used here
@@ -33,7 +33,8 @@
 // Actor::IsInDialogue: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim/ai/Actor.h
 // Actor::Function696a40, Actor::Function6a15c0, Actor::Function6a2150, TESNPC::Function3c4440, ActorProcess::Function6f71b0: GUESS(low); named by address
 // ActorProcess::SetCurrentActionComplete, ActorProcess::SetPackageDone, ActorProcess::SetTargetActivated: GUESS(low); the names merged units give them
-// SIT_SLEEP_STATE, SIT_SLEEP_NORMAL: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_709000.h
+// SIT_SLEEP_STATE: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_709000.h
+// SIT_SLEEP_NORMAL: GUESS(low); as in the same header
 // TESPackage::packFlags, TESPackage::packType, TESObjectREFR::baseObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SIT_SLEEP_SITTING, SIT_SLEEP_SLEEPING, TESPackage::kSleep: GUESS(low)
 // GetRunOncePackage: SYMBOLS(tesv-2013-map); as in the merged skyrim/ai/Actor.h
@@ -200,11 +201,8 @@ class TESBoundObject;
 // A number that stands for a reference; zero stands for none.
 struct ObjectRefHandle
 {
-    ObjectRefHandle() : handle(0) {}
     // Non-trivial in the game's handle class; releases no resource here.
     ~ObjectRefHandle() {}
-
-    explicit operator bool() const { return handle != 0; }
 
     std::uint32_t handle;  // 00
 };
@@ -261,8 +259,8 @@ public:
     // The run once package of the middle high data, when there is any.
     TESPackage* GetRunOncePackage() const { return middleHigh ? middleHigh->runOncePackage.package : nullptr; }
 
-    // The running package, when there is one.
-    const ActorPackage* GetCurrentPackage() const { return currentPackage.package ? &currentPackage : nullptr; }
+    // The record of the current package, when it holds a package; the run once package is not asked.
+    const ActorPackage* GetCurrentActorPackage() const { return currentPackage.package ? &currentPackage : nullptr; }
 
     // Deletes the objects the actor wanted to get.
     void ClearObjectsToAcquire()

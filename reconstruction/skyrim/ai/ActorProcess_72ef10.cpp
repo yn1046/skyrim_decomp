@@ -27,7 +27,7 @@ bool ActorProcess::CheckforNewPackage_MiddleHigh(Actor* a_actor, bool a_force)
 
     const float             hour = g_calendar21a05d0->GetHour();
     const TESPackage* const package = a_actor->Function6a15c0();
-    const ActorPackage*     current = GetCurrentPackage();
+    const ActorPackage*     current = GetCurrentActorPackage();
     const bool sleeps = package && (package->packType == TESPackage::kSleep ||
                                     (current && current->HasFlag21()));
 
@@ -44,7 +44,7 @@ bool ActorProcess::CheckforNewPackage_MiddleHigh(Actor* a_actor, bool a_force)
 
         if (sleeps) {
             TESNPC* const actorBase = a_actor->GetActorBase();
-            const ActorPackage* const running = GetCurrentPackage();
+            const ActorPackage* const running = GetCurrentActorPackage();
             bool                      flag = true;
             if (running && running->HasFlag21()) {
                 flag = false;
