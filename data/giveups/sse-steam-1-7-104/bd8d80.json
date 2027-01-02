@@ -30,6 +30,28 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "base destructor inline, plain or forced",
+        "an own operator delete in the string class",
+        "destroy and free as helpers or written out",
+        "the loop directly in Clear",
+        "the older compiler",
+        "empty guard objects",
+        "extra base layers"
+      ],
+      "still_differs": "Exact, exception states included, only with a forced inline base destructor and an operator delete that the code never uses.",
+      "suspected_cause": "The two extra states probably come from a deleting destructor of the element; which class layer supplies it is not known.",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the exact form that was refused",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

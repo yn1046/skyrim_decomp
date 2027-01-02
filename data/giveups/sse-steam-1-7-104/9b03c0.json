@@ -18,6 +18,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "outer walk through ForEach or by hand",
+        "header and lists saved in one or two local helpers",
+        "count written with WriteValue or WriteInOrder",
+        "storage and owner loaded once",
+        "the inner walk by hand"
+      ],
+      "still_differs": "Closest clean form: one branch, five registers, two extra stack loads and one operand width. The exact form needs a forced inline helper and is a free function where main declares a member.",
+      "suspected_cause": "The save helper is expanded in the original; its real shape decides the order of the short-circuit tests.",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
