@@ -5,11 +5,12 @@
 // 0x216a40 BGSTextureUseMap::CollectTexUseDataRecursive
 // Adapted bodies: CollectTexUseDataRecursive, from the cited sibling file (CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/bgstextureusemap.cpp:599
-// node, leftOut, setRef, ref, handleValue, handle, isActor, childCount, geometry, property, visitor, i: GUESS(low)
+// node, leftOut, setRef, ref, handle, isActor, childCount, geometry, property, visitor, i: GUESS(low)
 #include "BGSTextureUseMap_216a40.h"
 
-// Books the textures of the geometries at and below an object for the reference that the object belongs to. Hidden objects
-// and the references on the list of the ones to leave out are skipped; so are actors, unless they are asked for.
+// Shows the textures of the geometries at and below an object to the collecting visitor, together with the reference that
+// the object belongs to. Hidden objects, markers and the references on the list of the ones to leave out are skipped; so are
+// actors, unless they are asked for.
 void BGSTextureUseMap::CollectTexUseDataRecursive(NiAVObject* ap3D, bool abCheckActors)
 {
     if (ap3D && !(ap3D->flags & NiAVObject::kHidden)) {
@@ -20,22 +21,20 @@ void BGSTextureUseMap::CollectTexUseDataRecursive(NiAVObject* ap3D, bool abCheck
             // a fade node is the root of what a reference shows
             if (node->AsFadeNode()) {
                 NiPointer<TESObjectREFR> ref(node->userData);
-                const std::uint32_t handleValue = ref ? ref->CreateRefHandle().value : g_invalidHandle219e55c.value;
                 ObjectRefHandle handle;
-                handle.value = handleValue;
+                handle.value = HandleOf(ref.get());
                 BSMapBase<ObjectRefHandle, bool>* leftOutRefs = g_leftOut21a3ec8;
                 if (leftOutRefs) {
                     leftOutRefs->GetAt(handle, leftOut);
                 }
                 if (ref && !leftOut) {
                     bool isActor = false;
-                    switch (ref->objectReference->formType) {
+                    switch (ref->GetBaseObject()->formType) {
                     case FormType::NPC:
                     case kLeveledNPC:
                         isActor = true;
                     }
-                    // NOTE: original tests the base object for null only after it has read its type
-                    if ((isActor && !abCheckActors) || (ref->objectReference && ref->objectReference->IsLeftOut42())) {
+                    if ((isActor && !abCheckActors) || ref->IsMarker()) {
                         return;
                     }
                     setRef = true;

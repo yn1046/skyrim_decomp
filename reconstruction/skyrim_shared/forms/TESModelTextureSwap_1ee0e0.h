@@ -7,7 +7,7 @@
 // TEX_SWAP: EXE_RTTI; partial view
 // BSShaderMaterial, BSLightingShaderMaterialBase, BSTextureSet, textureSet, index3D, unk30, unk34, GetFeature, GetType, OnLoadTextureSet, ClearTextures, NiRTTI_BSGrassShaderProperty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, the later virtual functions are not declared
 // Create, CopyMembers, DoIsCopy, ComputeCRC32, GetDefault, a_other, a_arg1, a_textureSet: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GetEmptyTextureSet, ShaderPropertyRef, a_property, unk08, unk38: GUESS(low); the first as in the sibling
+// GetEmptyTextureSet, unk08, unk38: GUESS(low); the first as in the sibling
 // BSMapBase, NiRTTI_BSLightingShaderProperty, NiAVObject, NiNode, NiObject, NiPointer, BSGeometry, BSShaderProperty, BSLightingShaderProperty: from the included headers, labelled there
 #pragma once
 
@@ -67,19 +67,6 @@ public:
     NiPointer<BSTextureSet> textureSet;   // 78
 };
 static_assert(offsetof(BSLightingShaderMaterialBase, textureSet) == 0x78, "BSLightingShaderMaterialBase::textureSet offset");
-
-// Hands a shader property on without counting as a holder of it.
-class ShaderPropertyRef
-{
-public:
-    ShaderPropertyRef(const BSShaderProperty* a_property) : property(a_property) {}
-    ~ShaderPropertyRef() {}
-
-    const BSShaderProperty* operator->() const { return property; }
-    explicit operator bool() const { return property != nullptr; }
-
-    const BSShaderProperty* property;  // 00
-};
 
 class TESModelTextureSwap
 {

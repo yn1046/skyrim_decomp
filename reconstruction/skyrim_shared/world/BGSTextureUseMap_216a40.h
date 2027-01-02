@@ -6,8 +6,8 @@
 // BGSTextureUseMap::TextureUse: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR, TESBoundObject, objectReference, ObjectRefHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
 // kLeveledNPC: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); FormType::LeveledNPC there
-// CreateRefHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Slot3B, Slot3C, Slot3D, Slot3E, Slot3F, Slot40, Slot41, IsLeftOut42, g_invalidHandle219e55c, g_leftOut21a3ec8, g_currentRef21a3f50, defaultUser, useMap, user, a_useMap, a_user, unk30: GUESS(low)
+// CreateRefHandle, GetBaseObject, IsMarker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Slot3B, Slot3C, Slot3D, Slot3E, Slot3F, Slot40, Slot41, HandleOf, a_ref, g_invalidHandle219e55c, g_leftOut21a3ec8, g_currentRef21a3f50, defaultUser, useMap, user, a_useMap, a_user, unk30: GUESS(low)
 // BSHandleRefObject, BSMapBase, BSPointerHandle, BSUntypedPointerHandle, BSShaderProperty, NiAVObject, NiNode, NiPointer, NiSourceTexture, TESForm: from the included headers, labelled there
 #pragma once
 
@@ -32,7 +32,7 @@ public:
     virtual void Slot3F();  // 3F
     virtual void Slot40();  // 40
     virtual void Slot41();  // 41
-    virtual bool IsLeftOut42();  // 42; things that answer yes are skipped here
+    virtual bool IsMarker();  // 42
 };
 
 // A thing placed in the world.
@@ -41,12 +41,24 @@ class TESObjectREFR : public TESForm, public BSHandleRefObject
 public:
     ObjectRefHandle CreateRefHandle();  // callee at 0x2f60c0
 
+    // The base form the reference was placed from.
+    TESBoundObject* GetBaseObject() const { return objectReference; }
+
+    // Tells whether the base object is a marker of the editor.
+    bool IsMarker() const { return objectReference && objectReference->IsMarker(); }
+
     std::uint8_t    unk30[0x10];      // 30
     TESBoundObject* objectReference;  // 40
 };
 static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "TESObjectREFR::objectReference offset");
 
 extern const ObjectRefHandle g_invalidHandle219e55c;  // data at 0x219e55c; the handle that names nothing
+
+// The value of a reference's handle, or that of the empty handle without a reference.
+inline std::uint32_t HandleOf(TESObjectREFR* a_ref)
+{
+    return a_ref ? a_ref->CreateRefHandle().value : g_invalidHandle219e55c.value;
+}
 
 // The references that the collecting leaves out.
 extern BSMapBase<ObjectRefHandle, bool>* g_leftOut21a3ec8;  // data at 0x21a3ec8
@@ -58,7 +70,7 @@ extern TESObjectREFR* g_currentRef21a3f50;  // data at 0x21a3f50
 class BGSTextureUseMap
 {
 public:
-    // Books each texture of a property for one user.
+    // Is shown each texture of a property on behalf of one user.
     class TextureUse : public BSShaderProperty::ForEachVisitor
     {
     public:

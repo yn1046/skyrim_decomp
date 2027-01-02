@@ -5,11 +5,11 @@
 // 0x1ee0e0 TESModelTextureSwap::SwapTexturesRecurse
 // Adapted bodies: SwapTexturesRecurse, from the cited sibling file (CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesmodeltextureswap.cpp:85
-// IsTextured, a_property, node, child, childCount, swap, property, textureSet, material, i: GUESS(low)
+// IsTextured, a_property, node, child, childCount, swap, geomIndex, property, textureSet, material, i: GUESS(low)
 #include "TESModelTextureSwap_1ee0e0.h"
 
 // Whether the textures of a property can be exchanged: it has to be exactly one for lighting or for grass.
-inline bool IsTextured(ShaderPropertyRef a_property)
+inline bool IsTextured(const BSShaderProperty* a_property)
 {
     return a_property && (a_property->GetRTTI() == &NiRTTI_BSLightingShaderProperty || a_property->GetRTTI() == &NiRTTI_BSGrassShaderProperty);
 }

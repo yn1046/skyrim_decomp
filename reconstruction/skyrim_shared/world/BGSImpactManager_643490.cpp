@@ -17,6 +17,7 @@ constexpr float kMinMagnitude = 0.0001f;
 inline void BGSImpactManager::ApplyActorKnockEffect(Actor* apActor, const NiPoint3& arSourceLocation, float afMagnitude, float afRadiusSquared)
 {
     const NiPoint3& location = apActor->data.location;
+    // the operator of the point class does not match here
     const NiPoint3 distance(location.x - arSourceLocation.x, location.y - arSourceLocation.y, location.z - arSourceLocation.z);
     const float distanceSquared = distance.SqrLength();
     if (distanceSquared > afRadiusSquared) {

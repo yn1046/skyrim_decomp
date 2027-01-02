@@ -7,13 +7,14 @@
 // CreateSpring, GetCasterActor: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // hkpMouseSpringAction: EXE_RTTI; partial view
 // hkVector4, quad: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
-// HandleManager18ff80, value_type, a_handle, a_out, ObjectPointer, ActorPointer, mousePosition, unk00, unk38: GUESS(low)
-// Actor, NiPoint3, PlayerCharacter, TESObjectREFR, BSPointerHandle, NiPointer, BSPointerHandleLookup, BSPointerHandleSmartPointer, BSPointerHandleManagerInterface: from the included headers, labelled there
+// ObjectPointer, ActorPointer, mousePosition, unk00, unk38: GUESS(low)
+// Actor, HandleManager18ff80, NiPoint3, PlayerCharacter, TESObjectREFR, BSPointerHandle, NiPointer, BSPointerHandleLookup, BSPointerHandleSmartPointer, BSPointerHandleManagerInterface: from the included headers, labelled there
 #pragma once
 
 #include <intrin.h>
 
 #include "skyrim_shared/actors/PlayerCharacter_741580.h"
+#include "skyrim_shared/refs/HandleManager18ff80.h"
 
 struct hkVector4
 {
@@ -37,20 +38,6 @@ public:
     hkpMouseSpringAction* referencedObject;  // 10
 };
 static_assert(offsetof(bhkMouseSpringAction, referencedObject) == 0x10, "bhkMouseSpringAction::referencedObject offset");
-
-// Looks objects up through 0x18ff80, a copy of the lookup of its own.
-template <class T>
-class HandleManager18ff80
-{
-public:
-    using value_type = T;
-
-    // noinline: own body at 0x18ff80; the image calls it out of line from 0x5c7790
-    __declspec(noinline) static bool GetSmartPointer(const BSPointerHandle<T>& a_handle, NiPointer<T>& a_out)
-    {
-        return BSPointerHandleLookup::Lookup(a_handle, a_out);
-    }
-};
 
 using ObjectPointer = BSPointerHandleSmartPointer<HandleManager18ff80<TESObjectREFR>>;
 using ActorPointer = BSPointerHandleSmartPointer<BSPointerHandleManagerInterface<Actor>>;
