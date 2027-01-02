@@ -33,6 +33,8 @@
 // exteriorPosition, unusedSound, magicFailureSound, shoutFailureSound, closestConversation, aiConversationRunning, numberofStealWarnings: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // stealWarningTimer, numberofPickpocketWarnings, pickPocketWarningTimer, ironsightsDOFInstance, vatsDOFInstance, dynamicDOFInstance, dynamicDOFFocusTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // dynamicDOFFocused, dynamicDOFLastAngle, dynamicDOFLastPosition, currentPrisonFaction, jailSentence, vampireFeedDetection, mapMarkerIterator: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// DestroyMouseSprings, bhkMouseSpringAction: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// CreateMouseSpring, apObject, aeGrabType, afHoldDistance: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); src/f4global/f4g_140eaea50.cpp:1310, with other parameters after these; a_flag: GUESS(low)
 // forceActivateRef, playerActionObjects, mostRecentAction, actorDoingPlayerCommand, grabbedObject, grabObjectWeight, grabDistance: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // sleepSeconds, largeBiped, firstPerson3D, eyeHeight, greetTimer, encumberedTimer, powerAttackTimer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hoursToSleep, amountStolenSold, valueStolen, lastRiddenMount, lightTarget, sortActorDistanceTimer, sitHeadingDelta: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -141,6 +143,7 @@
 #include "../../bsaudio/BSSoundHandle_164a40.h"
 #include "../../bscore/BSTEventSource_771060.h"
 
+class bhkMouseSpringAction;
 class BSAnimationGraphManager;
 class NiColorA;
 class Effect;
@@ -550,6 +553,8 @@ public:
     void* Function691a10();  // callee at 0x691a10
     bool Function697330(NiAVObject* object, void* context);  // callee at 0x697330
     void sub_14069D220(const PlayerData650* a_src);  // callee at 0x743e50
+    void DestroyMouseSprings();  // callee at 0x754110
+    bhkMouseSpringAction* CreateMouseSpring(TESObjectREFR* apObject, std::uint32_t aeGrabType, float afHoldDistance, bool a_flag);  // callee at 0x752630
     bool CheckCast_1406A2060(MagicItem* a_spell, Effect* a_effect, MagicSystem::CannotCastReason& a_reason);  // callee at 0x749510
     std::uint8_t Function7557c0(const Form7557c0* a_form) const;  // callee at 0x7557c0
     void Function755860(const Form755860* form, std::uint8_t value);  // callee at 0x755860

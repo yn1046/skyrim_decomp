@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's type information; a sibling body named below; merged headers named below; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's type information; the sibling sources named below; merged headers named below; the pinned image listing).
 // Code origin: written from the listing; the sort follows the sibling named below; declarations as labelled
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: ArrayQuickSortPartition, ArrayQuickSortRecursive, QuickSort and SetCameraPos from the sibling sources below (CC0-1.0); Swap follows bscore/FreeFunction_326a00.cpp
@@ -23,6 +23,9 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424b0000_7_f4_mbsscraparray-bstarrayheap-bstarray.cpp:673
 // The last three files have similar sort steps; they were not opened while drafting; nothing was adapted from them; CC0-1.0.
 // TESFullName, fullName, GetFullNameLength, GetFullName, TESModel, model, textures, addons, numTextures, numAddons: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view of TESModel
+// ActorState, actorState, TESObjectREFR, Get3D2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, the merged headers of these classes lack members or bring other types of the same names
+// ActorState::Function11d5f80, a_direction, a_flag: GUESS(low); as in skyrim/ai/AIProcess_7237c0.h, and the same member as GetDirectionVector of momusdigital/f4_decomp@ac7151ed (CC0-1.0)
+// TESObjectREFRForm, FocusTarget, g_array33d3e80, g_count20d6814, Function6623e0, a_object, a_distance: GUESS(low); the globals have the names of the merged bsshader/BSShaderManager_14ea2d0.h
 // TESForm, BaseFormComponent: from the included headers, labelled there
 #pragma once
 
@@ -220,6 +223,13 @@ public:
 };
 static_assert(offsetof(TES, sky) == 0x100, "TES::sky offset");
 
+// How an actor moves.
+class ActorState
+{
+public:
+    void Function11d5f80(NiPoint3& a_direction, bool a_flag);  // callee at 0x11d5f80
+};
+
 class PlayerCharacter
 {
 public:
@@ -335,7 +345,138 @@ public:
     virtual void Unk_6D();  // 6D
     virtual void Unk_6E();  // 6E
     virtual NiAVObject* Get3D1(bool a_firstPerson) const;  // 6F
+
+    std::uint8_t unk008[0xB8];  // 008
+    ActorState   actorState;    // 0C0
 };
+static_assert(offsetof(PlayerCharacter, actorState) == 0xC0, "PlayerCharacter::actorState offset");
+
+// The part of a placed object in front of its reference count.
+class TESObjectREFRForm
+{
+public:
+    virtual ~TESObjectREFRForm();  // 00
+    virtual void Unk_01();  // 01
+    virtual void Unk_02();  // 02
+    virtual void Unk_03();  // 03
+    virtual void Unk_04();  // 04
+    virtual void Unk_05();  // 05
+    virtual void Unk_06();  // 06
+    virtual void Unk_07();  // 07
+    virtual void Unk_08();  // 08
+    virtual void Unk_09();  // 09
+    virtual void Unk_0A();  // 0A
+    virtual void Unk_0B();  // 0B
+    virtual void Unk_0C();  // 0C
+    virtual void Unk_0D();  // 0D
+    virtual void Unk_0E();  // 0E
+    virtual void Unk_0F();  // 0F
+    virtual void Unk_10();  // 10
+    virtual void Unk_11();  // 11
+    virtual void Unk_12();  // 12
+    virtual void Unk_13();  // 13
+    virtual void Unk_14();  // 14
+    virtual void Unk_15();  // 15
+    virtual void Unk_16();  // 16
+    virtual void Unk_17();  // 17
+    virtual void Unk_18();  // 18
+    virtual void Unk_19();  // 19
+    virtual void Unk_1A();  // 1A
+    virtual void Unk_1B();  // 1B
+    virtual void Unk_1C();  // 1C
+    virtual void Unk_1D();  // 1D
+    virtual void Unk_1E();  // 1E
+    virtual void Unk_1F();  // 1F
+    virtual void Unk_20();  // 20
+    virtual void Unk_21();  // 21
+    virtual void Unk_22();  // 22
+    virtual void Unk_23();  // 23
+    virtual void Unk_24();  // 24
+    virtual void Unk_25();  // 25
+    virtual void Unk_26();  // 26
+    virtual void Unk_27();  // 27
+    virtual void Unk_28();  // 28
+    virtual void Unk_29();  // 29
+    virtual void Unk_2A();  // 2A
+    virtual void Unk_2B();  // 2B
+    virtual void Unk_2C();  // 2C
+    virtual void Unk_2D();  // 2D
+    virtual void Unk_2E();  // 2E
+    virtual void Unk_2F();  // 2F
+    virtual void Unk_30();  // 30
+    virtual void Unk_31();  // 31
+    virtual void Unk_32();  // 32
+    virtual void Unk_33();  // 33
+    virtual void Unk_34();  // 34
+    virtual void Unk_35();  // 35
+    virtual void Unk_36();  // 36
+    virtual void Unk_37();  // 37
+    virtual void Unk_38();  // 38
+    virtual void Unk_39();  // 39
+    virtual void Unk_3A();  // 3A
+    virtual void Unk_3B();  // 3B
+    virtual void Unk_3C();  // 3C
+    virtual void Unk_3D();  // 3D
+    virtual void Unk_3E();  // 3E
+    virtual void Unk_3F();  // 3F
+    virtual void Unk_40();  // 40
+    virtual void Unk_41();  // 41
+    virtual void Unk_42();  // 42
+    virtual void Unk_43();  // 43
+    virtual void Unk_44();  // 44
+    virtual void Unk_45();  // 45
+    virtual void Unk_46();  // 46
+    virtual void Unk_47();  // 47
+    virtual void Unk_48();  // 48
+    virtual void Unk_49();  // 49
+    virtual void Unk_4A();  // 4A
+    virtual void Unk_4B();  // 4B
+    virtual void Unk_4C();  // 4C
+    virtual void Unk_4D();  // 4D
+    virtual void Unk_4E();  // 4E
+    virtual void Unk_4F();  // 4F
+    virtual void Unk_50();  // 50
+    virtual void Unk_51();  // 51
+    virtual void Unk_52();  // 52
+    virtual void Unk_53();  // 53
+    virtual void Unk_54();  // 54
+    virtual void Unk_55();  // 55
+    virtual void Unk_56();  // 56
+    virtual void Unk_57();  // 57
+    virtual void Unk_58();  // 58
+    virtual void Unk_59();  // 59
+    virtual void Unk_5A();  // 5A
+    virtual void Unk_5B();  // 5B
+    virtual void Unk_5C();  // 5C
+    virtual void Unk_5D();  // 5D
+    virtual void Unk_5E();  // 5E
+    virtual void Unk_5F();  // 5F
+    virtual void Unk_60();  // 60
+    virtual void Unk_61();  // 61
+    virtual void Unk_62();  // 62
+    virtual void Unk_63();  // 63
+    virtual void Unk_64();  // 64
+    virtual void Unk_65();  // 65
+    virtual void Unk_66();  // 66
+    virtual void Unk_67();  // 67
+    virtual void Unk_68();  // 68
+    virtual void Unk_69();  // 69
+    virtual void Unk_6A();  // 6A
+    virtual void Unk_6B();  // 6B
+    virtual void Unk_6C();  // 6C
+    virtual void Unk_6D();  // 6D
+    virtual void Unk_6E();  // 6E
+    virtual NiAVObject* Get3D1(bool a_firstPerson) const;  // 6F
+    virtual NiAVObject* Get3D2() const;  // 70
+
+    std::uint8_t unk08[0x18];  // 08
+};
+
+// A thing placed in the world.
+class TESObjectREFR : public TESObjectREFRForm, public BSHandleRefObject
+{
+};
+static_assert(sizeof(TESObjectREFRForm) == 0x20, "TESObjectREFRForm size");
 
 // What the render passes need to know about the scene of this frame.
 struct SceneState34362c0
@@ -363,6 +504,14 @@ struct Nearby65fda0
 };
 static_assert(sizeof(Nearby65fda0) == 0x8, "Nearby65fda0 size");
 
+// An object that gets a shadow map of its own, and its squared distance from the player.
+struct FocusTarget
+{
+    float                 distance;  // 00
+    NiPointer<NiAVObject> object;    // 08
+};
+static_assert(sizeof(FocusTarget) == 0x10, "FocusTarget size");
+
 struct Range65fda0
 {
     const float* limit;  // 00
@@ -379,6 +528,7 @@ public:
 SceneState34362c0* GetSceneState1537410();       // callee at 0x1537410
 void               Function14eca60();            // callee at 0x14eca60
 void               Function1537a20(float a_fov);  // callee at 0x1537a20
+void               Function6623e0(NiAVObject* a_object, float a_distance);  // callee at 0x6623e0, puts an object on the list of the focus targets
 std::uint32_t      CollectNearby65fda0(const BSTArray<ObjectRefHandle, BSTArrayHeapAllocator>& a_handles, const Range65fda0& a_range);  // callee at 0x65fda0
 
 extern NiPointer<SceneGraph> g_worldSceneGraph3230740;  // data at 0x3230740
@@ -404,6 +554,8 @@ extern bool                g_flag33d4c14;  // data at 0x33d4c14
 extern bool                g_flag33d3da5;  // data at 0x33d3da5
 extern bool                g_focusShadowsEnabled20d6810;  // data at 0x20d6810
 extern BSTArray<Nearby65fda0, BSTArrayHeapAllocator> g_nearby32307a0;  // data at 0x32307a0
+extern BSTArray<FocusTarget, BSTArrayHeapAllocator>  g_array33d3e80;  // data at 0x33d3e80
+extern std::uint32_t       g_count20d6814;  // data at 0x20d6814; how many focus targets there may be
 
 extern Setting g_bDisplayBoundingVolumes20b5d08;  // data at 0x20b5d08
 extern Setting g_bEnableBoundingVolumeOcclusion20b5d20;  // data at 0x20b5d20
@@ -505,7 +657,7 @@ class Main
 {
 public:
     Sun* Function657c90();   // compared: 0x657c90
-    void Function65a400();   // callee at 0x65a400
+    void Function65a400();   // compared: 0x65a400
 
     std::uint8_t unk000[0x1D8];  // 000
     bool         unk1D8;         // 1D8

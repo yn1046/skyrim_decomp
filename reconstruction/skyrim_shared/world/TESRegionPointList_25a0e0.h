@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling symbol map names; sibling game-code declarations; through TESRegionDataList_251000.h, a location in the f4_decomp sibling, only named by the origin check; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling symbol map names; sibling game-code declarations; through TESRegionDataList_251000.h, locations in the f4_decomp and f3_decomp siblings, only named by the origin check; the pinned image listing).
 // Code origin: written from the pinned image listing; the list type comes from the included TESRegionDataList_251000.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none in this header; the list helpers are in the included header, which names their source
@@ -12,6 +12,8 @@
 // TESRegionPoint::TESRegionPoint: GUESS(low)
 // GetDistanceSquared: CRASHLOGGER_PDB(59818@2026.10.24)
 // IsInsideRegion: SYMBOLS(tesv-2013-map); as in the merged TESRegionPointList_25ad80.h
+// Add, SelfIntersects, LineSegmentsIntersect, apPoint, afMaxDelta, abClosePolygon: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); src/fallout_shared/region system/tesregionpointlist.cpp:225
+// apA, apB, apC, apD: GUESS(low)
 // Copy, GetScaleBasedOnLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // IsNearPoint: from unmapped/support/FreeFunction_2592a0.h, labelled there; it takes ThresholdPoint_2592a0 there, two coordinates that stand in for this point
 // DistanceTo, a_other, a_copy, a_left, a_right, a_test, a_distInsideAtMax: GUESS(low); the first as in the merged unmapped/support/Obj259560.h
@@ -42,6 +44,9 @@ public:
     // Copies the point into another one, or into a new one when none is given. The merged unit names it Function2594e0.
     TESRegionPoint* Copy(TESRegionPoint* a_copy) const;  // callee at 0x2594e0
 
+    // Tells whether the line from apA to apB crosses the one from apC to apD.
+    static bool LineSegmentsIntersect(const TESRegionPoint* apA, const TESRegionPoint* apB, const TESRegionPoint* apC, const TESRegionPoint* apD);  // callee at 0x259680
+
     NiPoint2 point;  // 00
 };
 static_assert(sizeof(TESRegionPoint) == 0x8, "TESRegionPoint size");
@@ -59,6 +64,9 @@ public:
     TESRegionPoint* Find(TESRegionPoint* a_point, float a_tolerance);  // separate copy at 0x25a430, matched in TESRegionPointList25a430
 
     bool Function25a0e0(TESRegionPoint* a_point, float a_tolerance);  // compared: 0x25a0e0
+
+    bool Add(TESRegionPoint* apPoint, float afMaxDelta);  // compared: 0x259d60
+    bool SelfIntersects(bool abClosePolygon) const;
 
     // Tells whether a point lies inside the outline.
     bool IsInsideRegion(const TESRegionPoint* a_test) const;  // callee at 0x25ad80

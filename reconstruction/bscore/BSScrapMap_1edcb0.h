@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing and its RTTI names; community declarations; CrashLogger PDB names).
+// Source exposure: mixed (the pinned image listing and its RTTI names; community declarations; CrashLogger PDB names; sibling source fnv_decomp, only named by the origin check).
 // Code origin: original reconstruction from the pinned image listing, except BSMapBase::clear, see Adapted bodies; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSScrapMap, BSMapBase, TEX_SWAP, TESObjectREFR, BGSImpactData, BGSTextureSet, TESGlobal, CombatBehaviorThread, BSPointerHandle, BSUntypedPointerHandle: EXE_RTTI
@@ -6,8 +6,10 @@
 // Adapted bodies: BSMapBase::clear, treated as adapted: shaped like NiTMapBase::clear (CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:268, MIT). Changes: the buckets keep their old heads and the size is a member of the map.
 // ScrapHeap, a_mem: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ScrapHeap::Deallocate: CRASHLOGGER_PDB(59818@2026.10.24)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsaudio/bsaudiomanager_ob1_variant.cpp:2347 resembles BSMapBase::GetAt (found by the origin check; nothing was adapted from it; CC0-1.0)
+// GetAt, RemoveAt, GetCount, bucket, previous: GUESS(low); GetAt and RemoveAt are the names of such members in the merged headers
 // IndexBits, AgeBits, Handle, Key, T, a_key, a_lhs, a_rhs, a_value, a_mapped, item, old, i: GUESS(low)
-// BSUntypedPointerHandle::value, NiTMapBucket, head, _size, _heap: GUESS(low)
+// BSUntypedPointerHandle::value, a_other, NiTMapBucket, head, _size, _heap: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -25,6 +27,10 @@ template <int IndexBits, int AgeBits>
 class BSUntypedPointerHandle
 {
 public:
+    BSUntypedPointerHandle() : value(0) {}
+    BSUntypedPointerHandle(const BSUntypedPointerHandle& a_other) : value(a_other.value) {}
+    ~BSUntypedPointerHandle() {}
+
     std::uint32_t value;  // 00
 };
 
@@ -91,6 +97,55 @@ public:
         }
         _size = 0;
     }
+
+    // Gives the value that a key has; the value is left alone when the key is not in the map.
+    bool GetAt(const Key& a_key, T& a_value) const
+    {
+        const std::uint32_t bucket = hash_function(a_key);
+        NiTMapItem<Key, T>* item = _data[bucket].head;
+        while (item) {
+            if (key_eq(a_key, item->first)) {
+                a_value = item->second;
+                return true;
+            }
+            item = item->next;
+        }
+        return false;
+    }
+
+    // Takes a key and its value out of the map; false when the key is not in it.
+    bool RemoveAt(Key a_key)
+    {
+        const std::uint32_t bucket = hash_function(a_key);
+        NiTMapItem<Key, T>* item = _data[bucket].head;
+        if (item) {
+            // the first item hangs on the bucket, the others each on the one before
+            if (key_eq(a_key, item->first)) {
+                _data[bucket].head = item->next;
+                clear_value(item);
+                free_value(item);
+                --_size;
+                return true;
+            }
+            NiTMapItem<Key, T>* previous = item;
+            item = item->next;
+            while (item) {
+                if (key_eq(a_key, item->first)) {
+                    previous->next = item->next;
+                    clear_value(item);
+                    free_value(item);
+                    --_size;
+                    return true;
+                }
+                previous = item;
+                item = item->next;
+            }
+        }
+        return false;
+    }
+
+    // The number of keys in the map.
+    std::uint32_t GetCount() const { return _size; }
 
 protected:
     std::uint32_t         _capacity;  // 08

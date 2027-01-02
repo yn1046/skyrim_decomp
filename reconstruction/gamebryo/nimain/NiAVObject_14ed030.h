@@ -24,6 +24,10 @@
 // EShaderPropertyFlag8, kOwnEmit, kExternalEmittance, kEffectLighting, SetFlags, a_flag, a_set: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the enum is a byte there and 32 bits wide here
 // emittanceColor: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSVisitControl, kContinue, kStop, TraverseScenegraphGeometries, a_object: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); in a namespace there, where the walk takes a std::function
+// LinkMaterial, OnLoadTextureSet, InitializeShader: CRASHLOGGER_PDB(59818@2026.10.24)
+// SetAppCulled, kHidden, a_cull, a_material: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ValidateGeometryFlags, a_makeOwn, a_arg1: GUESS(low); the first as in the merged bsshader/BSLightingShaderProperty_1519430.h
+// NiSourceTexture, ForEachVisitor, Accept, ForEachTexture, a_texture: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); Slot<number>: GUESS(low), virtual functions that the units do not call
 // SetEmissiveColor, SetEmittanceColor, HasFlag, ShareEmittanceColorVisitor, sharedColor, Visitor, a_visitor, a_geometry, a_property, a_color, visitResult, geometry, node, childCount, property, ShaderPropertyOf, IsLightingProperty, IsEffectProperty, ChildAt, a_index: GUESS(low)
 #pragma once
 
@@ -40,6 +44,7 @@ class BSShaderPropertyLightData;
 class NiCollisionObject;
 class NiExtraData;
 class NiSkinInstance;
+class NiSourceTexture;
 class NiTimeController;
 class TESObjectREFR;
 
@@ -88,6 +93,18 @@ static_assert(sizeof(NiBound) == 0x10, "NiBound size");
 class NiAVObject : public NiObjectNET
 {
 public:
+    static constexpr std::uint32_t kHidden = 1 << 0;
+
+    // Hides the object from drawing or shows it again.
+    void SetAppCulled(bool a_cull)
+    {
+        if (a_cull) {
+            flags |= kHidden;
+        } else {
+            flags &= ~kHidden;
+        }
+    }
+
     NiNode*                      parent;                   // 030
     std::uint32_t                parentIndex;              // 038
     std::uint32_t                unk03C;                   // 03C
@@ -177,15 +194,40 @@ public:
         kEffectLighting = 62
     };
 
+    // Is shown each texture of a property.
+    class ForEachVisitor
+    {
+    public:
+        virtual ~ForEachVisitor() {}                                   // 00
+        virtual std::uint32_t Accept(NiSourceTexture* a_texture) = 0;  // 01
+    };
+
     struct RenderPassArray
     {
         BSRenderPass* head;  // 00
     };
 
+    virtual void Slot25();  // 25
+    virtual void Slot26();  // 26
+    virtual void Slot27();  // 27
+    virtual void Slot28();  // 28
+    virtual void Slot29();  // 29
+    virtual void Slot2A();  // 2A
+    virtual void Slot2B();  // 2B
+    virtual void Slot2C();  // 2C
+    virtual void Slot2D();  // 2D
+    virtual void Slot2E();  // 2E
+    virtual void Slot2F();  // 2F
+    virtual void Slot30();  // 30
+    virtual void Slot31();  // 31
+    virtual void Slot32();  // 32
+    virtual std::int32_t ForEachTexture(ForEachVisitor& a_visitor);  // 33
+
     // Whether a shader flag is set.
     bool HasFlag(EShaderPropertyFlag8 a_flag) const { return (flags & (1ull << static_cast<std::uint32_t>(a_flag))) > 0; }
 
-    void SetFlags(EShaderPropertyFlag8 a_flag, bool a_set);  // callee at 0x14e7ef0
+    void SetFlags(EShaderPropertyFlag8 a_flag, bool a_set);            // callee at 0x14e7ef0
+    void LinkMaterial(BSShaderMaterial* a_material, bool a_makeOwn);  // callee at 0x14e8000
 
     float                      alpha;                // 30
     std::int32_t               lastRenderPassState;  // 34
@@ -221,6 +263,10 @@ public:
         emissiveColor = a_color;
         SetFlags(EShaderPropertyFlag8::kOwnEmit, false);
     }
+
+    void OnLoadTextureSet(std::uint64_t a_arg1);         // callee at 0x1519980
+    void ValidateGeometryFlags(BSGeometry* a_geometry);  // callee at 0x1519430
+    void InitializeShader(BSGeometry* a_geometry);       // callee at 0x15195d0
 
     Data          unk088[3];      // 88
     Data          unk0B8;         // B8
