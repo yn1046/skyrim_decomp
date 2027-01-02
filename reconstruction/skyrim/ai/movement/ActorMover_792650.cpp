@@ -1,5 +1,5 @@
 // Source exposure: mixed (a Fallout 4 sibling body; the other sources named in the header; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing, corrected after the cited sibling body was read
+// Code origin: first reconstructed from the pinned image listing, then adapted in part from the sibling body cited below
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140f219a0.cpp:412

@@ -5,7 +5,9 @@
 // BSFaceGenBaseMorphExtraData, NiExtraData, BSDynamicTriShape, BSGeometry: EXE_RTTI
 // BSFaceGenBaseMorphExtraData::BSFaceGenBaseMorphExtraData, BSGeometry::AsDynamicTriShape: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // NiRefObject, NiRefObject::_refCount, NiExtraData::name, BSFixedString, BSFixedString::_data, NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSFaceGenBaseMorphExtraData::AccessBaseVerts: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); src/f4staging/f4blk_140680000_2_f4.cpp:105 declares it
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140680000_2_f4.cpp:105 (the name of AccessBaseVerts only; CC0-1.0)
+// BSFaceGenBaseMorphExtraData::AccessBaseVerts: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BSFaceGenBaseMorphExtraData::Get, a_object: GUESS(low)
 // BSDynamicTriShape::Functionefd7c0, a_positions, a_updateBound, a_accessor: GUESS(low); as in gamebryo/nimain/BSDynamicTriShape.h, which compares the function
 // TriFileData, TriFileData::extraVertices, VertexArray, VertexArray::data, VertexArray::capacity, VertexArray::size, VertexArray::Data: GUESS(low)
 // BSDynamicTriShape::LockDynamicData, BSDynamicTriShape::UnlockDynamicData, UnpackVertices_1018b60, g_baseMorphDataName31e76a8: GUESS(low)
@@ -61,6 +63,7 @@ public:
 static_assert(sizeof(NiExtraData) == 0x18, "NiExtraData size");
 
 class BSDynamicTriShape;
+class NiAVObject;
 
 // Partial view: only the cast and the number of vertices.
 class BSGeometry
@@ -133,6 +136,10 @@ class BSFaceGenBaseMorphExtraData : public NiExtraData
 public:
     BSFaceGenBaseMorphExtraData(BSGeometry* a_mesh, const TriFileData& a_data);  // compared: 0x438a50
     ~BSFaceGenBaseMorphExtraData() override;                                     // 00
+
+    // The unchanged vertices that an object carries, or null without an object. The image expands this step, test included, in
+    // the functions at 0x437520 and 0x437b80, which apply the two kinds of morphs.
+    static BSFaceGenBaseMorphExtraData* Get(const NiAVObject* a_object);
 
     NiPoint3* AccessBaseVerts(CompactingStoreAccessor& a_accessor) const;  // callee at 0x438cd0, declared only
 

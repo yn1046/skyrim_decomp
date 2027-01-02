@@ -43,6 +43,11 @@ public:
 };
 static_assert(offsetof(NiAVObject, collisionObject) == 0x40, "collisionObject offset");
 
+inline BSFaceGenBaseMorphExtraData* BSFaceGenBaseMorphExtraData::Get(const NiAVObject* a_object)
+{
+    return a_object ? static_cast<BSFaceGenBaseMorphExtraData*>(a_object->GetExtraDataByName(g_baseMorphDataName31e76a8)) : nullptr;
+}
+
 // The differences of a morph, given by the first value and the number of vertices.
 class MorphDeltas
 {
