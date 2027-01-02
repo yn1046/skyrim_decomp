@@ -53,8 +53,9 @@ public:
             node = nullptr;
             break;
         default:
-            // NOTE: original keeps a separate defensive default arm that repeats the null, as in the merged
-            // NavMeshSearchFitSphere_4eaa20.h and BSPrecomputedNavmeshInfoSearch_11c9980.h and in the cited Fallout 4 sibling switch.
+            // NOTE: the three answers that the enumeration names have their arms above, so none of them comes here. The original keeps
+            // this separate defensive arm all the same, as in the merged NavMeshSearchFitSphere_4eaa20.h, BSPrecomputedNavmeshInfoSearch_11c9810.h
+            // and BSPrecomputedNavmeshInfoSearch_11c9980.h and in the cited Fallout 4 sibling switch; without it, or joined to the arm above, the function does not match.
             node = nullptr;
             break;
         }
