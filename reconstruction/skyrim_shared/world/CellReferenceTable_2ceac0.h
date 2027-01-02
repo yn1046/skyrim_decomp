@@ -29,6 +29,9 @@
 // TESObjectREFR::ResetInventory, a_leveledOnly: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in the merged bsscript/GameFunctions_364b00.h
 // TESObjectREFR::Function2e3c90, TESObjectREFR::Function2f3830, TESObjectREFR::Function2ee6d0, TESObjectREFR::Slot71 to TESObjectREFR::Slot89: GUESS(low); the first two as in the merged skyrim_shared/actors/Actor_676210.h
 // TESObjectREFR::Function17fcd0, TESObjectREFR::GetNiNode, a_arg1, a_arg2: GUESS(low); two callees, at 0x17fcd0 and 0x2ebce0
+// TESForm::IsDeleted, TESObjectREFR::IsDisabled: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::sub_14027A490: CRASHLOGGER_PDB(59818@2026.10.24); as the merged unmapped/support/TESObjectREFR_2d42f0.h names it
+// TESObjectREFR::Function2e4a20, TESObjectREFR::Function2e9e40, a_checkState: GUESS(low); the first as in the merged skyrim_shared/refs/TESObjectREFR_2df5b0.h, the second as in the merged unmapped/support/Owner2e9e40_2e9e40.h
 // LoadedReferenceCollector, LinkedDoorCollector, RemovableReferenceFilter, RemovableReferenceCollector, list, removed, accepted, result, filter, pending, a_ref, a_accepted: GUESS(low) STANDIN; local names for the visitors
 // BSSimpleList, m_item, m_pkNext, AddHead, a_item: STANDIN SIBLING(fo4-private@1b765c70, author-permission); declared again because the merged bscore/BSSimpleList_2409f0.h, whose AddHead this one follows without the node factory, allocates through C functions, and the exception data of 0x2ceac0 and 0x2cf380 shows that the allocation may throw
 // added, a_size: GUESS(low)
@@ -38,6 +41,12 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00700000_o2.cpp:59286 resembles BSSimpleList::AddHead (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:36 resembles NiPointer::~NiPointer (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00440000_o2.cpp:49032 resembles TESForm::IsDeleted (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403f0000_e_f4.cpp:659 resembles TESForm::IsDeleted (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140020000_a_f4.cpp:40 resembles TESObjectREFR::IsDisabled (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bssystem/filefinder.cpp:324 resembles BSSimpleList::operator new (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00480000_o2.cpp:40647 resembles BSSimpleList::operator new (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Community source: TESForm::IsDeleted and TESObjectREFR::IsDisabled resemble CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/T/TESForm.h:325 and src/RE/T/TESObjectREFR.cpp:656 (found by the origin check; not opened; nothing was adapted from them; MIT)
 #pragma once
 
 #include <cstddef>
@@ -128,6 +137,9 @@ public:
     // Tests a record flag by its bit number.
     bool HasRecordFlag(std::uint32_t a_bit) const { return ((formFlags >> a_bit) & 1) != 0; }
 
+    // Whether the form is marked as deleted.
+    bool IsDeleted() const { return (formFlags & RecordFlags::kDeleted) != 0; }
+
     std::uint64_t unk08;      // 08
     std::uint32_t formFlags;  // 10
     std::uint32_t formID;     // 14
@@ -196,6 +208,13 @@ public:
     bool              Function2f3830() const;                           // callee at 0x2f3830; guess: whether it comes back after a reset
     void              Function2ee6d0();                                 // callee at 0x2ee6d0
     void              Function17fcd0(std::uint32_t a_arg1, bool a_arg2);  // callee at 0x17fcd0
+    bool              Function2e4a20() const;                           // callee at 0x2e4a20; tests bit 19 of the record flags
+    bool              Function2e9e40();                                 // callee at 0x2e9e40
+
+    // Whether the reference is marked as disabled.
+    bool IsDisabled() const { return (formFlags & RecordFlags::kDisabled) != 0; }
+
+    static bool sub_14027A490(const TESObjectREFR* a_ref, bool a_checkState);  // callee at 0x2d42f0
 
     std::uint8_t unk30[0x10];  // 30
     OBJ_REFR     data;         // 40
