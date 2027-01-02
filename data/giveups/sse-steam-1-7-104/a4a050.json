@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa4a050",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Corrected the extra object layout, shared failure handling and resolved the handle through a counted return."
+      ],
+      "still_differs": "The best score used a wrong allocation size. With the size corrected, parameter registers and stack slots differ around node setup and error reporting.",
+      "suspected_cause": "The ownership of returned references may change temporary lifetime and exception cleanup.",
+      "best_similarity": 55.42,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
