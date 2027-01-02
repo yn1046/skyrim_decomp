@@ -5,7 +5,8 @@
 // TESModelTextureSwap, SwapTexturesRecurse, ap3D, apSwapMap, aiGeomIndex: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // BGSTextureSet, ToShaderTextureSet: CRASHLOGGER_PDB(59818@2026.10.24)
 // TEX_SWAP: EXE_RTTI; partial view
-// BSShaderMaterial, BSLightingShaderMaterialBase, BSTextureSet, textureSet, index3D, unk30, unk34, GetFeature, GetType, OnLoadTextureSet, ClearTextures, NiRTTI_BSGrassShaderProperty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, the later virtual functions are not declared
+// TEX_SWAP::textureSet, TEX_SWAP::index3D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); members of AlternateTexture there
+// BSShaderMaterial, BSLightingShaderMaterialBase, BSLightingShaderMaterialBase::textureSet, BSTextureSet, unk30, unk34, GetFeature, GetType, OnLoadTextureSet, ClearTextures, NiRTTI_BSGrassShaderProperty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, the later virtual functions are not declared
 // Create, CopyMembers, DoIsCopy, ComputeCRC32, GetDefault, a_other, a_arg1, a_textureSet: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetEmptyTextureSet: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // unk08, unk38: GUESS(low)
@@ -72,5 +73,6 @@ static_assert(offsetof(BSLightingShaderMaterialBase, textureSet) == 0x78, "BSLig
 class TESModelTextureSwap
 {
 public:
-    static bool SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, int& aiGeomIndex);  // compared: 0x1ee0e0
+    // The counter is unsigned while the key of the map is not, so a look-up gets a converted copy of it.
+    static bool SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, std::uint32_t& aiGeomIndex);  // compared: 0x1ee0e0
 };

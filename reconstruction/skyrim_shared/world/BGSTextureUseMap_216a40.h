@@ -54,7 +54,8 @@ static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "TESObjectREFR::
 
 extern const ObjectRefHandle g_invalidHandle219e55c;  // data at 0x219e55c; the handle that names nothing
 
-// The value of a reference's handle, or that of the empty handle without a reference.
+// The value of a reference's handle, or that of the empty handle without a reference. It passes on the number and not the
+// handle, as the original does: it reads the number through the result of the call.
 inline std::uint32_t HandleOf(TESObjectREFR* a_ref)
 {
     return a_ref ? a_ref->CreateRefHandle().value : g_invalidHandle219e55c.value;

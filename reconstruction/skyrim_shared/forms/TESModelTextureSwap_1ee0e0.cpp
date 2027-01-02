@@ -16,7 +16,7 @@ inline bool IsTextured(const BSShaderProperty* a_property)
 
 // Gives the geometries at and below an object the texture sets that the map has for them, and takes the used ones out of
 // the map. The geometries are numbered in the order of the walk. Returns true once the map is empty, which ends the walk.
-bool TESModelTextureSwap::SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, int& aiGeomIndex)
+bool TESModelTextureSwap::SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, std::uint32_t& aiGeomIndex)
 {
     if (ap3D) {
         NiNode* node = ap3D->AsNode();
@@ -30,9 +30,7 @@ bool TESModelTextureSwap::SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, T
             }
         } else if (ap3D->AsGeometry()) {
             TEX_SWAP* swap = nullptr;
-            // the lookup takes its key by reference; it gets a copy, not the counter that all levels of the walk share
-            const int geomIndex = aiGeomIndex;
-            if (apSwapMap->GetAt(geomIndex, swap) && swap) {
+            if (apSwapMap->GetAt(aiGeomIndex, swap) && swap) {
                 if (swap->textureSet == BGSTextureSet::GetEmptyTextureSet()) {
                     // the empty set stands for a part that is not to be seen
                     ap3D->SetAppCulled(true);

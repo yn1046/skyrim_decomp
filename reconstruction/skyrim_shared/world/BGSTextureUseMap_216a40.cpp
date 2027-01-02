@@ -5,7 +5,7 @@
 // 0x216a40 BGSTextureUseMap::CollectTexUseDataRecursive
 // Adapted bodies: CollectTexUseDataRecursive, from the cited sibling file (CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/bgstextureusemap.cpp:599
-// node, leftOut, setRef, ref, handle, isActor, childCount, geometry, property, visitor, i: GUESS(low)
+// node, leftOut, leftOutRefs, setRef, ref, handle, isActor, childCount, geometry, property, visitor, i: GUESS(low)
 #include "BGSTextureUseMap_216a40.h"
 
 // Shows the textures of the geometries at and below an object to a TextureUse visitor, together with the reference that
@@ -29,6 +29,7 @@ void BGSTextureUseMap::CollectTexUseDataRecursive(NiAVObject* ap3D, bool abCheck
                 }
                 if (ref && !leftOut) {
                     bool isActor = false;
+                    // NOTE: original reads the base object without a test here; the test in IsMarker comes later
                     switch (ref->GetBaseObject()->formType) {
                     case FormType::NPC:
                     case kLeveledNPC:
