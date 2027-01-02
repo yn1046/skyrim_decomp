@@ -15,6 +15,44 @@
 
 #include "bshavok/hkbClosestLocalFrameCollector_b279a0.h"
 
+// Destroys a_count elements, the last one first.
+template <class T>
+inline void DestroyElements(T* a_first, int a_count)
+{
+    for (int i = a_count - 1; i >= 0; --i) {
+        a_first[i].~T();
+    }
+}
+
+// Constructs a_count elements in memory that holds none.
+template <class T>
+inline void ConstructElements(T* a_first, int a_count)
+{
+    for (int i = 0; i < a_count; ++i) {
+        ::new (&a_first[i]) T;
+    }
+}
+
+// Gives an array a_size elements: destroys the ones it has too many and constructs the ones it lacks.
+template <class T>
+// hot path: Havok inlines the resize of an array into the code that owns it
+__forceinline void ResizeElements(hkArray<T>& a_array, int a_size)
+{
+    a_array.reserve(a_size);
+    DestroyElements(a_array._data + a_size, a_array._size - a_size);
+    ConstructElements(a_array._data + a_array._size, a_size - a_array._size);
+    a_array._size = a_size;
+}
+
+// Sets a block to zero, one word after the other.
+inline void ClearWords(void* a_to, std::size_t a_numBytes)
+{
+    std::int32_t* to = static_cast<std::int32_t*>(a_to);
+    for (int i = static_cast<int>(a_numBytes >> 2) - 1; i >= 0; --i) {
+        *to++ = 0;
+    }
+}
+
 // Finds the node of a character by its name and describes it in a handle.
 class NodeFinder_b1eb60
 {

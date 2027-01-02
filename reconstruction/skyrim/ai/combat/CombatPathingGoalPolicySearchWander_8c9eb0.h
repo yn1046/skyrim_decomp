@@ -4,7 +4,7 @@
 // CombatPathingGoalPolicySearchWander: EXE_RTTI STANDIN; declared again because the merged headers of the class do not say how the grid map and the triangles are counted
 // CombatNavmeshSearch_8c9eb0, BSPathingRequest_8c9eb0: STANDIN GUESS(low); views of the types in the merged CombatPathingGoalPolicy.h
 // Init, handle, position, search, request, startPosition, g_wanderRadius: GUESS(low); the names of the merged CombatPathingGoalPolicySearchWander.h and CombatPathingGoalPolicy.h
-// gridMap, triangles, a_search, unk*: GUESS(low); gridMap and triangles as in CombatPathingGoalPolicySearch_8c98c0.h
+// gridMap, triangles, a_search, a_other, unk*: GUESS(low); gridMap and triangles as in CombatPathingGoalPolicySearch_8c98c0.h
 // Function1d6e40, a_least, a_most: GUESS(low); compared in unmapped/support/FreeFunction_1d6e40.cpp, a random number between the two
 // Actor_8c98c0, BSPathingLOSGridMap_8c98c0, SearchedTriangles_8c98c0, SharedPointer_8c98c0: from CombatPathingGoalPolicySearch_8c98c0.h, labelled there
 #pragma once
@@ -34,6 +34,33 @@ static_assert(offsetof(CombatNavmeshSearch_8c9eb0, request) == 0x168, "CombatNav
 class CombatPathingGoalPolicySearchWander
 {
 public:
+    // Shares the grid map and the triangles of the other goal.
+    CombatPathingGoalPolicySearchWander(const CombatPathingGoalPolicySearchWander& a_other)
+    {
+        handle = a_other.handle;
+        gridMap.ptr = a_other.gridMap.ptr;
+        if (gridMap) {
+            gridMap->IncRefCount();
+        }
+        position = a_other.position;
+        triangles.ptr = a_other.triangles.ptr;
+        if (triangles) {
+            triangles->IncRefCount();
+        }
+        search = a_other.search;
+    }
+
+    // Gives the triangles and the grid map back; the last holder deletes them.
+    ~CombatPathingGoalPolicySearchWander()
+    {
+        if (triangles && triangles->DecRefCount() == 0) {
+            delete triangles.ptr;
+        }
+        if (gridMap && gridMap->DecRefCount() == 0) {
+            delete gridMap.ptr;
+        }
+    }
+
     void Init(CombatNavmeshSearch_8c9eb0* a_search);  // compared: 0x8c9eb0
 
     BSPointerHandle<Actor_8c98c0>                    handle;     // 00

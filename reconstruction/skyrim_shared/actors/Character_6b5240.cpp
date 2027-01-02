@@ -19,7 +19,7 @@ void Character::Function6b5240()
     Movement::TypeData previous;
     currentProcess->Function701250(previous);
     Movement::TypeData current;
-    Function6ae5c0(current);
+    GetAnimationMovementType(current);
     if (previous.typeName.value != current.typeName.value) {
         currentProcess->Function702560(current);
         MovementMessageReceiver3350a40* const receiver = static_cast<MovementMessageReceiver3350a40*>(movementController->FindRegistrant(g_movementKey3350a40));

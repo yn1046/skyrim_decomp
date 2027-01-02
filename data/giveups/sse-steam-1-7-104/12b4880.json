@@ -18,6 +18,26 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "text stored through an own copy of the string assignment (exact)",
+        "one shared assignment for both string classes",
+        "memcpy_s",
+        "memmove_s called in the shared helper",
+        "the three fields passed as references or member pointers"
+      ],
+      "still_differs": "The overlap-safe move is expanded here and called in the merged string setters. A shared helper is exact only with a parameter that picks one of the two, which readers refuse.",
+      "suspected_cause": "The function probably uses another string class or assignment than the merged setters; an object that frees the old block gives the exception frame.",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the exact form that was refused",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

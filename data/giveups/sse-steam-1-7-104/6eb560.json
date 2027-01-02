@@ -18,6 +18,25 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "list fill through a helper that takes the item by reference",
+        "radius through a reference parameter",
+        "nested place test",
+        "search or loop in an own inline helper",
+        "first item by value or through a pop helper",
+        "simpler scratch array"
+      ],
+      "still_differs": "Same instructions in the same order; the null constant and the found reference have swapped their saved registers. Exact only with a forced inline helper.",
+      "suspected_cause": "The refill of the list is probably one inlined helper that the compiler expands without being told to.",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

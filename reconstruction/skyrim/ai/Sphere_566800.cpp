@@ -47,14 +47,6 @@ bool CalculateIntersection(const SweptShape<Sphere>& a_sphere1, const SweptShape
     }
     return a_time >= 0.0f && a_time <= 1.0f;
 }
-
-// The second shape is asked for its farthest point in the opposite direction.
-template <class Shape1, class Shape2>
-NiPoint3 CalculateSupport(const Shape1& a_shape1, const Shape2& a_shape2, const NiPoint3& a_direction)
-{
-    NiPoint3 support1 = CalculateSupport(a_shape1, a_direction);
-    return support1 - CalculateSupport(a_shape2, -a_direction);
-}
 }  // namespace CombatMathUtilities
 
 template NiPoint3 CombatMathUtilities::CalculateSupport(const Capsule&, const SweptShape<Sphere>&, const NiPoint3&);

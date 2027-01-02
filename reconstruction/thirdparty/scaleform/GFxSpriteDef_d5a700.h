@@ -8,7 +8,7 @@
 // GFxSpriteDef, GFxSpriteDef::GFxSpriteDef: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxResource::GFxResource: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GAtomicInt, GStringHash, GFxResourceKey, GFxResourceReport, GASExecuteTag: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GAtomicInt::GAtomicInt, GAtomicInt::Increment, GAtomicInt::ExchangeAdd, GAtomicInt::Decrement, a_amount, before, raw, number, GStringHash::GStringHash, GFxResourceID::kInvalid, GFxResourceID::value, GStringHash::table, GArrayLH::size, GArrayLH::capacity: GUESS(low)
+// GAtomicInt::GAtomicInt, GAtomicInt::Increment, GAtomicInt::Store, GAtomicInt::operator=, GAtomicInt::operator T, GAtomicInt::ExchangeAdd, GAtomicInt::Decrement, a_target, a_value, a_amount, before, raw, number, GStringHash::GStringHash, GFxResourceID::kInvalid, GFxResourceID::value, GStringHash::table, GArrayLH::size, GArrayLH::capacity: GUESS(low)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_142072370.cpp:51 resembles GAtomicInt::ExchangeAdd, where the number passes through a union of both types too (read after the code was written; CC0-1.0)
 // Adapted bodies: GFxResource::GFxResource follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GFxResource.cpp (MIT)
 #pragma once
@@ -31,6 +31,20 @@ public:
 
     // Adds one as a single atomic step.
     void Increment() { _InterlockedExchangeAdd(reinterpret_cast<volatile long*>(&value), 1); }
+
+    // Replaces the value with a single store that other threads can see.
+    T operator=(T a_value)
+    {
+        Store(&value, a_value);
+        return a_value;
+    }
+
+    // Reads the value afresh, because another thread may have changed it.
+    operator T() const { return value; }
+
+    // Writes a value that other threads read.
+    // volatile: the target is the volatile member below
+    static void Store(volatile T* a_target, T a_value) { *a_target = a_value; }
 
     // Adds to the number as a single atomic step and returns what it was before.
     T ExchangeAdd(T a_amount)

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // UI_detailsPage: EXE_RTTI
-// Focus, kFocus_Buttons, kFocus_Description, kFocus_LargePicture, kFocus_Top, Kind, kKind_Arrow, Reset, Draw, Tick, HitTest, Hover, Press, SetUpText, a_unk, MoveLeft, MoveRight, MoveDown, MoveUp, ScrollDown, a_description, ScrollUp, Button, buttons, content, AskDownload, AskBuy, Download, Buy, CancelQuestion, LeaveButton, focus, previousFocus, unk90, selected, buttonCount, unkD8, topButton, unkE8, description, unk108, storage, unk188, pictures, unk198, dialog: GUESS(low)
+// Focus, kFocus_Buttons, kFocus_Description, kFocus_LargePicture, kFocus_Top, Kind, kKind_Arrow, Reset, Draw, Tick, HitTest, Hover, Press, SetUpText, a_unk, MoveLeft, MoveRight, MoveDown, MoveUp, ScrollDown, a_description, ScrollUp, Button, buttons, content, AskDownloadAgain, AskDownload, AskBuy, AskDelete, Download, Buy, DownloadAgain, Delete, CancelQuestion, LeaveButton, focus, previousFocus, unk90, selected, buttonCount, unkD8, topButton, unkE8, description, unk108, storage, unk188, pictures, unk198, dialog: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -50,11 +50,15 @@ public:
     void MoveUp();
     void ScrollDown(bool a_description);
     void ScrollUp(bool a_description);
+    void AskDownloadAgain();  // compared: 0x15c6000
     void AskDownload();    // compared: 0x15c6260
     void AskBuy();         // compared: 0x15c6900
     void Download();       // callee at 0x15c5620; compared as Obj15c5620::Function15c5620
     void Buy();            // callee at 0x15c55d0; compared as Obj15c55d0::Function15c55d0
+    void DownloadAgain();  // callee at 0x15c55a0; compared as Obj15c55a0::Function15c55a0
     void CancelQuestion();  // callee at 0x15c5530
+    void AskDelete();      // compared: 0x15c5da0
+    void Delete();         // callee at 0x15c5660; compared as Obj15c5660::Function15c5660; guess: it sends the event that LoadOrder::DeleteSelected sends
 
     // Takes the focus from the button that has it, if one does.
     void LeaveButton()

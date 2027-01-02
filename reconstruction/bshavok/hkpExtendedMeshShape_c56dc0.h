@@ -9,7 +9,8 @@
 // aabbHalfExtents, aabbCenter, materialClass, numBitsForSubpartIndex, trianglesSubparts, shapesSubparts, weldingInfo, weldingType, defaultCollisionFilterInfo, cachedNumChildShapes, triangleRadius: OBSERVED; names, offsets and kinds as in the class descriptions in the image
 // recalculateAabbExtents, SetWeldingType, Subpart, TrianglesSubpart, ShapesSubpart, a_radius, a_numBitsForSubpartIndex, a_flag, a_rhs: GUESS(low)
 // hkTransform: declared and labelled in hkTransform_aa42b0.h
-// a_shapes, a_count, a_type, a_transform: GUESS(low)
+// hkVector4f: from bshavok/hkMatrix3f_aab170.h, labelled there
+// a_shapes, a_count, a_type, a_transform, a_translation: GUESS(low)
 // addTrianglesSubpart, AddEmptyTrianglesSubpart, a_part, a_index: GUESS(low); CrashLogger names 0xc573e0 hkpExtendedMeshShape::Func13
 // CountDegenerate: GUESS(low); the name that the merged MeshShapeC589b0_c589b0.h gives the function
 #pragma once
@@ -17,6 +18,7 @@
 #include <cstddef>
 #include <cstdint>
 
+#include "bshavok/hkMatrix3f_aab170.h"
 #include "bshavok/hkpShape_c56dc0.h"
 
 class hkClass;
@@ -88,12 +90,14 @@ public:
         ShapesSubpart() = default;
         ShapesSubpart(hkFinishLoadedObjectFlag a_flag);  // callee at 0xc56c60
         ShapesSubpart(hkReferencedObject* const* a_shapes, int a_count, const hkTransform& a_transform);
+        // Takes child shapes that share one translation and are not rotated.
+        ShapesSubpart(hkpShape* const* a_shapes, int a_count, const hkVector4f& a_translation);  // compared: 0xc56970
         ShapesSubpart& operator=(const ShapesSubpart& a_rhs);
         ~ShapesSubpart();  // callee at 0xc56d20
 
         hkArray<hkRefPtr<hkReferencedObject>> childShapes;  // 28
         hkVector4                    rotation;     // 40
-        hkVector4                    translation;  // 50
+        hkVector4f                   translation;  // 50
     };
     static_assert(sizeof(ShapesSubpart) == 0x60, "ShapesSubpart size");
 
