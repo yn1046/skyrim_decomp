@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ffe004970399eb0c15013dad6159ee984533391f6a708df88db59c731bb062b8.json",
+  "versions": [
+    {
+      "sha256": "ffe004970399eb0c15013dad6159ee984533391f6a708df88db59c731bb062b8",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__real@40000000",
+        "__real@3f800000",
+        "?Functione325f0@@YAXPEAUTextPainter_e325f0@@MMMMPEBURectF_e325f0@@HW4LineStyle_e325f0@@IPEBUMatrixF_e325f0@@3@Z",
+        "floorf",
+        "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA",
+        "??0StrokeShape_e325f0@@QEAA@XZ",
+        "?Release_cf3270@StrokeShape_e325f0@@QEAAXXZ",
+        "?BeginFill_e07370@StrokeShape_e325f0@@QEAAXI@Z",
+        "?Transform_d03e90@MatrixF_e325f0@@QEBAXPEAUPointF_e325f0@@AEBU2@@Z",
+        "?MoveTo_e070a0@StrokeShape_e325f0@@QEAAXMM@Z",
+        "?LineTo_e07070@StrokeShape_e325f0@@QEAAXMM@Z",
+        "?EndPath_e06d70@StrokeShape_e325f0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/832b437e7d77fbcbaa38e7bfec79b2e516c2592e722e5b0ce09f1e3f32658a58.json",
+  "versions": [
+    {
+      "sha256": "832b437e7d77fbcbaa38e7bfec79b2e516c2592e722e5b0ce09f1e3f32658a58",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functiona5db60@@YAXPEAVTESObjectREFR@@PEAVTESForm@@I_N0IPEAUIVirtualMachine_a5db60@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?GetInventoryChanges@ExtraDataList@@QEAAPEAVInventoryChanges@@XZ",
+        "?FindItem_a5db60@InventoryChanges@@QEAAPEAVTESBoundObject@@PEAVTESForm@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?g_cannotRemoveText_a5db60@@3QBDB",
+        "?WritePapyrusLog_a5db60@@YAXPEAVTESForm@@PEBDPEAUIVirtualMachine_a5db60@@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?RemoveElements@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?GetItemCount_a5db60@@YAIPEAVTESObjectREFR@@PEAVTESForm@@PEAUIVirtualMachine_a5db60@@I@Z",
+        "?IsObjectEquipped_a5db60@TESObjectREFR@@QEAA_NPEAVTESBoundObject@@@Z",
+        "?GetInventoryChanges@TESObjectREFR@@QEAAPEAVInventoryChanges@@XZ",
+        "?FindEntry_a5db60@InventoryChanges@@QEAAPEAVExtraDataList@@PEAVTESForm@@PEAX_N@Z",
+        "?SetWorn@ExtraDataList@@QEAAX_N@Z",
+        "?DispelWornEffects_a5db60@MagicTarget@@QEAAXPEAVTESBoundObject@@_N@Z",
+        "?g_player_a5db60@@3PEAVActor@@EA",
+        "?ShowItemChange_a5db60@@YAXPEAVTESBoundObject@@H_N1PEBD@Z",
+        "?Is3DLoaded_a5db60@TESObjectREFR@@QEAA_NXZ",
+        "?Update3DModel_a5db60@Actor@@QEAAXXZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArray@PEAVTESBoundObject@@VBSScrapArrayAllocator@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

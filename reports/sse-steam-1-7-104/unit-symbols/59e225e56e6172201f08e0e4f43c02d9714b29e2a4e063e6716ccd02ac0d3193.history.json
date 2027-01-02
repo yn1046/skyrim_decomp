@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/59e225e56e6172201f08e0e4f43c02d9714b29e2a4e063e6716ccd02ac0d3193.json",
+  "versions": [
+    {
+      "sha256": "59e225e56e6172201f08e0e4f43c02d9714b29e2a4e063e6716ccd02ac0d3193",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function71afe0@@YAXPEAUOwner71afe0@@PEBUEvent71afe0@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEAV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_nullActorHandle219e55c@@3V?$BSPointerHandle@VActor@@@@B",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_float209f8d8@@3MB",
+        "?g_float209f8f0@@3MB",
+        "?Function41fa20@@YAMMM@Z",
+        "?g_msg191f8f8@@3QBDB",
+        "?g_msg191f910@@3QBDB",
+        "?Function1b5300@Obj1b5300@@SAXPEBDZZ",
+        "?g_msg191f940@@3QBDB",
+        "?g_msg191f960@@3QBDB",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

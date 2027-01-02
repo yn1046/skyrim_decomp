@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/23746fe117fbdcf32d0f353fbd80f6c950adadf8413fd5a75b51447d0a81a939.json",
+  "versions": [
+    {
+      "sha256": "23746fe117fbdcf32d0f353fbd80f6c950adadf8413fd5a75b51447d0a81a939",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function5aafa0@@YAXPEBUModItem5aafa0@@_N@Z",
+        "??0ArrayBase5aafa0@@QEAA@XZ",
+        "?LookupMod_5869a0@@YAPEAUModRecord5aafa0@@PEBUModItem5aafa0@@@Z",
+        "??_7AllocatorFunctor5aafa0@@6B@",
+        "??_7IAllocatorFunctor5aafa0@@6B@",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSString5aafa0@@QEAA_NPEBDI@Z",
+        "?AddUninitialized@ArrayBase5aafa0@@QEAAIAEBVIAllocatorFunctor5aafa0@@II@Z",
+        "??1ModItem5aafa0@@QEAA@XZ",
+        "?CollectModItems_5ad990@@YAXPEAVScrapArray5aafa0@@PEBUModItem5aafa0@@@Z",
+        "?g_modManager21a36f8@@3PEAUModManager5aafa0@@EA",
+        "?IsEnabled@ModManager5aafa0@@QEAA_NUModItem5aafa0@@@Z",
+        "?SetEnabled@ModManager5aafa0@@QEAAHUModItem5aafa0@@_N@Z",
+        "?UpdateModState_589070@@YAXPEBUModItem5aafa0@@_N@Z",
+        "?g_modUI3211180@@3PEAUModUI5aafa0@@EA",
+        "?Refresh@ModUI5aafa0@@QEAAXXZ",
+        "?Deallocate@ScrapArrayAllocator5aafa0@@QEAAXXZ",
+        "??1ArrayBase5aafa0@@QEAA@XZ",
+        "??1ScrapArray5aafa0@@QEAA@XZ",
+        "??1BSString5aafa0@@QEAA@XZ",
+        "??1AllocatorFunctor5aafa0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

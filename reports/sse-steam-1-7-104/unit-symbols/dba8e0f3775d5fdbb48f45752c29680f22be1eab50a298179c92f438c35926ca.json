@@ -1,0 +1,419 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@bf800000": {
+      "rva": 25045024,
+      "size": null
+    },
+    "__real@48742400": {
+      "rva": 26351332,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function7182a0@@YAXPEAVBehavior_7182a0@@PEAVCharacter_7182a0@@@Z": {
+      "rva": 7439008,
+      "size": 1186
+    },
+    "?GetPlan_6e9a80@Behavior_7182a0@@QEAAPEAVPlan_7182a0@@XZ": {
+      "rva": 7248512,
+      "size": null
+    },
+    "?IsSeated_679460@Character_7182a0@@QEAA_N_N@Z": {
+      "rva": 6788192,
+      "size": null
+    },
+    "?GetSmartPointer@?$HandleManager17ebe0@VCharacter_7182a0@@@@SA_NAEBV?$BSPointerHandle@VCharacter_7182a0@@@@AEAV?$NiPointer@VCharacter_7182a0@@@@@Z": {
+      "rva": 1567712,
+      "size": null
+    },
+    "?g_playerHandle_7182a0@@3VCharacterHandle_7182a0@@A": {
+      "rva": 52627316,
+      "size": null
+    },
+    "?SetTarget_6e9750@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@AEBVCharacterHandle_7182a0@@@Z": {
+      "rva": 7247696,
+      "size": null
+    },
+    "?g_talkWait_7182a0@@3MA": {
+      "rva": 34211728,
+      "size": null
+    },
+    "?g_frameTime_7182a0@@3MA": {
+      "rva": 52909576,
+      "size": null
+    },
+    "?GetOffences_164df0@ExtraData_7182a0@@QEAAPEAV?$BSSimpleList@PEAVOffence_7182a0@@@@XZ": {
+      "rva": 1461744,
+      "size": null
+    },
+    "?GetHandle_2f60c0@Character_7182a0@@QEAA?AVCharacterHandle_7182a0@@XZ": {
+      "rva": 3104960,
+      "size": null
+    },
+    "?RaiseAlarm_68fb70@Character_7182a0@@QEAAXPEAVOffence_7182a0@@H_NPEAV1@@Z": {
+      "rva": 6880112,
+      "size": null
+    },
+    "?Travel_6e9fd0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@_N1H1@Z": {
+      "rva": 7249872,
+      "size": null
+    },
+    "?IsTalking_6e96e0@Behavior_7182a0@@QEAA_NXZ": {
+      "rva": 7247584,
+      "size": null
+    },
+    "?g_player_7182a0@@3PEAVCharacter_7182a0@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Faces_674dc0@Character_7182a0@@QEBA_NPEBV1@@Z": {
+      "rva": 6770112,
+      "size": null
+    },
+    "?TurnTo_6a5bf0@Character_7182a0@@QEAA_NUPosition_7182a0@@M@Z": {
+      "rva": 6970352,
+      "size": null
+    },
+    "?SetTalking_6e96b0@Behavior_7182a0@@QEAAX_N@Z": {
+      "rva": 7247536,
+      "size": null
+    },
+    "?g_emptyHandle_7182a0@@3VCharacterHandle_7182a0@@A": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?MakeHandle_17e4b0@@YAXPEAVCharacterHandle_7182a0@@PEAVCharacter_7182a0@@@Z": {
+      "rva": 1565872,
+      "size": null
+    },
+    "?Greet_6f45c0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@HH0PEAX_N222@Z": {
+      "rva": 7292352,
+      "size": null
+    },
+    "?Notify_6f0800@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@HPEAX0@Z": {
+      "rva": 7276544,
+      "size": null
+    },
+    "?GetBounty_164c20@ExtraData_7182a0@@QEAAPEAXXZ": {
+      "rva": 1461280,
+      "size": null
+    },
+    "?Settle_23b240@@YAXPEAXPEAVCharacter_7182a0@@10_N2@Z": {
+      "rva": 2339392,
+      "size": null
+    },
+    "??_G?$BSSimpleList@PEAVOffence_7182a0@@@@QEAAPEAXI@Z": {
+      "rva": 1556432,
+      "size": null
+    },
+    "?g_offenceBook_7182a0@@3PEAVOffenceBook_7182a0@@EA": {
+      "rva": 35251568,
+      "size": null
+    },
+    "?Forget_7822b0@OffenceBook_7182a0@@QEAAXPEAVOffence_7182a0@@@Z": {
+      "rva": 7873200,
+      "size": null
+    },
+    "??1Offence_7182a0@@QEAA@XZ": {
+      "rva": 8089216,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?GetDialogue_164cc0@ExtraData_7182a0@@QEAAPEAUDialogue_7182a0@@XZ": {
+      "rva": 1461440,
+      "size": null
+    },
+    "?GoToStep_6e9cd0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@_NH1@Z": {
+      "rva": 7249104,
+      "size": null
+    },
+    "?AdvanceStep_6e9b70@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@H@Z": {
+      "rva": 7248752,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VCharacter_7182a0@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@VCharacter_7182a0@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@bf800000",
+        "rva": "0x17e2820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@48742400",
+        "rva": "0x19216e4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function7182a0@@YAXPEAVBehavior_7182a0@@PEAVCharacter_7182a0@@@Z",
+        "rva": "0x7182a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPlan_6e9a80@Behavior_7182a0@@QEAAPEAVPlan_7182a0@@XZ",
+        "rva": "0x6e9a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsSeated_679460@Character_7182a0@@QEAA_N_N@Z",
+        "rva": "0x679460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$HandleManager17ebe0@VCharacter_7182a0@@@@SA_NAEBV?$BSPointerHandle@VCharacter_7182a0@@@@AEAV?$NiPointer@VCharacter_7182a0@@@@@Z",
+        "rva": "0x17ebe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_playerHandle_7182a0@@3VCharacterHandle_7182a0@@A",
+        "rva": "0x3230774",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTarget_6e9750@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@AEBVCharacterHandle_7182a0@@@Z",
+        "rva": "0x6e9750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_talkWait_7182a0@@3MA",
+        "rva": "0x20a0790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_frameTime_7182a0@@3MA",
+        "rva": "0x3275608",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetOffences_164df0@ExtraData_7182a0@@QEAAPEAV?$BSSimpleList@PEAVOffence_7182a0@@@@XZ",
+        "rva": "0x164df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHandle_2f60c0@Character_7182a0@@QEAA?AVCharacterHandle_7182a0@@XZ",
+        "rva": "0x2f60c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RaiseAlarm_68fb70@Character_7182a0@@QEAAXPEAVOffence_7182a0@@H_NPEAV1@@Z",
+        "rva": "0x68fb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Travel_6e9fd0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@_N1H1@Z",
+        "rva": "0x6e9fd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsTalking_6e96e0@Behavior_7182a0@@QEAA_NXZ",
+        "rva": "0x6e96e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player_7182a0@@3PEAVCharacter_7182a0@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Faces_674dc0@Character_7182a0@@QEBA_NPEBV1@@Z",
+        "rva": "0x674dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TurnTo_6a5bf0@Character_7182a0@@QEAA_NUPosition_7182a0@@M@Z",
+        "rva": "0x6a5bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTalking_6e96b0@Behavior_7182a0@@QEAAX_N@Z",
+        "rva": "0x6e96b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_emptyHandle_7182a0@@3VCharacterHandle_7182a0@@A",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakeHandle_17e4b0@@YAXPEAVCharacterHandle_7182a0@@PEAVCharacter_7182a0@@@Z",
+        "rva": "0x17e4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Greet_6f45c0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@HH0PEAX_N222@Z",
+        "rva": "0x6f45c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Notify_6f0800@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@HPEAX0@Z",
+        "rva": "0x6f0800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBounty_164c20@ExtraData_7182a0@@QEAAPEAXXZ",
+        "rva": "0x164c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Settle_23b240@@YAXPEAXPEAVCharacter_7182a0@@10_N2@Z",
+        "rva": "0x23b240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_G?$BSSimpleList@PEAVOffence_7182a0@@@@QEAAPEAXI@Z",
+        "rva": "0x17bfd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_offenceBook_7182a0@@3PEAVOffenceBook_7182a0@@EA",
+        "rva": "0x219e570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Forget_7822b0@OffenceBook_7182a0@@QEAAXPEAVOffence_7182a0@@@Z",
+        "rva": "0x7822b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Offence_7182a0@@QEAA@XZ",
+        "rva": "0x7b6e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDialogue_164cc0@ExtraData_7182a0@@QEAAPEAUDialogue_7182a0@@XZ",
+        "rva": "0x164cc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GoToStep_6e9cd0@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@_NH1@Z",
+        "rva": "0x6e9cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AdvanceStep_6e9b70@Behavior_7182a0@@QEAAXPEAVCharacter_7182a0@@H@Z",
+        "rva": "0x6e9b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VCharacter_7182a0@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VCharacter_7182a0@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

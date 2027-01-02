@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4557a0541b4e916a203488922dcd84c5b012884cf7575e0d590c397744a74a8f.json",
+  "versions": [
+    {
+      "sha256": "4557a0541b4e916a203488922dcd84c5b012884cf7575e0d590c397744a74a8f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateEmitters@BSMasterParticleSystem@@QEAAXXZ",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z"
+      ]
+    }
+  ]
+}

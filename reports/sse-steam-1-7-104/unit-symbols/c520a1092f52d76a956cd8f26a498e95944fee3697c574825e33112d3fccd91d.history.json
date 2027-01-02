@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c520a1092f52d76a956cd8f26a498e95944fee3697c574825e33112d3fccd91d.json",
+  "versions": [
+    {
+      "sha256": "c520a1092f52d76a956cd8f26a498e95944fee3697c574825e33112d3fccd91d",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "__GSHandlerCheck",
+        "?Functionde9360@@YAXPEAUProfiler_de9360@@PEAUFrame_de9360@@@Z",
+        "__security_cookie",
+        "?GetTicksPerSecond_df0f20@@YA_KXZ",
+        "?Reserve@CallRecordArray_de9360@@QEAAXPEBX_K@Z",
+        "?Set@?$GHash@_KVHeapString@@V?$GFixedSizeHash@_K@@U?$AutoHashAllocator@$01@@U?$GHashNode@_KVHeapString@@V?$GFixedSizeHash@_K@@@@V?$GHashsetCachedEntry@U?$GHashNode@_KVHeapString@@V?$GFixedSizeHash@_K@@@@UNodeHashF@1@@@@@QEAAXAEB_KAEBVHeapString@@@Z",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}
