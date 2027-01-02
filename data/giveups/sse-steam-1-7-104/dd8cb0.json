@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdd8cb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a smart pointer and a raw pointer",
+        "helpers for the loop",
+        "forms of the state switch"
+      ],
+      "still_differs": "three registers are exchanged and one argument is loaded earlier",
+      "suspected_cause": "a local for the context of the strings",
+      "best_similarity": 29.29,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

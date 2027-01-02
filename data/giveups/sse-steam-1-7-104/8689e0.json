@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8689e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "operators and helpers for the offsets",
+        "orders of the locals",
+        "forms of the result"
+      ],
+      "still_differs": "four saved registers are exchanged, and two parts of the offset",
+      "suspected_cause": "the helper that makes the two end points",
+      "best_similarity": 16.37,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x64eb80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a lock with a named result",
+        "a visitor for both loops",
+        "a helper that deletes and clears"
+      ],
+      "still_differs": "the original keeps the saved memory context on the stack, so its frame is larger",
+      "suspected_cause": "the class that saves the context",
+      "best_similarity": 66.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
