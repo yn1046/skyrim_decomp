@@ -1,7 +1,7 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names and layout; symbol names of sibling builds; sibling sources; the executable's run-time type information; the pinned image listing).
 // Code origin: original declarations; the inline bodies follow the merged units and the siblings named below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: NiTMapBase::SetAt, NiTMapBase::RemoveAt (momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); SetEntry, ReferenceTable::AddElement (fo4-private@1b765c70, author-permission)
+// Adapted bodies: NiTMapBase::SetAt, NiTMapBase::RemoveAt (momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); SetEntry, ReferenceTable::AddElement (fo4-private@1b765c70, author-permission); BSSimpleList::AddHead and its node allocation from the merged bscore/BSSimpleList_183cb0.h, which cites fo4-private@1b765c70 src/BSCore/BSSimpleList.h:112 (author-permission)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nitmapbase.inl:46 (SetAt), :94 (RemoveAt)
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTSet.h:8 (SetEntry), :114 (AddElement)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141ace260.cpp:158 resembles BSTArray::QItems (found by the origin check; nothing was adapted from it; CC0-1.0)
@@ -11,6 +11,10 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nitmapbase.inl:46 resembles NiTMapBase::SetAt (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1407e0000_6_o2.cpp:69 resembles NiTMapBase::SetAt (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nitmapbase.inl:88 resembles NiTMapBase::RemoveAt (found by the origin check; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nianimation/nicontrollermanager.cpp:1283 resembles NiTMapBase::GetAt (found by the origin check; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00560000_o2_2.cpp:1446 resembles NiTMapBase::GetAt (found by the origin check; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141bb0000_e_o2.cpp:602 resembles NiTMapBase::GetAt (found by the origin check; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f00000_6_o2.cpp:134 resembles BSSimpleList::operator new (operatornew in the origin check) (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140120000_0_o2.cpp:327 resembles ConstIterator::operator* (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403a0000_0_f5_mnipoint2.cpp:98 resembles TESObjectCELL::IsInteriorCell (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f10000_d_f4.cpp:942 resembles TESObjectCELL::IsSkyCell (found by the origin check; nothing was adapted from it; CC0-1.0)
@@ -83,6 +87,14 @@
 // TESObjectREFR::GetNiNode: CRASHLOGGER_PDB(59818@2026.10.24); without the address that the name ends with there
 // TESObjectREFR::IsUsableLight: GUESS(low); the name of the merged skyrim_shared/refs/TESObjectREFR_2f5210.cpp
 // TESObjectREFR::Function17fcd0, TESObjectCELL::Function2cb090: GUESS(low); placeholder names
+// NiTMapBase::GetAt: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); the name only
+// BSSimpleList::AddHead: SIBLING(fo4-private@1b765c70, author-permission)
+// BSTArray::AddUnique: GUESS(low)
+// TESObjectCELL::GetMultiBoundNode: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged TESObjectCELL_2bd4b0.h
+// TESObjectCELL::PerformCellNodeAttach: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the sibling's function has similar steps
+// TESObjectCELL::GetCell3D: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectCELL::AddAnimatedRef: SYMBOLS(tesv-2013-map); a member name of the class there, which fits the counterpart of RemoveAnimatedRef
+// TESObjectREFR::IsDead, a_notEssential: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // OBJ_LIGH, TESIcon, BGSMessageIcon, TESWeightForm, TESValueForm, BGSEquipType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); their virtual functions are left out
 #pragma once
 
@@ -91,6 +103,7 @@
 
 #include "../../bscore/AutoMemContext.h"
 #include "../../bscore/BSSpinLockGuard_2bb2d0.h"
+#include "../../bscore/MemoryManager.h"
 #include "../../bscore/BSReadWriteLock.h"
 #include "../../bscore/BSTScatterTable.h"
 #include "../../gamebryo/nimain/NiColor.h"
@@ -160,6 +173,8 @@ constexpr FormType kRegionForm = static_cast<FormType>(0x3A);
 template <class T>
 struct BSSimpleList
 {
+    // A node that holds one item and ends the list.
+    explicit BSSimpleList(const T& a_item) : item(a_item), next(nullptr) {}
     ~BSSimpleList() { RemoveAll(nullptr, nullptr); }
 
     // Lets go of every item; a_delete takes the place of the plain deletion.
@@ -178,6 +193,24 @@ struct BSSimpleList
         item = T();
     }
 
+    // Nodes come from the game's heap.
+    static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
+
+    // Puts an item in front of the others; an empty one is left out.
+    void AddHead(const T& a_item)
+    {
+        if (a_item) {
+            if (!item) {
+                item = a_item;
+            } else {
+                BSSimpleList* node = new BSSimpleList(item);
+                node->next = next;
+                next = node;
+                item = a_item;
+            }
+        }
+    }
+
     T             item;  // 00
     BSSimpleList* next;  // 08
 };
@@ -191,6 +224,8 @@ public:
     // Puts a value behind the last one and returns its index.
     template <class U>
     std::uint32_t Add(U a_value);  // callee at 0x2db7c0 for a reference
+    // The index of a value; the value is added when it is not there yet.
+    std::uint32_t AddUnique(const T& a_value);  // callee at 0x2db830 for a reference
     // Puts copies of a value behind the last one and returns the index of the first copy.
     std::uint32_t AddN(const T& a_value, std::uint32_t a_count);  // callee at 0x2d3e00 for a number
 
@@ -372,7 +407,7 @@ public:
     virtual void Slot96();  // 96
     virtual void Slot97();  // 97
     virtual void SetParentCell(TESObjectCELL* a_cell);  // 98
-    virtual void Slot99();  // 99
+    virtual bool IsDead(bool a_notEssential) const;  // 99
     virtual void Slot9A();  // 9A
     virtual void Slot9B();  // 9B
     virtual void Slot9C();  // 9C
@@ -642,6 +677,21 @@ public:
     virtual void          ClearValue(Item* a_item);                      // 04
     virtual Item*         NewItem() = 0;                                 // 05
     virtual void          DeleteItem(Item* a_item) = 0;                  // 06
+
+    // Gives the value of a key; returns whether there is one.
+    bool GetAt(Key a_key, T& a_value) const
+    {
+        const std::uint32_t index = KeyToHashIndex(a_key);
+        Item*               item = _data[index];
+        while (item) {
+            if (IsKeysEqual(a_key, item->key)) {
+                a_value = item->value;
+                return true;
+            }
+            item = item->next;
+        }
+        return false;
+    }
 
     // Stores a value under a key, in the entry that has the key already or in a new one.
     void SetAt(Key a_key, T a_value)
@@ -1021,6 +1071,12 @@ public:
     void AddReferenceSimple(TESObjectREFR* a_ref);  // compared: 0x2dafa0
     // Gives a multibound reference its node and its bound and enters both in the cell's maps; no node for a room that belongs to another.
     BSMultiBoundNode* AddMultiBoundRef(ObjectRefHandle a_ref, bool a_isOverlapped);  // compared: 0x2da3d0
+    // The node of a multibound reference of a loaded cell; it is made when the reference has none yet.
+    BSMultiBoundNode* GetMultiBoundNode(ObjectRefHandle a_ref);  // compared: 0x2da8d0
+    // Keeps account of a reference whose 3D moves.
+    void AddAnimatedRef(ObjectRefHandle a_ref);  // compared: 0x2d9100
+    // Puts the 3D of a reference below a node of the cell, or below the nodes of its multibounds, and hands it to the renderer.
+    void PerformCellNodeAttach(TESObjectREFR* a_ref, NiNode* a_parent);  // compared: 0x2d8740
     // Puts an object below the nodes of the multibound references that it lies in.
     void AttachObjectToMultibounds(TESObjectREFR* a_ref, bool a_forceRoomTest, bool a_multipleRoomTest);  // callee at 0x2ca230
 
@@ -1099,6 +1155,7 @@ public:
     bhkWorld* GetbhkWorld() const;  // callee at 0x2be9b0
     void GetGroundPoint(NiPoint3& a_position, NiPoint3& a_rotation, bool a_option);  // callee at 0x2c35c0
     bool IsPersistentCell() const;                       // callee at 0x2bb140
+    NiNode* GetCell3D() const;                           // callee at 0x2be360
     void RemoveActivatingRef(ObjectRefHandle a_ref);     // callee at 0x2d9dd0
     void RemoveAnimatedRef(ObjectRefHandle a_ref);       // callee at 0x2d9280
     void RemoveEmittanceRef(ObjectRefHandle a_ref);      // compared: 0x2d97c0

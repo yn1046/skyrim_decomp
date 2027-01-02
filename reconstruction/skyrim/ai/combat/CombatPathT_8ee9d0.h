@@ -4,7 +4,7 @@
 // CombatPathT, CombatPathRequest, CombatPathRequestAdapter, CombatPathRequestHover, CombatPathDestinationNone, CombatPathingRequestAdapter, PathingRequestFlyHover, BSPathingCell: EXE_RTTI; declared again because the merged CombatPathUtilities_8edbf0.h knows the goals only by name and the merged CombatPathRequestHover_8db5c0.h has no location with a copy constructor
 // BSPathingGoal, targetPoint, targetAngleTolerance, location, zDelta, goalRadius, normalizeSpeedAtGoal, BSPathingLocation, navMeshInfo, navMeshInfoArray, pathingCell, triangle, flags, clientData: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN
 // CombatPath, Actor: from CombatPath_8ecc80.h; BSTArray, BSTArrayHeapAllocator: from bscore/BSTArray_ce0a20.h; BSTSmartPointer: from bscore/BSTSmartPointer_739a40.h; NiPoint3: from gamebryo/nimain/NiPoint3_7ab700.h; each labelled there
-// CombatPathT::Slot06 to CombatPathT::Slot0B, pathingRequest, goals, a_actor, a_request, a_buffer, a_other, unk0C, unk2C, T, Adapted, Request, Destination: GUESS(low)
+// CombatPathT::Slot06 to CombatPathT::Slot0B, pathingRequest, goals, a_goals, a_actor, a_request, a_buffer, a_other, unk0C, unk2C, T, Adapted, Request, Destination: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -75,6 +75,9 @@ class CombatPathRequestAdapter : public CombatPathRequest<CombatPathingRequestAd
 class CombatPathRequestHover : public CombatPathRequestAdapter<PathingRequestFlyHover>
 {
 public:
+    // Copies the goals out of a short-lived array.
+    CombatPathRequestHover(const BSTArray<BSPathingGoal, BSScrapArrayAllocator>& a_goals);  // compared: 0x8db320
+
     BSTArray<BSPathingGoal, BSTArrayHeapAllocator> goals;  // 08
 };
 static_assert(offsetof(CombatPathRequestHover, goals) == 0x08, "CombatPathRequestHover::goals offset");

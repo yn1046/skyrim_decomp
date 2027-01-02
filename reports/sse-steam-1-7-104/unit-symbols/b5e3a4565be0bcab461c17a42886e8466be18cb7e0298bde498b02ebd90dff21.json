@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Activate@hkbGeneratorTransitionEffect@@QEAAXAEBVhkbContext@@@Z": {
+      "rva": 11651232,
+      "size": 265
+    },
+    "?Update@hkbGeneratorTransitionEffect@@QEAAXAEBVhkbContext@@M@Z": {
+      "rva": 11651504,
+      "size": 253
+    },
+    "?IsNodeActive@hkbContext@@QEBA_NPEBX@Z": {
+      "rva": 11317008,
+      "size": null
+    },
+    "?Functionb29ef0@hkbGeneratorTransitionEffect@@QEBAXAEAM0@Z": {
+      "rva": 11706096,
+      "size": null
+    },
+    "?Functionb1d080@hkbGeneratorTransitionEffect@@QEAAXAEAVhkbBehaviorGraph@@@Z": {
+      "rva": 11653248,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Activate@hkbGeneratorTransitionEffect@@QEAAXAEBVhkbContext@@@Z",
+        "rva": "0xb1c8a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@hkbGeneratorTransitionEffect@@QEAAXAEBVhkbContext@@M@Z",
+        "rva": "0xb1c9b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsNodeActive@hkbContext@@QEBA_NPEBX@Z",
+        "rva": "0xacaf10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb29ef0@hkbGeneratorTransitionEffect@@QEBAXAEAM0@Z",
+        "rva": "0xb29ef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb1d080@hkbGeneratorTransitionEffect@@QEAAXAEAVhkbBehaviorGraph@@@Z",
+        "rva": "0xb1d080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

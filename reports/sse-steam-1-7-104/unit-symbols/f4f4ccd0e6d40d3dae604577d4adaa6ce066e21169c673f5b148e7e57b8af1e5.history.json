@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4f4ccd0e6d40d3dae604577d4adaa6ce066e21169c673f5b148e7e57b8af1e5.json",
+  "versions": [
+    {
+      "sha256": "f4f4ccd0e6d40d3dae604577d4adaa6ce066e21169c673f5b148e7e57b8af1e5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Process@LinkerProcessor@BSScript@@UEAA_NAEBVBSFixedString@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?kNoLoaderErrorFormat_14de9a0@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@III@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "?push_back@?$BSTArray@VBSFixedString@@VBSScrapArrayAllocator@@@@QEAAIAEBVBSFixedString@@@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?ProcessObject_14dece0@BSScript@@YAXPEAVLinkerProcessor@1@AEBVBSFixedString@@_N@Z",
+        "?TypeCheckObjects_14e1430@BSScript@@YAXPEAVLinkerProcessor@1@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSFixedStringCS@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

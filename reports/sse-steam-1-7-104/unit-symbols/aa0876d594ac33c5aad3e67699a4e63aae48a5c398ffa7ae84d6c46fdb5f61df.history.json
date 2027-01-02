@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa0876d594ac33c5aad3e67699a4e63aae48a5c398ffa7ae84d6c46fdb5f61df.json",
+  "versions": [
+    {
+      "sha256": "aa0876d594ac33c5aad3e67699a4e63aae48a5c398ffa7ae84d6c46fdb5f61df",
+      "base": null,
+      "added": [
+        "__real@40490fdb",
+        "__real@c0490fdb",
+        "__real@40c90fdb",
+        "?Function1235850@@YA_NPEAUOwner_1235850@@PEAUSelector_1235850@@PEAUSource_1235850@@PEAX@Z",
+        "?ConvertDirection_1235850@@YAXPEBUVec3_1235850@@PEAU1@@Z",
+        "?g_zeroPoint331c458@@3UVec3_1235850@@B",
+        "fmodf",
+        "?GetFilter_1235850@@YAPEAUFilter_1235850@@XZ",
+        "?GetRotationMatrix_1235850@@YAXPEAUActorMover_1235850@@PEAUMat3_1235850@@@Z",
+        "?CommitSelection_1235850@@YAXPEAXPEBUSource_1235850@@PEBUVec3_1235850@@222@Z"
+      ]
+    }
+  ]
+}

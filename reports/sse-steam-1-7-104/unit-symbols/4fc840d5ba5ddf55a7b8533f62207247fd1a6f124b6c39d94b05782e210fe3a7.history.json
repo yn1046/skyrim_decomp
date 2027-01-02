@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4fc840d5ba5ddf55a7b8533f62207247fd1a6f124b6c39d94b05782e210fe3a7.json",
+  "versions": [
+    {
+      "sha256": "4fc840d5ba5ddf55a7b8533f62207247fd1a6f124b6c39d94b05782e210fe3a7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function86e7a0@@YAXPEAUCombatBehaviorController_86e7a0@@PEAUBGSLoadFormBuffer_86e7a0@@@Z",
+        "?LoadDataEndian@BGSLoadFormBuffer_86e7a0@@QEAAXPEAXII@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap_86e7a0@@YAPEAUScrapHeap_86e7a0@@PEAVMemoryManager@@I@Z",
+        "??_7ThreadScrapMap_86e7a0@@6B@",
+        "?Allocate@ScrapHeap_86e7a0@@QEAAPEAX_K0@Z",
+        "memset",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatBehaviorThread_86e7a0@@QEAA@PEAUCombatBehaviorController_86e7a0@@PEAU0@@Z",
+        "?LoadThread_86e7a0@@YAXPEAUBGSLoadFormBuffer_86e7a0@@PEAUCombatBehaviorThread_86e7a0@@@Z",
+        "?RegisterThreadTree_86e7a0@@YAXAEAVThreadScrapMap_86e7a0@@PEAUCombatBehaviorThread_86e7a0@@@Z",
+        "?LoadVariableSizedValue@BGSLoadFormBuffer_86e7a0@@QEAAIXZ",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?LoadString@BGSLoadFormBuffer_86e7a0@@QEAAXAEAVBSFixedString@@@Z",
+        "?GenerateCRC_86e7a0@@YAXAEAIPEBD@Z",
+        "??0CombatBehaviorResource_86e7a0@@QEAA@PEAUCombatBehaviorController_86e7a0@@AEBVBSFixedString@@@Z",
+        "?LoadGame@CombatBehaviorResource_86e7a0@@QEAAXPEAUBGSLoadFormBuffer_86e7a0@@@Z",
+        "?SetAt@ResourceMap_86e7a0@@QEAA_NPEBVBSFixedString@@PEBQEAUCombatBehaviorResource_86e7a0@@PEAUNoOpPrevValue_86e7a0@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1ThreadScrapMap_86e7a0@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1ThreadMapBase_86e7a0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

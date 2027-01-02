@@ -4,7 +4,9 @@
 // CombatEquipment, CombatEquipment::CombatEquipment, CombatEquipment::items, CombatEquipment::slot: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSTArrayHeapAllocator, BSTArrayHeapAllocator::BSTArrayHeapAllocator, ::~BSTArrayHeapAllocator, ::capacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayHeapAllocator::Allocate, ::Reallocate, ::Deallocate, ::block, ::unk0C, a_count, a_itemSize, a_newCount, a_oldCount, a_from, a_moved: GUESS(low)
-// CombatEquipment::unk1C, unk20, unk24, unk28, kInitialItemCapacity, kMixedCategoryScore, gCombatEquipmentDefaultRange: GUESS(low)
+// CombatEquipment::maxRange, optimalRange, minRange, score: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// kInitialItemCapacity, kMixedCategoryScore, gCombatEquipmentDefaultRange: GUESS(low)
+// CombatEquipment::Clear: GUESS(low); the name the merged CombatInventory_825180.h gives it
 // GetScore, a_slotMask, a_category: GUESS(low)
 // BSTArray, BSTArrayBase, BSTArrayAllocatorFunctor, NiPointer, CombatInventoryItem: from the included headers, labelled there
 // Adapted bodies: the reserving BSTArray constructor, its functor and BSTArray::Items are those of reconstruction/skyrim_shared/actors/Character_3b9a20.h, included unchanged
@@ -34,7 +36,7 @@ public:
 };
 static_assert(sizeof(BSTArrayHeapAllocator) == 0x10, "BSTArrayHeapAllocator size");
 
-extern float gCombatEquipmentDefaultRange;  // starting value of two of the set's values
+extern float gCombatEquipmentDefaultRange;  // optimal and minimum range of an empty set
 
 // A set of inventory items that could be equipped together.
 class CombatEquipment
@@ -45,13 +47,15 @@ public:
 
     CombatEquipment();  // compared: 0x823250
 
+    void Clear();  // compared: 0x8235b0
+
     float GetScore(std::uint32_t a_slotMask, CombatInventoryItem::CATEGORY a_category) const;  // compared: 0x823650
 
-    BSTArray<NiPointer<CombatInventoryItem>, BSTArrayHeapAllocator> items;  // 00
-    std::uint32_t                                                   slot;   // 18
-    float                                                           unk1C;  // 1C
-    float                                                           unk20;  // 20
-    float                                                           unk24;  // 24
-    float                                                           unk28;  // 28
+    BSTArray<NiPointer<CombatInventoryItem>, BSTArrayHeapAllocator> items;         // 00
+    std::uint32_t                                                   slot;          // 18
+    float                                                           maxRange;      // 1C
+    float                                                           optimalRange;  // 20
+    float                                                           minRange;      // 24
+    float                                                           score;         // 28
 };
 static_assert(sizeof(CombatEquipment) == 0x30, "CombatEquipment size");

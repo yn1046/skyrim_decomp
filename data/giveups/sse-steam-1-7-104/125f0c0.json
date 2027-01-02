@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x125f0c0",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "one first draft after the merged 0x125f4b0"
+      ],
+      "still_differs": "two containers are called out of line in the original and not modelled here",
+      "suspected_cause": "types of 0x1265350 and 0x12652d0",
+      "best_similarity": 58.72,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

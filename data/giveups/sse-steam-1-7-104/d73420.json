@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd73420",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried a copied token range, width parsing, an integer switch formatter and separate handling of the separator and base."
+      ],
+      "still_differs": "The size agrees for one form, but dispatch uses a saved table address and the custom formatter gets a different temporary.",
+      "suspected_cause": "An outer token variable and an inline factory context may change what spans the token loop.",
+      "best_similarity": 13.76,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

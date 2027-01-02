@@ -1,6 +1,14 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; the Fallout 4 sibling decompilation).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Code origin: original reconstruction from the pinned image listing, except BSTArray::Clear; names as labelled below
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141030000_a_o2.cpp:981 (BSTArray::Clear, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14160a5b0.cpp:56 resembles BSTArray::Clear (nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140790000_b_f5_mbsscraparray-bstarray-nipoint3copy-nipoint3.cpp:196 resembles BSTArray::BSTArray (nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141600000_b_f4.cpp:86 resembles BSTArray::~BSTArray (nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b70000_0_f5_mbsfixedstring-bsscraparray-bstarray.cpp:267 resembles BSTArray::Items (nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140e50000_8_f4.cpp:288 resembles BSTArray::DestroyItems (nothing was adapted from it; CC0-1.0)
+// Adapted bodies: BSTArray::Clear
+// BSTArray::Clear: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Character, BSTArrayBase::IAllocatorFunctor, BSTArrayAllocatorFunctor, BSScrapArrayAllocator: EXE_RTTI
 // BSTArrayBase, BSTArrayBase::BSTArrayBase, ::~BSTArrayBase, BSTArray, BSScrapArray, BSFixedString, ScrapHeap: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayBase::InitialReserve, BSScrapArrayAllocator::Deallocate: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -13,6 +21,7 @@
 
 class ScrapHeap;
 
+// A reference to a shared text of the engine.
 class BSFixedString
 {
 public:
@@ -22,9 +31,11 @@ public:
     const char* text;
 };
 
+// The element count of an engine array, with the growing code that all arrays share.
 class BSTArrayBase
 {
 public:
+    // Lets the shared code manage the memory of any array.
     class IAllocatorFunctor
     {
     public:
@@ -43,6 +54,7 @@ public:
     std::uint32_t used;
 };
 
+// The memory block of an array on the scrap heap.
 class BSScrapArrayAllocator
 {
 public:
@@ -61,6 +73,7 @@ public:
 };
 static_assert(0x18 == sizeof(BSScrapArrayAllocator), "scrap allocator size");
 
+// Hands the requests of the shared code on to the allocator of one array.
 template <class Allocator>
 class BSTArrayAllocatorFunctor : public BSTArrayBase::IAllocatorFunctor
 {
@@ -80,16 +93,19 @@ public:
     Allocator* owner;
 };
 
+// An engine array: the block of its allocator, then the element count.
 template <class T, class Allocator>
 class BSTArray : public Allocator, public BSTArrayBase
 {
 public:
+    // Starts an empty array with room for a_count items.
     explicit BSTArray(std::uint32_t a_count)
     {
         BSTArrayAllocatorFunctor<Allocator> functor(this);
         InitialReserve(functor, a_count, sizeof(T));
     }
 
+    // Destroys the items and frees the block.
     ~BSTArray()
     {
         T* const items = Items();
@@ -100,6 +116,17 @@ public:
         }
     }
 
+    // Destroys the items and empties the array, but keeps its block for new items.
+    void Clear()
+    {
+        T* const items = Items();
+        if (items) {
+            DestroyItems(items, used);
+            used = 0;
+        }
+    }
+
+    // The first item, or null without a block.
     T* Items() const { return static_cast<T*>(Allocator::block); }
 
     // Runs the destructor of a_count items from a_first on.
@@ -130,6 +157,7 @@ public:
     std::uint32_t nameCount;
 };
 
+// The member functions of a character that this unit needs.
 class Character
 {
 public:

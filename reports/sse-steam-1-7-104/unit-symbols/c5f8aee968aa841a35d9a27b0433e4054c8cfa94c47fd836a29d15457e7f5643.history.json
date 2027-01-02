@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c5f8aee968aa841a35d9a27b0433e4054c8cfa94c47fd836a29d15457e7f5643.json",
+  "versions": [
+    {
+      "sha256": "c5f8aee968aa841a35d9a27b0433e4054c8cfa94c47fd836a29d15457e7f5643",
+      "base": null,
+      "added": [
+        "__real@3c07265c",
+        "__real@3f490fdb",
+        "__real@3c6a161e",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckAvoid@AvoidBoxChecker_12110c0@@QEAA_NAEBUAvoidQuery_12110c0@@AEAUAvoidResult_12110c0@@@Z",
+        "?GetPathingCell@PathingLocation_12110c0@@QEBAAEBQEAUPathingCell_12110c0@@XZ",
+        "?SetHalfExtents@hkpBoxShape_12110c0@@QEAAXAEBUhkVector4_12110c0@@@Z",
+        "?SetEulerAnglesZXY@NiMatrix3_12110c0@@QEAAXMMM@Z",
+        "?SetTransform@PhantomWrapper_12110c0@@QEAAXPEBUhkTransform_12110c0@@@Z",
+        "?GetCollidableRW@PhantomWrapper_12110c0@@QEAAPEAUhkpCollidable_12110c0@@XZ",
+        "?UpdateCollisionFilter@PhantomWrapper_12110c0@@QEAAXXZ",
+        "??_7hkpAllCdBodyPairTempCollector_12110c0@@6B@",
+        "?LockForRead@bhkWorld_12110c0@@QEAAXXZ",
+        "?getPenetrations@hkpWorld_12110c0@@QEAAXPEBUhkpCollidable_12110c0@@AEBUhkpCollisionInput_12110c0@@AEAVhkpCdBodyPairCollector_12110c0@@@Z",
+        "?UnlockForRead@bhkWorld_12110c0@@QEAAXXZ",
+        "?GetSubShapeMaterial@@YAIPEBUShapeUserData_12110c0@@I@Z",
+        "?IsIgnoredMaterial@@YA_NI@Z",
+        "?g_pathing31ec8d8@@3PEAUPathingService_12110c0@@EA",
+        "?g_tempAllocator20bce00@@3UTempAllocator_12110c0@@A",
+        "??1hkpAllCdBodyPairTempCollector_12110c0@@UEAA@XZ",
+        "??1WorldLock_12110c0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

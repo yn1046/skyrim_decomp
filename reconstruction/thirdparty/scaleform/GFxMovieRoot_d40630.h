@@ -2,10 +2,13 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original, from the pinned image listing; the class name from the CrashLogger PDB.
 // GFxMovieRoot: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN
-// GFxMovieRootBase00, GFxMovieRootBase10, unk08, Slot00: GUESS(low) STANDIN; partial views, the base offsets and destructor slots are observed
+// GFxMovieRootBase00, unk08: GUESS(low) STANDIN; a partial view, the base offsets and destructor slots are observed
+// GFxStateBag: from GFxStateBag_d48ba0.h, labelled there
 #pragma once
 
 #include <cstdint>
+
+#include "GFxStateBag_d48ba0.h"
 
 // The primary base.
 class GFxMovieRootBase00
@@ -16,15 +19,8 @@ public:
 };
 static_assert(sizeof(GFxMovieRootBase00) == 0x10, "GFxMovieRootBase00 size");
 
-// The base at offset 0x10.
-class GFxMovieRootBase10
-{
-public:
-    virtual void Slot00();  // 00
-    virtual ~GFxMovieRootBase10();  // 01
-};
-
-class GFxMovieRoot : public GFxMovieRootBase00, public GFxMovieRootBase10
+// The movie that characters belong to, with its states at offset 0x10; partial view.
+class GFxMovieRoot : public GFxMovieRootBase00, public GFxStateBag
 {
 public:
     GFxMovieRoot();

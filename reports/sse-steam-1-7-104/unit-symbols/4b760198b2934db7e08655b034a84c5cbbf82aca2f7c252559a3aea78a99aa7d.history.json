@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4b760198b2934db7e08655b034a84c5cbbf82aca2f7c252559a3aea78a99aa7d.json",
+  "versions": [
+    {
+      "sha256": "4b760198b2934db7e08655b034a84c5cbbf82aca2f7c252559a3aea78a99aa7d",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "??0Derived1286db0@@QEAA@PEBDAEBUPluginInfo1286db0@@AEBUPluginSpan1286db0@@@Z",
+        "??0Base1286db0@@QEAA@AEBUPluginInfo1286db0@@@Z",
+        "?Set@BSString1286db0@@QEAA_NPEBDI@Z",
+        "?_Reallocate_exactly@?$vector@VBase1286db0@@V?$allocator@VBase1286db0@@@std@@@std@@AEAAX_K@Z",
+        "??0Base1286db0@@QEAA@AEBUPluginEntry1286db0@@@Z",
+        "??0Base1286db0@@QEAA@$$QEAV0@@Z",
+        "??$_Emplace_reallocate@VBase1286db0@@@?$vector@VBase1286db0@@V?$allocator@VBase1286db0@@@std@@@std@@QEAAPEAVBase1286db0@@QEAV2@$$QEAV2@@Z",
+        "??1SubObj130_1286db0@@QEAA@XZ",
+        "??1SubObj110_1286db0@@QEAA@XZ",
+        "??1SubObjF8_1286db0@@QEAA@XZ",
+        "??1BSString1286db0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?_Xlength@?$vector@VBase1286db0@@V?$allocator@VBase1286db0@@@std@@@std@@CAXXZ",
+        "??1Base1286db0@@QEAA@XZ",
+        "??1?$vector@VBase1286db0@@V?$allocator@VBase1286db0@@@std@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

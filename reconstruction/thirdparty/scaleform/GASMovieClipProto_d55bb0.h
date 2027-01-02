@@ -4,6 +4,7 @@
 // GASMovieClipProto::gotoAndPlay, GASMovieClipProto::gotoAndStop, GASMovieClipProto::duplicateMovieClip, GASMovieClipProto::swapDepths, GASMovieClipProto::getInstanceAtDepth, GASMovieClipProto::beginFill, GASMovieClipProto::moveTo, GASMovieClipProto::lineTo, GASMovieClipProto::curveTo: OBSERVED; the names of native functions in the tables of the image
 // Text_1a2b280, GASMovieClipProto::kNoFrame, GASMovieClipProto::kFirstVersionWithResult, GASMovieClipProto::kOpaque, GASMovieClipProto::kHighestAlpha, GASMovieClipProto::kTwipsPerPixel, GASMovieClipProto::Smaller, GASMovieClipProto::Larger, GASMovieClipProto::GetTargetCharacter: GUESS(low)
 // GASMovieClipProto: GUESS(low) STANDIN
+// GASMovieClipProto::globalToLocal: GUESS(low); the script function of this name does what the body does
 // Adapted bodies: none.
 #pragma once
 
@@ -24,6 +25,7 @@ public:
     static void moveTo(const GASFnCall& a_call);
     static void lineTo(const GASFnCall& a_call);
     static void curveTo(const GASFnCall& a_call);
+    static void globalToLocal(const GASFnCall& a_call);  // compared: 0xd57620
 
     static constexpr std::uint32_t kNoFrame = 0xFFFFFFFF;
     static constexpr std::uint32_t kFirstVersionWithResult = 6;

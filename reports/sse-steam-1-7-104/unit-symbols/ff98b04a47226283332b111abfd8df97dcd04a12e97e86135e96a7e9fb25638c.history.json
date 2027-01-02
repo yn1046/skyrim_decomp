@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ff98b04a47226283332b111abfd8df97dcd04a12e97e86135e96a7e9fb25638c.json",
+  "versions": [
+    {
+      "sha256": "ff98b04a47226283332b111abfd8df97dcd04a12e97e86135e96a7e9fb25638c",
+      "base": null,
+      "added": [
+        "__real@41a00000",
+        "__ImageBase",
+        "?GetMember@StageCtorInterfacedb0a70@@QEAA_NPEAUStringContextdb0a70@@AEBUStringRefdb0a70@@PEAUValuedb0a70@@@Z",
+        "?ResolveLowercase@StringNodedb0a70@@QEAAXXZ",
+        "?DropRefs@Valuedb0a70@@QEAAXXZ",
+        "?g_scaleModeKey@@3QBDB",
+        "?CreateStringNode@StringManagerdb0a70@@QEAAPEAUStringNodedb0a70@@PEBD_KI@Z",
+        "?ReleaseNode@StringNodedb0a70@@QEAAXXZ",
+        "?g_scaleMode1@@3QBDB",
+        "?g_scaleMode3@@3QBDB",
+        "?g_scaleMode2@@3QBDB",
+        "?g_scaleMode0@@3QBDB",
+        "?g_alignKey@@3QBDB",
+        "?g_align1@@3QBDB",
+        "?g_align2@@3QBDB",
+        "?g_align3@@3QBDB",
+        "?g_align4@@3QBDB",
+        "?g_align5@@3QBDB",
+        "?g_align6@@3QBDB",
+        "?g_align7@@3QBDB",
+        "?g_align8@@3QBDB",
+        "?g_emptyText@@3QBDB",
+        "?GetMemberBase@StageCtorInterfacedb0a70@@QEAA_NPEAUStringContextdb0a70@@AEBUStringRefdb0a70@@PEAUValuedb0a70@@@Z"
+      ]
+    }
+  ]
+}

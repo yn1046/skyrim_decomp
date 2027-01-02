@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "homelab-wine": {
+      "mac-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -28,13 +28,14 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "06845be3af9b80c867156c21fb20417bca0a5d3499c51e87143dd60bb569b234",
+        "object_sha256": "0073f0b184c88871f0ce2acda6b0061a7da8b4f7dd0e82d160a4efc636c05330",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
           "reconstruction/bscore/BSFixedString.h",
           "reconstruction/bscore/BSStorage.h",
           "reconstruction/bscore/ByteOrder.h",
+          "reconstruction/bscore/ForEachResult.h",
           "reconstruction/bscore/MemoryManager.h",
           "reconstruction/bsscript/BSTHashMap_14b0e40.h",
           "reconstruction/bsscript/ErrorLogger_149a140.h",
@@ -49,18 +50,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "bded959bfbf72cf907492496095462ca4947056c",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "homelab-wine",
+      "host_id": "mac-wine",
       "loader": "wine",
-      "machine": "homelab-podman",
-      "os": "linux"
+      "machine": "maintainer-mac",
+      "os": "macos"
     },
-    "head_sha": "3755b09df9667213d3499852d701e2bf11914fcb",
+    "head_sha": "87aa7e36456fa229c5cce6103fbc887b8cd51f2e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -73,10 +74,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53223770618,
+    "run_id": 53323267799,
     "rva": "0x14c1160",
     "schema": 2,
-    "source_sha256": "c5be4dc573bb4ae1c855308b14bb91414bc29ac6501bde2640c11f7768c73d45",
+    "source_sha256": "5c213a74a3d1db9d10b203adb9f1dba5148fedde0da383ffdcd78c7c9264c6a0",
     "status": "pass",
     "symbols": [
       "?SaveStacks@VirtualMachine_14c1160@Internal@BSScript@@QEAA_NAEAVBSStorage@@@Z"
@@ -105,14 +106,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "homelab-wine",
-      "compiled_on": "homelab-wine",
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
-          "code_section_sha256": "5c54b9f0607b2bcd520c4bb62e1c1c0f2aae6943b4fe268e1d78d2eeb706eac3",
+          "code_section_sha256": "c5505a61c5b6bb5ea2531678b7a73d309cee846a12595fd93fd83456dbb0f568",
           "code_sections": 1,
-          "object_sha256": "06845be3af9b80c867156c21fb20417bca0a5d3499c51e87143dd60bb569b234"
+          "object_sha256": "0073f0b184c88871f0ce2acda6b0061a7da8b4f7dd0e82d160a4efc636c05330"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -177,9 +178,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsscript/VirtualMachine_14c1160.cpp",
-          "source_revision": "c5be4dc573bb4ae1c855308b14bb91414bc29ac6501bde2640c11f7768c73d45"
+          "source_revision": "5c213a74a3d1db9d10b203adb9f1dba5148fedde0da383ffdcd78c7c9264c6a0"
         },
-        "symbol_map_sha256": "c000e601b26c036c5d51c28678f6939e2ef25a2e849b04da8141d195a08e1818",
+        "symbol_map_sha256": "1e35cb54f7599da897e722685377da0897b62b83968b8981f9d73fd164e3e6cd",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -190,13 +191,14 @@
   ],
   "source": {
     "compiled": "reconstruction/bsscript/VirtualMachine_14c1160.cpp",
-    "digest": "c5be4dc573bb4ae1c855308b14bb91414bc29ac6501bde2640c11f7768c73d45",
+    "digest": "5c213a74a3d1db9d10b203adb9f1dba5148fedde0da383ffdcd78c7c9264c6a0",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",
       "reconstruction/bscore/BSFixedString.h",
       "reconstruction/bscore/BSStorage.h",
       "reconstruction/bscore/ByteOrder.h",
+      "reconstruction/bscore/ForEachResult.h",
       "reconstruction/bscore/MemoryManager.h",
       "reconstruction/bsscript/BSTHashMap_14b0e40.h",
       "reconstruction/bsscript/ErrorLogger_149a140.h",
@@ -210,8 +212,8 @@
   },
   "submitter": "bastard07",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/c000e601b26c036c5d51c28678f6939e2ef25a2e849b04da8141d195a08e1818.json",
-    "sha256": "c000e601b26c036c5d51c28678f6939e2ef25a2e849b04da8141d195a08e1818"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/1e35cb54f7599da897e722685377da0897b62b83968b8981f9d73fd164e3e6cd.json",
+    "sha256": "1e35cb54f7599da897e722685377da0897b62b83968b8981f9d73fd164e3e6cd"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

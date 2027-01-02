@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3bae9910eee57b5fa2718f6df347a783bd7b329b73c295f8146535c5a418e594.json",
+  "versions": [
+    {
+      "sha256": "3bae9910eee57b5fa2718f6df347a783bd7b329b73c295f8146535c5a418e594",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@3f800000",
+        "?Function12365f0@@YA_NPEBUSelector_12365f0@@AEAUMovementData_12365f0@@@Z",
+        "?g_selectAlways_12365f0@@3_NA",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?GetVelocity@MovementState_12365f0@@QEBAXAEAUPoint_12365f0@@_N@Z",
+        "?AngleBetween_12365f0@@YAMAEBUPoint_12365f0@@0@Z",
+        "?GetTransform@MovementState_12365f0@@QEBAXAEAUTransform_12365f0@@@Z",
+        "__xmm@80000000800000008000000080000000",
+        "?DirectionFromAngles_12365f0@@YAXAEBUPoint_12365f0@@AEAU1@@Z",
+        "?g_zeroPoint_12365f0@@3UPoint_12365f0@@B",
+        "?MatrixFromAngles_12365f0@@YAXMMMPEAUMatrix_12365f0@@@Z",
+        "??DMatrix_12365f0@@QEBA?AU0@AEBU0@@Z",
+        "?ToEulerAngles@Matrix_12365f0@@QEBA_NAEAM00@Z"
+      ]
+    }
+  ]
+}
