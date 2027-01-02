@@ -34,7 +34,8 @@
 // stealWarningTimer, numberofPickpocketWarnings, pickPocketWarningTimer, ironsightsDOFInstance, vatsDOFInstance, dynamicDOFInstance, dynamicDOFFocusTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // dynamicDOFFocused, dynamicDOFLastAngle, dynamicDOFLastPosition, currentPrisonFaction, jailSentence, vampireFeedDetection, mapMarkerIterator: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // DestroyMouseSprings, bhkMouseSpringAction: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CreateMouseSpring, apObject, aeGrabType, afHoldDistance: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); src/f4global/f4g_140eaea50.cpp:1310, with other parameters after these; a_flag: GUESS(low)
+// CreateMouseSpring, apObject, aeGrabType, afHoldDistance: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); src/f4global/f4g_140eaea50.cpp:1310, with other parameters after these
+// PlayerCharacter::CreateMouseSpring::a_flag: GUESS(low)
 // forceActivateRef, playerActionObjects, mostRecentAction, actorDoingPlayerCommand, grabbedObject, grabObjectWeight, grabDistance: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // sleepSeconds, largeBiped, firstPerson3D, eyeHeight, greetTimer, encumberedTimer, powerAttackTimer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hoursToSleep, amountStolenSold, valueStolen, lastRiddenMount, lightTarget, sortActorDistanceTimer, sitHeadingDelta: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

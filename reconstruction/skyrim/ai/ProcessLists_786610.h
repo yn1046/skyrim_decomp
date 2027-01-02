@@ -14,7 +14,8 @@
 // TESForm: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the size is declared
 // TESForm::unk08: GUESS(low)
 // TESObjectREFR, ObjectRefHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the bases and the place are declared
-// OBJ_REFR, TESBoundObject, data, objectReference, angle, location: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); TESObjectREFR::unk30: GUESS(low)
+// OBJ_REFR, TESBoundObject, data, objectReference, angle, location: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::unk30: GUESS(low)
 // NiPoint3: from gamebryo/nimain/NiPoint3_f23b90.h, labelled there
 // Actor::Function69fc00, a_magnitude, a_aggressor: GUESS(low); as in the merged skyrim_shared/actors/Actor_689370.h
 // Actor, ActorHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the bases are declared

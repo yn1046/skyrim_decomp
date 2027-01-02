@@ -7,7 +7,8 @@
 // Sibling source: fo4-private@1b765c70 src/Shared/Regions/TESRegionDataList.cpp:200
 // BSSimpleList: STANDIN SIBLING(fo4-private@1b765c70, author-permission)
 // m_item, m_pkNext, RemoveAll: SIBLING(fo4-private@1b765c70, author-permission)
-// AddHead: SIBLING(fo4-private@1b765c70, author-permission); operator new and the constructor as in the merged skyrim/controls/TESDataHandler_1be500.h; added: GUESS(low)
+// AddHead: SIBLING(fo4-private@1b765c70, author-permission); operator new and the constructor as in the merged skyrim/controls/TESDataHandler_1be500.h
+// added: GUESS(low)
 // MemoryManager: from bscore/MemoryManager.h, labelled there
 // IsEmpty, IsInList, Next, RemoveHead, Remove, a_item, a_delete, a_data, node, previous, second: GUESS(low); our own names, no sibling body was opened for them
 // TESRegionData, TESRegionData::GetType: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); reduced to the slots up to the one the lists call

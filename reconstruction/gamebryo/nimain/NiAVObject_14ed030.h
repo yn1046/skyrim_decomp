@@ -27,7 +27,8 @@
 // LinkMaterial, OnLoadTextureSet, InitializeShader: CRASHLOGGER_PDB(59818@2026.10.24)
 // SetAppCulled, kHidden, a_cull, a_material: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ValidateGeometryFlags, a_makeOwn, a_arg1: GUESS(low); the first as in the merged bsshader/BSLightingShaderProperty_1519430.h
-// NiSourceTexture, ForEachVisitor, Accept, ForEachTexture, a_texture: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); Slot<number>: GUESS(low), virtual functions that the units do not call
+// NiSourceTexture, ForEachVisitor, Accept, ForEachTexture, a_texture: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Slot25, Slot26, Slot27, Slot28, Slot29, Slot2A, Slot2B, Slot2C, Slot2D, Slot2E, Slot2F, Slot30, Slot31, Slot32: GUESS(low); virtual functions that the units do not call
 // SetEmissiveColor, SetEmittanceColor, HasFlag, ShareEmittanceColorVisitor, sharedColor, Visitor, a_visitor, a_geometry, a_property, a_color, visitResult, geometry, node, childCount, property, ShaderPropertyOf, IsLightingProperty, IsEffectProperty, ChildAt, a_index: GUESS(low)
 #pragma once
 
