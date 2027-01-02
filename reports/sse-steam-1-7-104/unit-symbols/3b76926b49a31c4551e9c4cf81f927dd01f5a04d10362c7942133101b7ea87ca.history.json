@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3b76926b49a31c4551e9c4cf81f927dd01f5a04d10362c7942133101b7ea87ca.json",
+  "versions": [
+    {
+      "sha256": "3b76926b49a31c4551e9c4cf81f927dd01f5a04d10362c7942133101b7ea87ca",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?SampleIndividualTransformTracks@hkaSplineCompressedAnimation@@UEBAXMPEBGIPEAUhkQsTransform@@@Z",
+        "?Functionc52bd0@@YAPEAXPEADPEBIII@Z",
+        "?Functionc4d780@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEAEAUhkVector4@@@Z",
+        "?SampleRotation@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEPEAX@Z",
+        "?Functionc4d800@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEAEAUhkVector4@@@Z"
+      ]
+    }
+  ]
+}

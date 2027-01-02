@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d36db0622fcf4c117664df6093f43fb1db163b878b154890e582c3e898a44068.json",
+  "versions": [
+    {
+      "sha256": "d36db0622fcf4c117664df6093f43fb1db163b878b154890e582c3e898a44068",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0CombatPathRequestHover@@QEAA@AEBV?$BSTArray@UBSPathingGoal@@VBSScrapArrayAllocator@@@@@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??0BSPathingLocation@@QEAA@AEBV0@@Z",
+        "??1?$CombatPathRequestAdapter@VPathingRequestFlyHover@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

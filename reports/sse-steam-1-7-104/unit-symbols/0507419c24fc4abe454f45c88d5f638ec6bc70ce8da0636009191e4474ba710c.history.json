@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0507419c24fc4abe454f45c88d5f638ec6bc70ce8da0636009191e4474ba710c.json",
+  "versions": [
+    {
+      "sha256": "0507419c24fc4abe454f45c88d5f638ec6bc70ce8da0636009191e4474ba710c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1?$hkArray@UhkGeometry@@@@QEAA@XZ",
+        "??1hkGeometry@@QEAA@XZ",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A"
+      ]
+    }
+  ]
+}

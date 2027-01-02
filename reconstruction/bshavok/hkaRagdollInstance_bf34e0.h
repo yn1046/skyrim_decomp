@@ -19,6 +19,9 @@ struct hkaSkeleton : public hkReferencedObject
     // Its name, and whether its translation stays the same in animations.
     struct Bone
     {
+        // Gives the block of a bone back to the calling thread's memory router, like the operators of hkArray and hkPointerMap.
+        static void operator delete(void* a_ptr, std::size_t a_size) { hkMemoryRouter::FreeBlock(a_ptr, a_size); }
+
         hkStringPtr name;             // 00
         hkBool      lockTranslation;  // 08
     };
