@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdfb230",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used shared font search diagnostics, copied the plain face with retained resources and tried several cache key lifetimes."
+      ],
+      "still_differs": "The style search and fallbacks agree. Both cache insertions take the address of a key in a different temporary slot.",
+      "suspected_cause": "The key may be a short lived wrapper made after allocation and reused when inserting a font from an existing resource.",
+      "best_similarity": 98.4,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

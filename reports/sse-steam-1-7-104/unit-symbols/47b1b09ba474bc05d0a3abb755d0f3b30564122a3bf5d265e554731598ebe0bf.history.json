@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/47b1b09ba474bc05d0a3abb755d0f3b30564122a3bf5d265e554731598ebe0bf.json",
+  "versions": [
+    {
+      "sha256": "47b1b09ba474bc05d0a3abb755d0f3b30564122a3bf5d265e554731598ebe0bf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PreSave@BSScript@@YAXAEBVStackFrame@1@AEAVIVMSaveLoadInterface@1@AEBVIVirtualMachine@1@@Z",
+        "?AddToStringTable@WritableStringTable@BSScript@@QEAAXAEBVBSFixedString@@@Z",
+        "??0UnlinkedFunction@BSScript@@QEAA@XZ",
+        "?BuildUnlinkedFunction@BSScript@@YA_NAEBV?$BSTSmartPointer@VIFunction@BSScript@@@@AEBV?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@AEBVIVirtualMachine@1@AEAVUnlinkedFunction@1@@Z",
+        "?CollectStrings@UnlinkedFunction@BSScript@@QEBAXAEAVWritableStringTable@2@@Z",
+        "?PreSave@Variable@BSScript@@QEBAXAEAVIVMSaveLoadInterface@2@@Z",
+        "??1InstructionStream@UnlinkedFunction@BSScript@@QEAA@XZ",
+        "??1StringArray@UnlinkedFunction@BSScript@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1UnlinkedFunction@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

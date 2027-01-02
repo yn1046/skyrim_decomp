@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd42f50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Built two ancestor arrays on the movie heap and compared their roots and first differing depths, with separate and shared path lengths."
+      ],
+      "still_differs": "The path lengths and capacities are loaded repeatedly while climbing the tree. The duplicate check and final insertion have similar structure.",
+      "suspected_cause": "The arrays may use separate storage and size policies which keep the capacities available across append operations.",
+      "best_similarity": 23.07,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

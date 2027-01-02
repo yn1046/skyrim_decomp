@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdef120",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried inverse matrices, a saved left product, two clip depths and a ray-plane intersection with the Scaleform GS recipe."
+      ],
+      "still_differs": "At 515/1098 the matrix setup aligns but the projection uses different live floats and the final transformation spills differently.",
+      "suspected_cause": "The source likely shares more of the point transformations while keeping both endpoints live.",
+      "best_similarity": 46.9,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

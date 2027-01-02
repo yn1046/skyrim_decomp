@@ -13,6 +13,6 @@ hkpExtendedMeshShape::ShapesSubpart& hkpExtendedMeshShape::ShapesSubpart::operat
     Subpart::operator=(a_rhs);
     childShapes.assign(a_rhs.childShapes);
     rotation = a_rhs.rotation;
-    translation = a_rhs.translation;
+    translation.m_quad = a_rhs.translation.m_quad;
     return *this;
 }

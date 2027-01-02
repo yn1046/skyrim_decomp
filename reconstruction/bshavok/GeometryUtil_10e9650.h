@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00960000_od.cpp:11674 resembles hkGeometry::operator new (operatornew in the origin check) (found by a similarity scan after drafting; that file was not opened for the scan or for the placement form; nothing was adapted from it here; CC0-1.0)
 // SPDX-License-Identifier: CC0-1.0
-// Triangle, a, b, c, material, a_size, a_place, AppendTrianglesTo, AppendVerticesTo, hkGeometry, vertices, triangles, GeometryUtil, Append: GUESS(low); offsets and sizes are from the listing
+// Triangle, a, b, c, material, a_size, a_place, AppendTrianglesTo, AppendVerticesTo, hkGeometry, ~hkGeometry, hkGeometry::operator delete, a_ptr, vertices, triangles, GeometryUtil, Append: GUESS(low); offsets and sizes are from the listing
 #pragma once
 
 #include <cstddef>
@@ -10,6 +10,7 @@
 
 #include "hkReferencedObject_af3a50.h"
 
+// Three corners, as numbers in the list of points, and the material of the surface.
 struct Triangle
 {
     std::int32_t a;         // 00
@@ -19,18 +20,25 @@ struct Triangle
 };
 void AppendTrianglesTo(hkArray<Triangle>& a_array, hkMemoryAllocator& a_allocator, const Triangle* a_items, std::int32_t a_numItems);  // callee at 0x10ebdd0
 void AppendVerticesTo(hkArray<hkVector4>& a_array, hkMemoryAllocator& a_allocator, const hkVector4* a_items, std::int32_t a_numItems);     // callee at 0x10ebf20
+// Triangles over a list of points.
 struct hkGeometry
 {
+    ~hkGeometry();  // callee at 0xaaa250, releases the triangles and then the vertices
+
     // Allocate the two arrays' owner from the calling thread's heap.
     static void* operator new(std::size_t a_size)
     {
         return hkMemoryRouter::AllocateBlock(a_size);
     }
+    // Builds a geometry in memory that is already there.
     static void* operator new(std::size_t, void* a_place) { return a_place; }
+    // Gives the block back to the heap that operator new took it from.
+    static void operator delete(void* a_ptr, std::size_t a_size) { hkMemoryRouter::FreeBlock(a_ptr, a_size); }
 
     hkArray<hkVector4> vertices;   // 00
     hkArray<Triangle> triangles;  // 10
 };
+// Operations on whole geometries.
 struct GeometryUtil
 {
     static void Append(void* a_unused, hkGeometry& a_target, const hkGeometry& a_source);

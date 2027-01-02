@@ -14,6 +14,10 @@
 // TESObjectREFR::SetRotationZ: GUESS(medium); the method name on TESObjectREFR_2f0e20 in skyrim_shared/refs/TESObjectREFR_2f0e20.h
 // RagdollSystemUtils, HasRagdollFunctor, bSuccess, MovementUtils::ComputeRotationFromEulerAngles: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); also the names in the merged units skyrim_shared/actors/HasRagdollFunctor_555f30.h and skyrim_shared/actors/Actor_67da60.h
 // VisitGraphs6b7c40: GUESS(low); after VisitGraphs in gamebryo/nianimation/IAnimationGraphManagerHolder_6b7b30.h
+// VisitActiveGraph, Visitor, a_visitor, OnAnimationGraphsRemoved, a_newManager, a_oldManager: GUESS(low)
+// Actor::PostChangeAnimationManager: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectREFR::PostChangeAnimationManager: GUESS(low); the override of the same slot that the one of Actor calls first
+// BSTEventSource, BSTEventSink, BSEventNotifyControl: from leaves/BSTEventSource.h, labelled there
 // GetRagdollTransform, GetActiveRagdollTransform, g_identityTransform20cefc0, delta, GetProcessLevel, IsNoSim, kAnimAngleMod, kNoSimBit, kNoProcess, kHighLevel, GraphArray: GUESS(low)
 // a_delta, a_angles, a_angle, a_holder, a_functor, a_matrix, a_scale, Unk* and unk*: GUESS(low)
 // TESForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); this class and the types declared with it are labelled in the included skyrim_shared/forms/TESForm.h
@@ -28,12 +32,12 @@
 #include "bscore/BSIntrusiveRefCounted.h"
 #include "bscore/BSSpinLockGuard_199fa0.h"
 #include "bscore/BSTArray_301750.h"
-#include "bscore/BSTEventSink.h"
 #include "bscore/BSTSmartPointer_739a40.h"
 #include "bshavok/BSIRagdollDriver.h"
 #include "gamebryo/nianimation/IAnimationGraphManagerHolder_6b6920.h"
 #include "gamebryo/nimain/NiPoint3_2dfa60.h"
 #include "gamebryo/nimain/NiTransform_3508d0.h"
+#include "leaves/BSTEventSource.h"
 #include "skyrim_shared/actors/ActorState_785fe0.h"
 #include "skyrim_shared/refs/BSPointerHandle_2e7400.h"
 #include "../forms/TESForm.h"
@@ -121,6 +125,7 @@ public:
     void SetAnimationAngleMod(const NiPoint3& a_angles);  // callee at 0x7024f0
     void SetAnimationAngleModZ(float a_angle);            // callee at 0x702430
     void SetAnimationAngleModX(float a_angle);            // callee at 0x702470
+    void OnAnimationGraphsRemoved();                      // callee at 0x721a90; guess: named after when Actor calls it; it forgets the animation data of the process
 
     std::uint64_t unk000[38];    // 000
     std::uint32_t unk130;        // 130
@@ -129,8 +134,12 @@ public:
 };
 static_assert(offsetof(ActorProcess, processLevel) == 0x137, "ActorProcess::processLevel offset");
 
-// Partial base list as in BShkbAnimationGraph_bd9970.h, omitting the two event sources after the reference count.
-class BShkbAnimationGraph : public BSIRagdollDriver, public BSIntrusiveRefCounted
+// The animations of one character, and where others listen for its movement and its events. Base list as in BShkbAnimationGraph_bd9970.h.
+class BShkbAnimationGraph :
+    public BSIRagdollDriver,                       // 000
+    public BSIntrusiveRefCounted,                  // 008
+    public BSTEventSource<BSTransformDeltaEvent>,  // 010
+    public BSTEventSource<BSAnimationGraphEvent>   // 068
 {
 public:
     ~BShkbAnimationGraph() override;  // 00
@@ -138,6 +147,7 @@ public:
     bool GetRagdollTransform(NiTransform& a_out) const;  // callee at 0xbd3000; guess: where the ragdoll stands
 };
 static_assert(offsetof(BShkbAnimationGraph, _refCount) == 0x08, "BShkbAnimationGraph reference count offset");
+static_assert(sizeof(BShkbAnimationGraph) == 0xC0, "BShkbAnimationGraph size up to the event sources");
 
 // The animation graphs of one object, of which one is active. Partial view.
 class BSAnimationGraphManager :
@@ -161,6 +171,17 @@ public:
             } else {
                 a_out = g_identityTransform20cefc0;
             }
+        }
+    }
+
+    // Shows the active graph to a visitor.
+    template <class Visitor>
+    void VisitActiveGraph(Visitor& a_visitor)
+    {
+        AutoMemContext  context(IAnimationGraphManagerHolder::kMemoryContext3A);
+        BSSpinLockGuard lock(updateLock);
+        if (activeGraph < graphs.size()) {
+            a_visitor(graphs[activeGraph]);
         }
     }
 
@@ -301,6 +322,8 @@ public:
     void SetRotationZ(float a_angleZ);             // callee at 0x2f0e20
     void SetPosition(const NiPoint3& a_position);  // callee at 0x2f0ef0
 
+    void PostChangeAnimationManager(const BSTSmartPointer<BSAnimationGraphManager>& a_newManager, const BSTSmartPointer<BSAnimationGraphManager>& a_oldManager) override;  // callee at 0x2fd630
+
     OBJ_REFR      data;      // 40
     std::uint64_t unk60[8];  // 60
 };
@@ -325,6 +348,8 @@ public:
     virtual float GetHeading(bool a_ignoreRaceSettings) const;  // A4
 
     BSEventNotifyControl ProcessEvent(const BSTransformDeltaEvent* a_event, BSTEventSource<BSTransformDeltaEvent>* a_source) override;  // compared: 0x6b1ab0
+
+    void PostChangeAnimationManager(const BSTSmartPointer<BSAnimationGraphManager>& a_newManager, const BSTSmartPointer<BSAnimationGraphManager>& a_oldManager) override;  // compared: 0x6b1290
 
     bool IsInRagdollState() const;  // callee at 0x687c20
 

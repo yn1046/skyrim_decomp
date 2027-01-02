@@ -4,7 +4,7 @@
 // Character, TESForm: from bsscript/Actor_6c5220.h, labelled there; Movement::MaxSpeeds, Movement::TypeData: from Character_6b5240.h, labelled there
 // BGSMovementType, BGSMovementType::movementTypeData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view; TESRace: from bsscript/Actor_6ad970.h, labelled there
 // BGSDefaultObjectManager::GetDefaultMovementType: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); a static function here, as in the merged TESRace.h
-// a_index, a_speeds, current, found, index, movementType: GUESS(low)
+// Actor::FindMaxSpeeds, a_index, a_outSpeeds, a_speeds, current, found, index, movementType: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -26,3 +26,25 @@ class BGSDefaultObjectManager
 public:
     static BGSMovementType* GetDefaultMovementType(std::uint32_t a_index);  // callee at 0x393860
 };
+
+// Finds the speeds of the actor: those of the movement type that its animations ask for, else those that its race has for
+// the way it moves, else the default ones. Says whether there were any.
+inline bool Actor::FindMaxSpeeds(Movement::MaxSpeeds& a_outSpeeds) const
+{
+    Movement::TypeData current;
+    bool               found = GetAnimationMovementType(current);
+    if (found) {
+        a_outSpeeds = current.defaultData;
+    } else {
+        const std::uint32_t index = GetMovementTypeIndex();
+        BGSMovementType*    movementType = race ? race->GetMovementType(index) : nullptr;
+        if (!movementType) {
+            movementType = BGSDefaultObjectManager::GetDefaultMovementType(index);
+        }
+        found = movementType != nullptr;
+        if (movementType) {
+            a_outSpeeds = movementType->movementTypeData.defaultData;
+        }
+    }
+    return found;
+}

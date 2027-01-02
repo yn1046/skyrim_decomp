@@ -2,6 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing with types from the labelled project header.
 // SPDX-License-Identifier: CC0-1.0
 // Scaleform, Render, GlyphQueue, GlyphSlot, GlyphBand, GlyphNode, List, List2, Root, pPrev, pNext, pRoot, pPrevInBand, pNextInBand, pPrevActive, pNextActive, pBand, TextureId, x, w, h, Failures, SlotQueue, SlotQueueSize, ActiveSlots, initNewSlot, packGlyph, PushFront: from thirdparty/scaleform/GlyphQueue_e9fc80.h, labelled there
+// root, newSlot, atLeft, atRight, splitWidth, packed, kMaxFailures, kInactive: GUESS(low)
+// Scaleform::Render::GlyphQueue::TrySlot, next: GUESS(low); TrySlot is the name that unmapped/support/GlyphCache_e9e430.h gives the function
 // font, code, size, flags, slot, child, sibling, y, originX, originY, PushFrontSlotQueue, InsertSlotBefore, InsertSlotAfter, PackGlyphInNode_ea0f60, a_list, a_slot, a_target, a_newSlot, a_queue, a_w, a_h, a_node: GUESS(low) STANDIN
 #pragma once
 

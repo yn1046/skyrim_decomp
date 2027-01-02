@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2590d5f56f442df42aecce688e84ec59218aef4e7cba023fe5b6ee0dba7f924f.json",
+  "versions": [
+    {
+      "sha256": "2590d5f56f442df42aecce688e84ec59218aef4e7cba023fe5b6ee0dba7f924f",
+      "base": null,
+      "added": [
+        "__xmm@7f7fffff7f7fffff7f7fffff00000000",
+        "__CxxFrameHandler3",
+        "?Function6ae740@Character@@QEAA_NPEAUMaxSpeeds@Movement@@@Z",
+        "?GetMovementType@TESRace@@QEAAPEAVBGSMovementType@@I@Z",
+        "?GetDefaultMovementType@BGSDefaultObjectManager@@SAPEAVBGSMovementType@@I@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1TypeData@Movement@@QEAA@XZ",
+        "?GetAnimationMovementType@Actor@@QEBA_NAEAUTypeData@Movement@@@Z",
+        "?GetMovementTypeIndex@Actor@@QEBAIXZ"
+      ]
+    }
+  ]
+}

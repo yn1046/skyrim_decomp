@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a28b49df110c293e799a6ffa9dd4851177cc1961ecf867bd9536bd64808a2a27.json",
+  "versions": [
+    {
+      "sha256": "a28b49df110c293e799a6ffa9dd4851177cc1961ecf867bd9536bd64808a2a27",
+      "base": null,
+      "added": [
+        "?MapRange@PageTable_1190ce0@@QEAA_NPEAX_K@Z",
+        "?Allocate@Starter_1190ce0@@QEAAPEAX_K0@Z",
+        "memset",
+        "?UnmapRange@PageTable_1190ce0@@QEAAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Convert@LongFormatter@Scaleform@@UEAAXXZ": {
+      "rva": 14094912,
+      "size": 974
+    },
+    "?LowerDigits@Scaleform@@3QBDB": {
+      "rva": 27448104,
+      "size": null
+    },
+    "?UpperDigits@Scaleform@@3QBDB": {
+      "rva": 27448080,
+      "size": null
+    },
+    "?ULong2String@NumericBase@Scaleform@@QEAAXPEADK_NI@Z": {
+      "rva": 14107328,
+      "size": null
+    },
+    "?AppendSign@Scaleform@@YAPEADPEAD0I@Z": {
+      "rva": 14093136,
+      "size": null
+    },
+    "memmove": {
+      "rva": 22714354,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Convert@LongFormatter@Scaleform@@UEAAXXZ",
+        "rva": "0xd71240",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LowerDigits@Scaleform@@3QBDB",
+        "rva": "0x1a2d328",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpperDigits@Scaleform@@3QBDB",
+        "rva": "0x1a2d310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ULong2String@NumericBase@Scaleform@@QEAAXPEADK_NI@Z",
+        "rva": "0xd742c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AppendSign@Scaleform@@YAPEADPEAD0I@Z",
+        "rva": "0xd70b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memmove",
+        "rva": "0x15a97f2",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

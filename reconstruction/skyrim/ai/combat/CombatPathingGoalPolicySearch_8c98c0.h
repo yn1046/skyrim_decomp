@@ -4,7 +4,7 @@
 // CombatPathingGoalPolicySearch_8c98c0, BSPathingLOSGridMap_8c98c0, CombatNavmeshSearch_8c98c0: STANDIN EXE_RTTI; the classes are those names without the address
 // Actor::combatController, CombatController::combatGroup: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor_8c98c0, ActorBase_8c98c0, CombatController_8c98c0, CombatGroup_8c98c0, Init, handle, position, points, pointCount, state, kFailed, SearchedTriangles_8c98c0, SharedPointer_8c98c0, IncRefCount, DecRefCount, refCount, MarkSeenTriangles, GetCenter, GetRadius, gridMap, center, radius, ptr, unk*: GUESS(low) STANDIN; most as in the merged CombatPathingGoalPolicySearch.h
-// NiPoint3: from gamebryo/nimain/NiPoint3_8fcd50.h, labelled there
+// NiPoint3: from gamebryo/nimain/NiPoint3_331c458.h, labelled there
 #pragma once
 
 #include <cstddef>
@@ -12,7 +12,7 @@
 #include <intrin.h>
 
 #include "bscore/MemoryManager.h"
-#include "gamebryo/nimain/NiPoint3_8fcd50.h"
+#include "gamebryo/nimain/NiPoint3_331c458.h"
 #include "skyrim_shared/refs/HandleManager18ff80.h"
 
 // Holds one count of a shared object.

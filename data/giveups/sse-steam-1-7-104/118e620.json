@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x118e620",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried separate color and depth pools, two passes to find reusable targets, and a scoped lock around texture construction."
+      ],
+      "still_differs": "The width stays live through the search and both pool lookups retain different entries. The creation path initializes fields in a different order.",
+      "suspected_cause": "The lookup may be an inline pool method with separate size and reference checks and a reference wrapper for the new texture.",
+      "best_similarity": 27.28,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
