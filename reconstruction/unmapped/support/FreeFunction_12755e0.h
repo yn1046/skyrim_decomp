@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; the array comes from bscore/BSTArray_ce0a20.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: LicenseRef-Author-Permission
-// Adapted bodies: none
+// Adapted bodies: none in this file; array methods come from bscore/BSTArray_ce0a20.h, labelled there.
 // BSTArray, BSTArrayHeapAllocator: from bscore/BSTArray_ce0a20.h, labelled there
 // Element_12755e0, Item_12755e0, EntryList_12755e0, Source_12755e0, Owner_12755e0, InitBase_1279990, MakeItem_12ea760, Function12755e0, Unk_01, Unk_02, Unk_03, Matches, unk08, unk10, key, first, last, count, inlineItems, begin, size, unk000, primaryEntry, entries, unk00, primary, items, a_other, a_self, a_source, a_entry: GUESS(low) STANDIN
 #pragma once

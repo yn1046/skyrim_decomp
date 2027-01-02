@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; the array comes from bscore/BSTArray_ce0a20.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: LicenseRef-Author-Permission
-// Adapted bodies: none
+// Adapted bodies: none in this file; array methods come from bscore/BSTArray_ce0a20.h, labelled there.
 // 0x12755e0 Function12755e0
 // CI hash: 0x12755e0 ?Function12755e0@@YAXPEAUOwner_12755e0@@PEBUSource_12755e0@@@Z
 // count, entry, uniqueItems, end, item, found, existing, a_lhs, a_rhs: GUESS(low)

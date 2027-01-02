@@ -19,7 +19,7 @@ extern const char g_duplicateFmt1b2e670[];           // data at 0x1b2e670
 extern const char g_nativeOverrideFmt1b2e6e0[];      // data at 0x1b2e6e0
 extern const char g_nativeMismatchFmt1b2e750[];      // data at 0x1b2e750
 
-// Out-of-line table insertion at 0x14e26e0.
+// noinline: own body at 0x14e26e0, compared by the merged unit unmapped/support/ScatterTable_14e26e0.cpp; the image calls it out of line from Function14e1a30
 extern template bool BSTScatterTable<BSFixedString, BSTSmartPointer<BSScript::IFunction>>::SetAtImpl(
     const BSFixedString&,
     const BSTSmartPointer<BSScript::IFunction>&,
