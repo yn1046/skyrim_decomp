@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x820ab0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Separated target removal, tested a handle member and value resolver, and split the player exit from the group check."
+      ],
+      "still_differs": "The loops hold different registers, with fewer saves in the prologue and extra loads when dispatching node calls.",
+      "suspected_cause": "The lifetime of each resolved handle may affect local allocation across all four loops.",
+      "best_similarity": 33.99,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

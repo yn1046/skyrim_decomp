@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbb4e00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared error buffer, a bounded percentage, binding fallback, a temporary animation reference and array growth with initialized indices."
+      ],
+      "still_differs": "776/1003 aligned. The first clamp and frame math match but the fallback path and reference temporaries spill differently.",
+      "suspected_cause": "The conditional copy keeps an extra slot live until the reference releases. A conversion operator and named getter produced the same code.",
+      "best_similarity": 77.37,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

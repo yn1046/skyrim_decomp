@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9272d0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Cached the integer cost and selected gem, narrowed charge to an unsigned short and varied the base lookup."
+      ],
+      "still_differs": "The base lookup branches differ, as do the spell argument register and a null entry jump. Cleanup has an unbound delete.",
+      "suspected_cause": "The compiler likely optimized an inline entry accessor or a different selection wrapper.",
+      "best_similarity": 98.09,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb49a00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared height field and range helper, two triangle keys per cell, two edge scans and local vertical limits."
+      ],
+      "still_differs": "346/1012 aligned. The range outputs occupy different stack slots and the compiler reloads the upper cell limits inside the grid traversal.",
+      "suspected_cause": "Escaping range outputs may hinder loop invariant motion. Caching the upper limits changed the frame layout but did not improve alignment.",
+      "best_similarity": 34.19,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

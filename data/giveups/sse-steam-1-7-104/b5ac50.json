@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb5ac50",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used shared timing and array helpers, checked the six borders and combined fixed, active and inactive island ranges before collision."
+      ],
+      "still_differs": "453/1111 aligned. Island allocation, the first range copy and the nested entity collection keep the zero and loop bounds in different registers.",
+      "suspected_cause": "The total assumes a fixed island, even though its copy is conditional. Factoring out the range join changed inlining and several register lifetimes.",
+      "best_similarity": 40.77,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

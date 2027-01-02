@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x47eee0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Loaded the minimum distance before calling the destination, varied the stage check and cached the resolved actor."
+      ],
+      "still_differs": "Two handle slots are transposed and the compiler emits extra pointer tests and reloads. The path delete remains unbound.",
+      "suspected_cause": "Path ownership or a temporary in the actor lookup may explain the stack order and reloads.",
+      "best_similarity": 79.88,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

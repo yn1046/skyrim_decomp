@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb1ecb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Remapped variable and property indices separately, used hkBool for the mode, saved the registries and shared the final signed type load."
+      ],
+      "still_differs": "258/1116 aligned. Even at equal size the owner and mapped index trade registers and the type load uses an extra address calculation.",
+      "suspected_cause": "The two maps and lifetime of the selected type entry affect how MSVC shares the dispatch code and spills the flags.",
+      "best_similarity": 23.12,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

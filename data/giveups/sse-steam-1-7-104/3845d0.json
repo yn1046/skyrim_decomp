@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3845d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Cached the log pointer and both target IDs, tried fixed-size copying, then used the shared string setter."
+      ],
+      "still_differs": "The compiler keeps different handle slots and includes additional length checks and copy calls for the fallback labels.",
+      "suspected_cause": "The original setter may rely on visible string literals to fold its length and overlap checks.",
+      "best_similarity": 32.05,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x55fee0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared arrays and heap, grouped the participant state and passed its temporary by const reference."
+      ],
+      "still_differs": "The temporary changes the stack frame. Several cleanup references remain unbound and the activity flags use different stores.",
+      "suspected_cause": "The original participant wrapper likely has a different construction and destruction order.",
+      "best_similarity": 61.64,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

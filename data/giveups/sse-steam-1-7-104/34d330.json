@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x34d330",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used shared Add and RemoveFast, resolved leveled forms, tested separate bound item arrays and moved the available count outside the actor branch."
+      ],
+      "still_differs": "540/1100 aligned. Both functor cleanup ranges start at different offsets and the temporary count occupies a different stack slot.",
+      "suspected_cause": "The list end accessor was sometimes emitted out of line. Different inlining and lifetime of the numeric result affect both loops.",
+      "best_similarity": 49.09,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

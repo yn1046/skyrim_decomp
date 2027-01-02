@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6b4a30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Separated handle resolution from the self test, kept a raw tracked pointer and tried a resolving smart pointer wrapper."
+      ],
+      "still_differs": "The temporary handles occupy different slots, and branches around the activity switch and target cleanup differ.",
+      "suspected_cause": "Resolution may use a value wrapper with a different temporary lifetime and exception state.",
+      "best_similarity": 24.54,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

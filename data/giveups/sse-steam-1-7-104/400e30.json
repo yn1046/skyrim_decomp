@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x400e30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Modeled six box faces with shared heap, context and bounds types, then tried a cursor and allocator helper."
+      ],
+      "still_differs": "The frame pointer, vector saves and switch layout differ. The comparison also reports inconsistent function sizes.",
+      "suspected_cause": "The compiler may need different vector lifetimes and a separate constructor for the physics settings.",
+      "best_similarity": 20.44,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd66ce0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared property table and heap, an interned key, two tri-state options and a rectangle initialized to four zero coordinates."
+      ],
+      "still_differs": "278/1182 aligned at best. The context load precedes the property index calculation and the last rectangle update branches differently.",
+      "suspected_cause": "The string factory inlines before the length scan. The shared success exit and common region invalidation also depend on case ordering.",
+      "best_similarity": 23.52,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
