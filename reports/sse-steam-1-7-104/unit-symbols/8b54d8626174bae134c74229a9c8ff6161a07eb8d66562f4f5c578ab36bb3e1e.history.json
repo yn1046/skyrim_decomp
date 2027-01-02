@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8b54d8626174bae134c74229a9c8ff6161a07eb8d66562f4f5c578ab36bb3e1e.json",
+  "versions": [
+    {
+      "sha256": "8b54d8626174bae134c74229a9c8ff6161a07eb8d66562f4f5c578ab36bb3e1e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function14925b0@@YA_NPEBVObjectTypeInfo@BSScript@@AEBVBSFixedString@@1_N@Z",
+        "?FindGlobalFunction@ObjectTypeInfo@BSScript@@QEBAPEBUGlobalFuncInfo@12@PEBD@Z",
+        "?FindUserFlag_14925b0@@YAPEBUUserFlagInfo@ObjectTypeInfo@BSScript@@PEBV23@PEBD@Z",
+        "??1?$BSTSmartPointer@VIFunction@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}
