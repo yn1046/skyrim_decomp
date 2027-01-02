@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9217e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared inventory, scatter table and array, then tested output reference lookup, row setup and an explicit rating floor."
+      ],
+      "still_differs": "The row and player pointers occupy different registers and the array append ends differently.",
+      "suspected_cause": "The original row construction may hold the allocator temporary for a different scope.",
+      "best_similarity": 62.23,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

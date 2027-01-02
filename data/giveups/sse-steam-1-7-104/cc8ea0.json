@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcc8ea0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared vector helpers, measured both signs of each basis axis and normalized four tangent samples by one common length."
+      ],
+      "still_differs": "652/985 aligned. The stack order of the four samples and the best pair differs, and the sign mask uses a separate register.",
+      "suspected_cause": "Four named directions restored the stack order, but the normal then lived in another register and the loop constants were scheduled differently.",
+      "best_similarity": 66.19,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7dbe30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Compared world guard scopes, cached the shape, and tested scalar and broadcast normalization with the shared vector type."
+      ],
+      "still_differs": "The loop saves fewer registers and vector normalization and the lock scope differ. A scalar constant is unbound.",
+      "suspected_cause": "The world guard and vector conversion helpers may have more state. The simpler scalar draft avoids an unnecessary vector broadcast.",
+      "best_similarity": 28.81,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc6c9d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a temporary flag array, kept the source by reference and split the null and duplicate checks. Factored out appending packed flags."
+      ],
+      "still_differs": "901/978 aligned. The pending handle copy uses a different vector register and the entry expansion join lacks seven bytes of alignment.",
+      "suspected_cause": "The source lifetime, separate early exits and inlined array expansion may change allocation and loop alignment.",
+      "best_similarity": 92.13,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5a9cb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared request and formatting types, a callable with an external copy constructor, direct array release and a source type switch."
+      ],
+      "still_differs": "An early shared pointer release is inlined and the callback construction is shorter than expected.",
+      "suspected_cause": "The deferred callback may use a game allocator specialization and a different copy boundary.",
+      "best_similarity": 80.89,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

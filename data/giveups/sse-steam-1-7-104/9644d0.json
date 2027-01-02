@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9644d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared menu and colors, then compared by-value requests, scoped settings and separate request variables."
+      ],
+      "still_differs": "The compiler combines two resource requests into one argument slot. One file reference is unbound.",
+      "suspected_cause": "The request type may require separate construction at each call site.",
+      "best_similarity": 65.39,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

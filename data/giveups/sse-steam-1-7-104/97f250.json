@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x97f250",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tested a pointer result, packed input constructor, explicit coordinate copy and release through the holding object."
+      ],
+      "still_differs": "Both queries still pass coordinates in different registers and target deletion includes extra null tests.",
+      "suspected_cause": "Different selection ownership and point copy conventions likely affect temporary lifetimes.",
+      "best_similarity": 87.29,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

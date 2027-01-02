@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc82b70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used shared collision output, transforms, monitor and vector math. Tried fast math for sqrtf and changed the contact range test."
+      ],
+      "still_differs": "635/971 aligned. The frame saves one less vector register, and the final normal is read from the output twice.",
+      "suspected_cause": "The compiler may need to keep the direction live over the inverse root and reuse it for the final scaling.",
+      "best_similarity": 65.4,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc983f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used common vector math and interpolation, swapping paired segment points and comparing the cached face coordinates."
+      ],
+      "still_differs": "287/976 aligned. Frame size, saved registers and branch placement around the triangle reduction differ.",
+      "suspected_cause": "The variable vertex removal index and separate closest pair results may change the live ranges around both triangle tests.",
+      "best_similarity": 29.41,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

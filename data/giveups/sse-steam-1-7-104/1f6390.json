@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1f6390",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Separated delimiter handling, tested indexed lookup and moved the search buffers outside the loop."
+      ],
+      "still_differs": "Prefix initialization is shorter, with different stack offsets and a conflicting binding advisory for the copy import.",
+      "suspected_cause": "The original may construct a reusable search object before visiting the first entry.",
+      "best_similarity": 21.42,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

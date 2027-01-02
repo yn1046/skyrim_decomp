@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7042a0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Compared early return and nested paths, a separate distance flag and cached handle access."
+      ],
+      "still_differs": "The actor state tests use different registers. The interruption branch lacks the repeated resource state check.",
+      "suspected_cause": "The shared original activity helpers may repeat checks that are redundant when written directly.",
+      "best_similarity": 55.24,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
