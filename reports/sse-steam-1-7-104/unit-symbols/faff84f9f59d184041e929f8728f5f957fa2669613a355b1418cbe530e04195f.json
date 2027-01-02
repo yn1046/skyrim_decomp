@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?TestGsk@@YAXPEAUhkpCdBody@@0PEAUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z": {
+      "rva": 13379568,
+      "size": 422
+    },
+    "?g_hkMonitorStreamTlsIndex@@3IA": {
+      "rva": 52799712,
+      "size": null
+    },
+    "?g_timerTestGsk@@3QBDB": {
+      "rva": 27367880,
+      "size": null
+    },
+    "?SetMulInverseMul@hkTransform@@QEAAXAEBV1@0@Z": {
+      "rva": 11158624,
+      "size": null
+    },
+    "?InitTriangle@Cache@Convex_cc25c0@@QEAAXPEBVhkpShape@@0AEBVhkTransform@@@Z": {
+      "rva": 13195520,
+      "size": null
+    },
+    "?Init@Cache@Convex_cc25c0@@QEAAXPEBVhkpShape@@0AEBVhkTransform@@@Z": {
+      "rva": 13195104,
+      "size": null
+    },
+    "?Solve@Solver@Convex_cc25c0@@QEAAHAEBUShape@2@0AEBVhkTransform@@AEAT__m128@@@Z": {
+      "rva": 13195920,
+      "size": null
+    },
+    "?g_timerEnd@@3QBDB": {
+      "rva": 27003328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TestGsk@@YAXPEAUhkpCdBody@@0PEAUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "rva": "0xcc27f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMonitorStreamTlsIndex@@3IA",
+        "rva": "0x325a8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerTestGsk@@3QBDB",
+        "rva": "0x1a199c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMulInverseMul@hkTransform@@QEAAXAEBV1@0@Z",
+        "rva": "0xaa4460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitTriangle@Cache@Convex_cc25c0@@QEAAXPEBVhkpShape@@0AEBVhkTransform@@@Z",
+        "rva": "0xc95900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@Cache@Convex_cc25c0@@QEAAXPEBVhkpShape@@0AEBVhkTransform@@@Z",
+        "rva": "0xc95760",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Solve@Solver@Convex_cc25c0@@QEAAHAEBUShape@2@0AEBVhkTransform@@AEAT__m128@@@Z",
+        "rva": "0xc95a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerEnd@@3QBDB",
+        "rva": "0x19c09c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

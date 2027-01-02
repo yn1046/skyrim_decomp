@@ -16,7 +16,7 @@ void hkpConvexListAgent::Functionc8c440(hkpCdBody* a_bodyA, hkpCdBody* a_bodyB, 
 {
     hkTimerBeginList(g_timerList1a1ae90, g_timerName1a1aea0);
     hkpFlagCdBodyPairCollector hullCollector;
-    Functioncc27f0(a_bodyA, a_bodyB, a_input, hullCollector);
+    TestGsk(a_bodyA, a_bodyB, a_input, hullCollector);
     if (!hullCollector.earlyOut) {
         hkpClosestCdPointCollector closestCollector;
         Functioncc2b00(a_bodyA, a_bodyB, a_input, closestCollector);

@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "a398be6904851c182eece0dbd9cee964ef6cb64e71ad800fa5113316847b2322",
+        "object_sha256": "349ff7517dc94a954ec23ad315adb35e9ea3ee5aeedd9a9507f380da4fbd55a6",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/MemoryManager.h",
@@ -45,7 +45,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a45b824704cbdd9bbc3507025025551ee6dd512e",
+    "base_sha": "ede1f3b0447a6aca2d22055bf7722721cc458757",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -56,7 +56,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "d56a514bddbd850c00c2688dd765b74c12a61e70",
+    "head_sha": "0a32d6fe0ee1d339fa5afc0a2053d3ab7bc06095",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -69,10 +69,10 @@
     "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53274923358,
+    "run_id": 53356064285,
     "rva": "0x15ec050",
     "schema": 2,
-    "source_sha256": "478bbdebde638286289c87b87e1f844f7bb44f186edfb910bc80e41b1fdacc36",
+    "source_sha256": "718a1946961ec2a846cfde9d22ce5395f4b44197bb01ced5bdf61ac4dbb65a23",
     "status": "pass",
     "symbols": [
       "?HitTest@ArrowScroller@@UEAA_NAEBUUIPoint@@PEAUUIHit@@@Z"
@@ -108,7 +108,7 @@
         "candidate": {
           "code_section_sha256": "dd0cd4f219a5ef39b4354d4b284c15a046de5f57e10068e11f32c961f232729c",
           "code_sections": 1,
-          "object_sha256": "a398be6904851c182eece0dbd9cee964ef6cb64e71ad800fa5113316847b2322"
+          "object_sha256": "349ff7517dc94a954ec23ad315adb35e9ea3ee5aeedd9a9507f380da4fbd55a6"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -169,7 +169,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/interface/ArrowScroller.cpp",
-          "source_revision": "478bbdebde638286289c87b87e1f844f7bb44f186edfb910bc80e41b1fdacc36"
+          "source_revision": "718a1946961ec2a846cfde9d22ce5395f4b44197bb01ced5bdf61ac4dbb65a23"
         },
         "symbol_map_sha256": "2c81eae3acec2159ef5adaad3e63e148b5cc653ac1dea1befa43bf7c3c90133f",
         "target": {
@@ -182,7 +182,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/interface/ArrowScroller.cpp",
-    "digest": "478bbdebde638286289c87b87e1f844f7bb44f186edfb910bc80e41b1fdacc36",
+    "digest": "718a1946961ec2a846cfde9d22ce5395f4b44197bb01ced5bdf61ac4dbb65a23",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/MemoryManager.h",

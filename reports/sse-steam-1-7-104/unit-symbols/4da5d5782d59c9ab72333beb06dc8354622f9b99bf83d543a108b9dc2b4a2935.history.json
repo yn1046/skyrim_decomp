@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4da5d5782d59c9ab72333beb06dc8354622f9b99bf83d543a108b9dc2b4a2935.json",
+  "versions": [
+    {
+      "sha256": "4da5d5782d59c9ab72333beb06dc8354622f9b99bf83d543a108b9dc2b4a2935",
+      "base": null,
+      "added": [
+        "__real@3a83126f",
+        "__xmm@00000000ba83126fba83126fba83126f",
+        "__xmm@000000003a83126f3a83126f3a83126f",
+        "?GetAabbWorldspace@bhkRigidBody@@UEAAXAEAUhkAabb@@@Z",
+        "?TransformPoint_aa71c0@VectorTransforms@@SAXPEAT__m128@@PEBUFrame@TransformData@@PEBT2@@Z"
+      ]
+    }
+  ]
+}
