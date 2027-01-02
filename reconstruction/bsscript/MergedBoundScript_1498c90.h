@@ -2,7 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
 // BSScript::MergedBoundScript: CRASHLOGGER_PDB(59818@2026.10.24)
-// pkChildScript, pkParentScript: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); MergedBoundScript::GetPropertyCount: GUESS(low); all three as in the merged bsscript/ObjectBindPolicy_9bd620.h
+// pkChildScript, pkParentScript: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged bsscript/ObjectBindPolicy_9bd620.h
+// MergedBoundScript::GetPropertyCount: GUESS(low); as in the merged bsscript/ObjectBindPolicy_9bd620.h
 // BoundScript, PropertySetting, GetSettingCount, GetSettings: from bsscript/BoundScript_14990b0.h, labelled there
 // BSTBTreePolicy1499650, BSTScrapSet, EnsureRoot, TakeNode, Node, kMaxEntries, StringSplit14991b0, GetKey, InsertResult14991b0, IgnorePrevious14991b0, InsertEntry14991b0: from unmapped/support/FreeFunction_14991b0.h and the headers it includes, labelled there
 // NameSet1498c90, Insert, GetCount, tree, a_name, node, oldRoot, hasSplit, split, previous, result, i, names: GUESS(low)
