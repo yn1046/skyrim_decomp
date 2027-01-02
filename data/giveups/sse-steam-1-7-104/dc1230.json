@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdc1230",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the paged value stack, an optional argument check, a shared mouse state and by-value or by-reference event coordinates."
+      ],
+      "still_differs": "The two button tests combine, the environment is read again on the extension path and the stack top is advanced differently.",
+      "suspected_cause": "The environment may expose a cached global context for the extension checks and separate value construction helpers on the stack.",
+      "best_similarity": 67.59,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

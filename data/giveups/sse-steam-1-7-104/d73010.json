@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd73010",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried a shared range copy, a token kept through the loop, three notation choices and a switch formatter using a rounded integer."
+      ],
+      "still_differs": "The initial token scan and width parser are close. The remaining range and several copies of the token occupy different slots.",
+      "suspected_cause": "The factory result may be a separate output type rather than a default constructed range. A token held outside the loop affects the copies.",
+      "best_similarity": 18.38,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

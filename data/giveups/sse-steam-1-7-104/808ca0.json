@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x808ca0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Guarded the actor conversion, rotated a normalized direction and passed temporary positions to the scene query."
+      ],
+      "still_differs": "The normalized direction and temporary positions stay live across different calls before the light update.",
+      "suspected_cause": "The lifetimes of the two position arguments and the color components may force different stack slots.",
+      "best_similarity": 17.3,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

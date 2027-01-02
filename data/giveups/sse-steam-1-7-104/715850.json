@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x715850",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used typed requests, shared smart pointers, a timer helper and a secondary handle base to model path replacement."
+      ],
+      "still_differs": "Some last reference releases retest the object before calling its destructor.",
+      "suspected_cause": "The temporary path owner and inlined release method may change register lifetimes and null checks.",
+      "best_similarity": 52.44,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
