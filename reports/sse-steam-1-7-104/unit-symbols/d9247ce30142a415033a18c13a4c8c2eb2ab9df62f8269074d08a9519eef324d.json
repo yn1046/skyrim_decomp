@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?RemoveSubtitle@SubtitleManager@@QEAAXPEAVTESObjectREFR@@@Z": {
+      "rva": 9977984,
+      "size": 509
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?hNull@BSUntypedPointerHandle@@2V1@B": {
+      "rva": 35251548,
+      "size": null
+    },
+    "??0?$BSPointerHandle@VTESObjectREFR@@@@QEAA@PEAVTESObjectREFR@@@Z": {
+      "rva": 1566272,
+      "size": null
+    },
+    "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z": {
+      "rva": 1679264,
+      "size": null
+    },
+    "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z": {
+      "rva": 1567712,
+      "size": null
+    },
+    "?Erase@SubtitleArray@@QEAA?AVIterator@1@V21@@Z": {
+      "rva": 9981408,
+      "size": null
+    },
+    "?g_menuTopicManager31df408@@3PEAVMenuTopicManager@@EA": {
+      "rva": 52294664,
+      "size": null
+    },
+    "?HideDialogueText@SendUIMessage@@SAXXZ": {
+      "rva": 10019744,
+      "size": null
+    },
+    "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA": {
+      "rva": 35259840,
+      "size": null
+    },
+    "?liveInstance@?$BSTSingletonSDM@VInterfaceStrings@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVInterfaceStrings@@EA": {
+      "rva": 35259848,
+      "size": null
+    },
+    "?CreateHUDSubtitleMessage@SubtitleManager@@SAPEAVIUIMessageData@@IPEBD@Z": {
+      "rva": 10017456,
+      "size": null
+    },
+    "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z": {
+      "rva": 1787888,
+      "size": null
+    },
+    "?Function6f4050@AIProcess@@QEAAX_N@Z": {
+      "rva": 7290960,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1BSSpinLockGuard@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveSubtitle@SubtitleManager@@QEAAXPEAVTESObjectREFR@@@Z",
+        "rva": "0x984080",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?hNull@BSUntypedPointerHandle@@2V1@B",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$BSPointerHandle@VTESObjectREFR@@@@QEAA@PEAVTESObjectREFR@@@Z",
+        "rva": "0x17e640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "rva": "0x199fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "rva": "0x17ebe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Erase@SubtitleArray@@QEAA?AVIterator@1@V21@@Z",
+        "rva": "0x984de0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_menuTopicManager31df408@@3PEAVMenuTopicManager@@EA",
+        "rva": "0x31df408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HideDialogueText@SendUIMessage@@SAXXZ",
+        "rva": "0x98e3a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "rva": "0x21a05c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?liveInstance@?$BSTSingletonSDM@VInterfaceStrings@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVInterfaceStrings@@EA",
+        "rva": "0x21a05c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateHUDSubtitleMessage@SubtitleManager@@SAPEAVIUIMessageData@@IPEBD@Z",
+        "rva": "0x98dab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "rva": "0x1b47f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6f4050@AIProcess@@QEAAX_N@Z",
+        "rva": "0x6f4050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSSpinLockGuard@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

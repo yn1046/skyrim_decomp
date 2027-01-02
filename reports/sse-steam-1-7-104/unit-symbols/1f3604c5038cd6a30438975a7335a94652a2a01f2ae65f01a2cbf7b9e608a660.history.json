@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1f3604c5038cd6a30438975a7335a94652a2a01f2ae65f01a2cbf7b9e608a660.json",
+  "versions": [
+    {
+      "sha256": "1f3604c5038cd6a30438975a7335a94652a2a01f2ae65f01a2cbf7b9e608a660",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEach@UObjectBlockPrinter@@@?$EntryTable4294b0@UObjectBlockDatabase@@@@QEAAXAEAUObjectBlockPrinter@@@Z",
+        "?g_tombstone20b3328@@3IA",
+        "?g_unnamedModel@@3QBDB",
+        "?g_modelLineFormat@@3QBDB",
+        "?BSsprintf@@YAHPEAD_KPEBDZZ",
+        "?AdvanceChars@NiBinaryStream@@QEAAXPEBD@Z",
+        "?unk@Global31eeb80@@2PEAXEA",
+        "?Push@Obj509820@@SAXPEAUQueue509820@@PEAVNode509820@@I@Z",
+        "??1?$EntryHandle4294b0@UObjectBlockDatabase@@@@QEAA@XZ",
+        "??1?$NiPointer@VDistantObjectNode@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

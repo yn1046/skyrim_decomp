@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x50aab0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the merged twins 0x504da0 and 0x5108c0 as a pattern, with the identifier before and after the path",
+        "the arguments as a local, a temporary, a by-value parameter, with and without a constructor",
+        "the path through a named pointer, an accessor, a struct with a name member",
+        "the database through a getter, a local, a static member",
+        "other compiler flags"
+      ],
+      "still_differs": "only the order in which the node is stored into the arguments and the address of the path is taken, right after the path is built; the size is the same",
+      "suspected_cause": "the original names the path before it fills the arguments, in a form that the compiler does not fold away",
+      "best_similarity": 98.15,
+      "similarity_basis": "matching bytes of the last compare",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/50aab0.cpp"
+      }
+    }
+  ]
+}

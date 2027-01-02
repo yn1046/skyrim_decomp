@@ -9,10 +9,10 @@
 // A thread with a suspend count is suspended, otherwise the started flag decides.
 ThreadState Thread::Functione14480() const
 {
-    if (counter34 > 0) {
+    if (suspendCount > 0) {
         return kSuspended;
     }
-    if (flags30 & kStarted) {
+    if (flags & kStarted) {
         return kRunning;
     }
     return kNotRunning;

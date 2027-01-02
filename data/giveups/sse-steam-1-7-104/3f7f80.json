@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3f7f80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Combined a transposed inverse transform, vector returns, scalar quaternion conversion and refined reciprocal length."
+      ],
+      "still_differs": "Frame size and scheduling differ when building the inverse matrix and normalizing the target direction.",
+      "suspected_cause": "The lifetimes of the two transform buffers and the vector results probably overlap differently.",
+      "best_similarity": 28.41,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

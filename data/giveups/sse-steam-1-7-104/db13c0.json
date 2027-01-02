@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdb13c0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "chains of tests, nested switches, a helper with returns"
+      ],
+      "still_differs": "the original shares the returns of equal corners and uses no conditional moves",
+      "suspected_cause": "a table of corners or another switch",
+      "best_similarity": 85.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Compared interned names by version and resolved alignment from pairs of letters. Tested nested conditions, switches and a decoding helper."
+      ],
+      "still_differs": "At 893/1049 the scale mode register changes and the corner cases fail to share exits. That draft also downcast a string temporary unsafely.",
+      "suspected_cause": "Using a containing string fixed the cast. Computing both characters first made the length guard a short branch and changed register allocation.",
+      "best_similarity": 85.13,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

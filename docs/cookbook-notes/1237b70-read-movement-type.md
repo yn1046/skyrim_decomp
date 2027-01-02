@@ -19,9 +19,9 @@ The earlier draft kept one register fewer. It took the loops over the speed tabl
 
 ## Spelling that fixed it
 
-Follow the Fallout 4 sibling (momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142550000_a_o2.cpp:795). Two small
-inlined helpers read the two groups of values, one for the maximum speeds and one for the three speeds after them. Plain
-indexed loops fit inside the first.
+Follow the Fallout 4 sibling (momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142550000_a_o2.cpp:795) for the order of
+the reads: a nested indexed loop over the speed table, then single reads. That body is flat. The split into two small inlined
+helpers is not in it: one reads the maximum speeds, with the loops, and one the three speeds after them.
 
 ```cpp
 a_stream.ReadString(a_type.typeName);

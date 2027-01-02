@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1bec90",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Expanded both file selection loops, clamped the shared depth after each atomic update and used postincrement in the array walks."
+      ],
+      "still_differs": "The second list advances through a different temporary and both array loops advance their cursor earlier.",
+      "suspected_cause": "The iterator update may need a distinct expression from a simple pointer increment to preserve the loop ordering.",
+      "best_similarity": 83.44,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

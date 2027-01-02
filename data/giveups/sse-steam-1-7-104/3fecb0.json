@@ -32,6 +32,25 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "ordinary placement new in the append helper, with the compilers of VS 2017 and VS 2015",
+        "pushBackCopy of the merged array, with both compilers",
+        "pushBack and copyConstruct with the older compiler",
+        "copyConstruct with an own placement operator new in the entry class (exact)"
+      ],
+      "still_differs": "Without a class-specific placement operator new the jump of a null test is missing. With it the code is exact, but review refused that operator as a copy of the standard one.",
+      "suspected_cause": "The entry or its array element goes through a placement new that keeps the null test; which function supplies it is not known.",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the exact form that was refused",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

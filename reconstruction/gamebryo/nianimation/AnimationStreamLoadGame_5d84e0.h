@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; the pinned image listing; the executable's run-time type information).
 // Code origin: drafted from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// AnimationStreamLoadGame, IAnimationStreamRead: EXE_RTTI; one view for both units, the slots after the last one used are left out
+// AnimationStreamLoadGame, IAnimationStreamRead: EXE_RTTI; one view for all its units, the slots after the last one used are left out
 // BSResource::ID, BGSLoadGameBuffer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Functionbea4f0, GetVersion, ReadID, ReadFlag, ReadCount, loadBuffer, kFirstVersionWithFlag, a_loadBuffer, a_files, a_flag, a_value, Slot*: GUESS(low)
 #pragma once
@@ -43,6 +43,7 @@ public:
     // Reads from this buffer.
     explicit AnimationStreamLoadGame(BGSLoadGameBuffer* a_loadBuffer) : loadBuffer(a_loadBuffer) {}
 
+    bool ReadID(BSResource::ID& a_value) override;  // compared: 0x7d9460
     bool Functionbea4f0(BSScrapArray<BSResource::ID>& a_files, bool* a_flag);  // compared: 0xbea4f0
 
     // guess: the first save version that carries the flag

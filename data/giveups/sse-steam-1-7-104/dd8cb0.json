@@ -6,6 +6,22 @@
     {
       "category": "register-schedule",
       "tried": [
+        "Combined shared button, script and event helpers with a cached string context and explicit release of the queued buffer."
+      ],
+      "still_differs": "At 1005/1113 the length agrees, but extracting the drag-out flag uses a byte temporary and shifts the saved register locations.",
+      "suspected_cause": "The drag-out choice likely converts the extracted bit to a state without narrowing it to a byte.",
+      "best_similarity": 90.3,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
         "a smart pointer and a raw pointer",
         "helpers for the loop",
         "forms of the state switch"

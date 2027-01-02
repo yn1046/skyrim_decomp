@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1203140",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Adapted the sibling debug geometry with the shared visibility map and typed mesh, changing the triangle stride, lift and alpha."
+      ],
+      "still_differs": "At 534/1050 the score range loop vectorizes. Standard min and max restore a scalar loop but spill different values before mesh lookup.",
+      "suspected_cause": "The original extrema likely keep byte-sized temporaries live across the range loop. The lookup also splits the final mesh selection in two.",
+      "best_similarity": 50.86,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

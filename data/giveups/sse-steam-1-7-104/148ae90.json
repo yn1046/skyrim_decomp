@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x148ae90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "visible bodies of all callees",
+        "the size of the second table as an expression",
+        "several thousand forms of the sizes, the loops and the order of the stores"
+      ],
+      "still_differs": "the size is exact; two instructions: the number of places of the second table is tested in memory instead of the register",
+      "suspected_cause": "the constructor of the table",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

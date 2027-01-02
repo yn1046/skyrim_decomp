@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a6da5033240ef104bf9163de966108d629ae5425df476690a07e7e44cd6c4331.json",
+  "versions": [
+    {
+      "sha256": "a6da5033240ef104bf9163de966108d629ae5425df476690a07e7e44cd6c4331",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CollectTexUseDataRecursive@BGSTextureUseMap@@QEAAXPEAVNiAVObject@@_N@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@XZ",
+        "?g_invalidHandle219e55c@@3V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@B",
+        "?g_leftOut21a3ec8@@3PEAV?$BSMapBase@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@_N@@EA",
+        "?g_currentRef21a3f50@@3PEAVTESObjectREFR@@EA",
+        "??_7TextureUse@BGSTextureUseMap@@6B@",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1TextureUse@BGSTextureUseMap@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x65e0b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used scalar point construction, distinct half-cell constants, guarded scene setup and empty-world checks."
+      ],
+      "still_differs": "The world scan loads its count before the identifier branch and emits a shorter loop.",
+      "suspected_cause": "Common subexpression elimination likely merged size reads on the successful and advancing paths.",
+      "best_similarity": 87.43,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

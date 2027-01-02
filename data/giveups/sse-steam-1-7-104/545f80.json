@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x545f80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Counted keys with a scratch array, resized small arrays and reserved the value lists before inserting records."
+      ],
+      "still_differs": "The element cleanup call and stack layout differ. The target range also exceeds the reported function size by one byte.",
+      "suspected_cause": "Inlining the array destruction helpers may have changed both the frame size and the cleanup sequence.",
+      "best_similarity": 41.67,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

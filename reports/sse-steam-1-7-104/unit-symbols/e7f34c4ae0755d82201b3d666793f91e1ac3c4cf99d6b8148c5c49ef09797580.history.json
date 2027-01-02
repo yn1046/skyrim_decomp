@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e7f34c4ae0755d82201b3d666793f91e1ac3c4cf99d6b8148c5c49ef09797580.json",
+  "versions": [
+    {
+      "sha256": "e7f34c4ae0755d82201b3d666793f91e1ac3c4cf99d6b8148c5c49ef09797580",
+      "base": null,
+      "added": [
+        "?AppendToPoweredChain@@YAXPEAVhkpConstraintChainInstance@@PEAVhkpRigidBody@@AEBUhkVector4@@PEAVhkReferencedObject@@33@Z",
+        "?SetTransformedInversePosition@@YAXAEAUhkVector4@@AEBUhkTransform@@AEBU1@@Z",
+        "?AddLink@hkpPoweredChainData@@QEAAXAEBUhkVector4@@00PEAVhkReferencedObject@@11@Z",
+        "?addEntity@hkpConstraintChainInstance@@QEAAXPEAVhkpRigidBody@@@Z"
+      ]
+    }
+  ]
+}

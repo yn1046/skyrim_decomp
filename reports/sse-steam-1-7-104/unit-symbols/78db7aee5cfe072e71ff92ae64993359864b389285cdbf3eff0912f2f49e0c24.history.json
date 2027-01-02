@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/78db7aee5cfe072e71ff92ae64993359864b389285cdbf3eff0912f2f49e0c24.json",
+  "versions": [
+    {
+      "sha256": "78db7aee5cfe072e71ff92ae64993359864b389285cdbf3eff0912f2f49e0c24",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Add@VirtualMachine_14bdbe0@Internal@BSScript@@QEAAXIIPEAVVariable@3@AEAV?$BSTSmartPointer@VStack@BSScript@@@@@Z",
+        "?CallPropertyAccessor@VirtualMachine_14bdbe0@Internal@BSScript@@QEAA_N_NAEBV?$BSTSmartPointer@VObject@BSScript@@@@AEBVBSFixedString@@AEBVIFunctionArguments@3@PEAVVariable@3@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?Lookup@?$BSTHashMap@IV?$BSTSmartPointer@VStack@BSScript@@@@@@QEBA_NAEBIAEAV?$BSTSmartPointer@VStack@BSScript@@@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NewStack@Internal@BSScript@@QEAA@PEAUIMemoryPagePolicy@2@PEAVIProfilePolicy@2@IIPEAVVariable@2@@Z",
+        "??1Stack@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?SetAtImpl@?$BSTScatterTable@IV?$BSTSmartPointer@VStack@BSScript@@@@@@QEAA_NAEBIAEBV?$BSTSmartPointer@VStack@BSScript@@@@AEAU?$NoOpPreviousValueFunctor@V?$BSTSmartPointer@VStack@BSScript@@@@@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VStack@BSScript@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?Function14c9aa0@@YA?AVVariable@BSScript@@AEBV?$BSTSmartPointer@VObject@BSScript@@@@PEAX@Z",
+        "??0RawFuncCallQuery@Internal@BSScript@@QEAA@W4CallType@IFuncCallQuery@12@AEBV?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@AEBVBSFixedString@@AEBVVariable@2@AEBV?$BSTArray@VVariable@BSScript@@VBSScrapArrayAllocator@@@@@Z",
+        "?Register@VirtualMachine_14bdbe0@Internal@BSScript@@QEAAXIPEAVVariable@3@AEAV?$BSTSmartPointer@VStack@BSScript@@@@@Z",
+        "?QueueFunctionCall@VirtualMachine_14bdbe0@Internal@BSScript@@QEAA_NPEAVStack@3@AEBV?$BSTSmartPointer@VIFuncCallQuery@Internal@BSScript@@@@@Z",
+        "?getterWord@@3QBDB",
+        "?setterWord@@3QBDB",
+        "?accessorFailedFormat@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "?RemoveStack@VirtualMachine_14bdbe0@Internal@BSScript@@QEAAXPEAVStack@3@@Z",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ",
+        "??1?$BSTArray@VVariable@BSScript@@VBSScrapArrayAllocator@@@@QEAA@XZ",
+        "??1Variable@BSScript@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIFuncCallQuery@Internal@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

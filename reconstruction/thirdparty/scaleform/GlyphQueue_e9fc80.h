@@ -8,7 +8,10 @@
 // MinSlotSpace, FirstTexture, NumTextures, TextureWidth, TextureHeight, MaxSlotHeight, NumBandsInTexture, FenceWaitOnFullCache, SlotQueue, SlotQueueSize, ActiveSlots, Glyphs, Bands, NumUsedBands: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the two unk members are unnamed there too
 // Item, Link, Links, Heap, PerPage, Id, element, slot, other, index: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14230ae10.cpp:54 holds the same helper as ArrayUnsafeLH_POD::operator[] (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142470000_5_o2.cpp:177 (List::PushBack), :196 (List2::Clear), :202 (List2::PushBack), :210 (List2::PushFront)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142470000_5_o2.cpp:296 (GlyphSlot_Band::SetPrev), :297 (GlyphSlot_Band::SetNext), :305 (GlyphSlot_Active::SetPrev), :306 (GlyphSlot_Active::SetNext)
 // unk<offset>: GUESS(low); names chosen here
+// TrySlot: GUESS(low); the name in unmapped/support/GlyphCache_e9e430.h
 #pragma once
 
 #include <cstddef>
@@ -173,6 +176,8 @@ namespace Scaleform
             GlyphSlot* initNewSlot(GlyphBand* band, unsigned int x, unsigned int w);    // callee at 0xea0510
             GlyphNode* packGlyph(unsigned int w, unsigned int h, GlyphSlot* slot);      // callee at 0xea0f60
             GlyphNode* allocateNewSlot(unsigned int w, unsigned int h);                 // compared: 0xe9fc80
+            // Put a glyph into the first active slot that has room for it.
+            GlyphNode* TrySlot(unsigned int w, unsigned int h);                         // compared: 0xea02a0
 
             unsigned int                           MinSlotSpace;          // 00
             unsigned int                           FirstTexture;          // 04

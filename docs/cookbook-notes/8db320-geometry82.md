@@ -1,22 +1,28 @@
-# 0x8db320 Obj8db320::Obj8db320
+# 0x8db320 CombatPathRequestHover::CombatPathRequestHover
 
-<!-- tags: wall/register-schedule -->
+<!-- tags: wall/register-schedule, construct/constructor -->
 
-- Function: 0x8db320 Obj8db320::Obj8db320
-- Label: GUESS(low)
-- Outcome: unsolved
+- Function: 0x8db320 CombatPathRequestHover::CombatPathRequestHover
+- Label: EXE_RTTI
+- Outcome: fixed
 - Cause: register-allocation
-- Best score: 222/327 (aligned_matching_bytes)
-- Attempts: 6
+- Best score: 327/327
+- Attempts: two earlier give-up records
 
 ## What differed
 
-The best version matched the length but exchanged the source and destination registers.
+The source and the destination of the copy had exchanged registers.
 
 ## Spellings tried that did not help
 
-Tried an array copy constructor with separate bases, a counted pointer and typed path copies with member initialization.
+- A copy constructor with a written-out copy of each element.
+- Other layouts of the element, and the append written inside the loop.
 
 ## Spelling that fixed it
 
-Unsolved. The allocator call keeps both the source cursor and table storage live.
+The function is no copy constructor. It makes an array on the heap from one in scrap memory, with the converting constructor that
+the merged bscore/BSTArray_ce0a20.h already has.
+
+```cpp
+goals(a_goals)
+```

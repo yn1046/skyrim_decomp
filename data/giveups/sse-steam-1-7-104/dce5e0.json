@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdce5e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reused the script visitor and number formatter. Tested named value strings, a typed hash lookup and separate formatting and initialization bases."
+      ],
+      "still_differs": "At 83/1140 the size agrees but the saved visitor and reference decrement trade registers. The switch table prevents most automatic binding.",
+      "suspected_cause": "The writer may consume strings directly in some cases. Named temporaries restore the frame size while direct construction changes save locations.",
+      "best_similarity": 7.28,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
