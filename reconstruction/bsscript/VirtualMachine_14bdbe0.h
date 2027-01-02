@@ -48,7 +48,8 @@ constexpr std::size_t kMessageSize = 0x400;
 namespace BSScript
 {
     // Fills an array with the arguments of a script call.
-    // NOTE: the merged bsscript/IFunctionArguments.h has its own Variable and BSScrapArray, which cannot stand beside those of VirtualMachine.
+    // NOTE: the merged bsscript/IFunctionArguments.h cannot be included: the array header it brings defines BSTArrayHeapAllocator again
+    // (compiled together).
     class IFunctionArguments
     {
     public:

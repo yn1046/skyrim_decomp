@@ -7,7 +7,7 @@
 // 0x792650 ActorMover::BuildRequest
 // CI hash: 0x792650 ?BuildRequest@ActorMover@@SAXPEAVActor@@AEBV?$BSTSmartPointer@VBSPathingRequest@@@@AEBVBSPathingLocation@@MPEAVBSPathingAvoidNodeArray@@@Z
 // Adapted bodies: ActorMover::BuildRequest, from src/f4global/f4g_140f219a0.cpp:412 (the same function of a later game, CC0-1.0)
-// kOpensDoors, kUnk3, kUnk4, kUnk5, kUnk6, kSearchFlag5, parameters, rider, radius, attributes, handle, isFollower, lockData: GUESS(low)
+// kOpensDoors, kUnk3, kUnk4, kUnk5, kUnk6, kSearchFlag5, kFlyState5, parameters, rider, radius, attributes, handle, isFollower, lockData: GUESS(low)
 #include "ActorMover_792650.h"
 
 // What a request says about its actor. kUnkN is a bit whose meaning is not known.
@@ -17,10 +17,12 @@ constexpr std::uint32_t kUnk4 = 1 << 4;
 constexpr std::uint32_t kUnk5 = 1 << 5;
 constexpr std::uint32_t kUnk6 = 1 << 6;
 constexpr std::uint16_t kSearchFlag5 = 1 << 5;
+// A state of flight whose meaning is not known.
+constexpr std::uint32_t kFlyState5 = 5;
 
 // Fills in a request for a path from where the actor stands to a place: where it ends, what it keeps away from and
 // what the search has to know about the actor. Without a radius of its own the goal gets the default one, and without
-// that the largest number.
+// that the fallback, which is the largest float in the image.
 void ActorMover::BuildRequest(Actor* a_actor, const BSTSmartPointer<BSPathingRequest>& a_request, const BSPathingLocation& a_destination, float a_goalRadius, BSPathingAvoidNodeArray* a_avoidNodes)
 {
     a_request->start.location = g_pathing31df208->BuildFollowPath(a_actor);
@@ -53,7 +55,7 @@ void ActorMover::BuildRequest(Actor* a_actor, const BSTSmartPointer<BSPathingReq
         a_request->ClearIndexList();
     }
 
-    const float radius = (a_actor->GetFlyState() != 0 && a_actor->GetFlyState() != 5) ? a_actor->GetFlightRadius() :
+    const float radius = (a_actor->GetFlyState() != 0 && a_actor->GetFlyState() != kFlyState5) ? a_actor->GetFlightRadius() :
                                                                                          a_actor->Function685970() * g_radiusScale1b5be14;
     BSPathingActorAttributes& attributes = a_request->actorAttributes;
     attributes.radius = radius;

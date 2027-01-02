@@ -27,10 +27,12 @@ constexpr std::uint32_t kPropertyWriteOnly = 2;
 namespace BSScript
 {
     // The arguments of a call that takes none.
+    // NOTE: the merged bsscript/ZeroFunctionArguments.h cannot be included: it declares BSScrapArray as a class of its own, here it is an
+    // alias (compiled together).
     class ZeroFunctionArguments : public IFunctionArguments
     {
     public:
-        bool operator()(BSScrapArray<Variable>&) const override { return true; }  // 01
+        bool operator()(BSScrapArray<Variable>& a_args) const override;  // 01
     };
 
     // An unnamed property without a type, functions or a variable.
