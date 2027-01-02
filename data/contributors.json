@@ -538,8 +538,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 9,
-      "matched_bytes": 3023
+      "verified_matches": 21,
+      "matched_bytes": 6509
     },
     "tobincavanaugh": {
       "handle": "tobincavanaugh",
@@ -646,8 +646,8 @@
       "strikes": 0,
       "auto_merge_eligible": true,
       "label": null,
-      "verified_matches": 418,
-      "matched_bytes": 112610
+      "verified_matches": 420,
+      "matched_bytes": 114688
     }
   }
 }
