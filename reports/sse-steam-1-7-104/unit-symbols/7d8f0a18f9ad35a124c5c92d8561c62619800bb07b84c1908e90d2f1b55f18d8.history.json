@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7d8f0a18f9ad35a124c5c92d8561c62619800bb07b84c1908e90d2f1b55f18d8.json",
+  "versions": [
+    {
+      "sha256": "7d8f0a18f9ad35a124c5c92d8561c62619800bb07b84c1908e90d2f1b55f18d8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1399990@@YAXPEAUOwner_1399990@@GGG_K@Z",
+        "?g_logChannel_20d5020@@3IA",
+        "?LogFilter_1399990@@YA_NIH@Z",
+        "?LogConsoleEn_1399990@@YA_NXZ",
+        "?LogVerbosity_1399990@@YAHI@Z",
+        "?GetName_1308740@@YAPEBDPEAX@Z",
+        "?g_logFmt_1b00a10@@3QBDB",
+        "?LogConsole_12f8170@@YAXHPEBD0HH@Z",
+        "?LogSinkEn_1399990@@YA_NHI@Z",
+        "?LogSink_12f81e0@@YAXHPEBD0HH@Z",
+        "?Lock_13821f0@@YAXPEAULock139adf0@@@Z",
+        "?FindEntry_138ab20@@YAPEAUItem139b980@@PEAV?$FixedVector@UItem139b980@@$0BA@$00$00V?$GrowthAllocator@UItem139b980@@@@@impl@bnet@@AEBU?$pair@GG@std@@@Z",
+        "?RemoveByKey_1399800@@YAXPEAUItem139b980@@_K@Z",
+        "_Lock_shared_ptr_spin_lock",
+        "_Unlock_shared_ptr_spin_lock",
+        "?IsClosed@Connection_1399c90@@QEAA_NXZ",
+        "??0Buffer_1399c90@@QEAA@PEBG0@Z",
+        "?Send@Session_1399c90@@QEAAXUPacket_1399c90@@@Z",
+        "??$_Move_unchecked@PEAUItem139b980@@PEAU1@@std@@YAPEAUItem139b980@@PEAU1@00@Z",
+        "??1Payload139b980@@QEAA@XZ",
+        "?erase@?$FixedVector@UItem139b980@@$0BA@$00$00V?$GrowthAllocator@UItem139b980@@@@@impl@bnet@@QEAAPEAUItem139b980@@PEAU4@0@Z",
+        "?Compact_138dc70@@YAXPEAV?$FixedVector@UItem139b980@@$0BA@$00$00V?$GrowthAllocator@UItem139b980@@@@@impl@bnet@@@Z",
+        "?Unlock_1382250@@YAXPEAULock139adf0@@@Z",
+        "??1LockGuard139adf0@@QEAA@XZ",
+        "??1?$shared_ptr@USession_1399c90@@@std@@QEAA@XZ",
+        "??1Buffer_1399c90@@QEAA@XZ"
+      ]
+    }
+  ]
+}
