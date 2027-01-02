@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@7f7fffff": {
+      "rva": 25089704,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Init@CombatPathingGoalPolicyFindTargetLocation@@QEAAXPEAVCombatNavmeshSearch@@@Z": {
+      "rva": 8768736,
+      "size": 1124
+    },
+    "?Init@CombatPathingGoalPolicyStandard@@QEAAXPEAVCombatNavmeshSearch@@@Z": {
+      "rva": 9322160,
+      "size": null
+    },
+    "?fCombatTargetLocationMaxDistance@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34219040,
+      "size": null
+    },
+    "?g_pathing31df208@@3PEAVPathing@@EA": {
+      "rva": 52294152,
+      "size": null
+    },
+    "?Function4dab30@Pathing@@QEAA_NAEAVBSPathingLocation@@0@Z": {
+      "rva": 5090096,
+      "size": null
+    },
+    "?Function859230@CombatTargetLocationSearch@@QEAA_NPEAVCombatNavmeshSearch@@@Z": {
+      "rva": 8753712,
+      "size": null
+    },
+    "?fCombatTargetLocationPathingRadius@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34219088,
+      "size": null
+    },
+    "?fCombatAngleTolerance@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34213496,
+      "size": null
+    },
+    "?g_radiansPerDegree18121c8@@3MB": {
+      "rva": 25240008,
+      "size": null
+    },
+    "?SetPointToFace@BSPathingGoal@@QEAAXAEBVNiPoint3@@M_N@Z": {
+      "rva": 18658352,
+      "size": null
+    },
+    "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z": {
+      "rva": 13502848,
+      "size": null
+    },
+    "??2BSPathingAvoidNodeArray@@SAPEAX_K@Z": {
+      "rva": 1096176,
+      "size": null
+    },
+    "??0BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??1BSPathingAvoidNodeArray@@QEAA@XZ": {
+      "rva": 4640608,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?fCombatTargetLocationAvoidNodeRadiusOffset@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34219136,
+      "size": null
+    },
+    "?Add@?$BSTArray@VBSPathingAvoidNode@@VBSTArrayHeapAllocator@@@@QEAAIAEBVBSPathingAvoidNode@@@Z": {
+      "rva": 8785024,
+      "size": null
+    },
+    "?g_combatManager3254a78@@3PEAVCombatManager@@EA": {
+      "rva": 52775544,
+      "size": null
+    },
+    "?Function85fa50@SampleMap_85fa50@@QEAAXIPEAUSampleQuery85fa50@@@Z": {
+      "rva": 8780368,
+      "size": null
+    },
+    "??1BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@7f7fffff",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@CombatPathingGoalPolicyFindTargetLocation@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "rva": "0x85cce0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@CombatPathingGoalPolicyStandard@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "rva": "0x8e3eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fCombatTargetLocationMaxDistance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a2420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pathing31df208@@3PEAVPathing@@EA",
+        "rva": "0x31df208",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4dab30@Pathing@@QEAA_NAEAVBSPathingLocation@@0@Z",
+        "rva": "0x4dab30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function859230@CombatTargetLocationSearch@@QEAA_NPEAVCombatNavmeshSearch@@@Z",
+        "rva": "0x859230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fCombatTargetLocationPathingRadius@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a2450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fCombatAngleTolerance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a0e78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_radiansPerDegree18121c8@@3MB",
+        "rva": "0x18121c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetPointToFace@BSPathingGoal@@QEAAXAEBVNiPoint3@@M_N@Z",
+        "rva": "0x11cb430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "rva": "0xce0980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??2BSPathingAvoidNodeArray@@SAPEAX_K@Z",
+        "rva": "0x10b9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingAvoidNodeArray@@QEAA@XZ",
+        "rva": "0x46cf60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fCombatTargetLocationAvoidNodeRadiusOffset@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a2480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@VBSPathingAvoidNode@@VBSTArrayHeapAllocator@@@@QEAAIAEBVBSPathingAvoidNode@@@Z",
+        "rva": "0x860c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_combatManager3254a78@@3PEAVCombatManager@@EA",
+        "rva": "0x3254a78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function85fa50@SampleMap_85fa50@@QEAAXIPEAUSampleQuery85fa50@@@Z",
+        "rva": "0x85fa50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

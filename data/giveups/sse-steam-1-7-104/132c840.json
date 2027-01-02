@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x132c840",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "one crude draft beside the merged 0x132b5d0"
+      ],
+      "still_differs": "the list of tags and the way for short lists through a shared session",
+      "suspected_cause": "the constructor of the session",
+      "best_similarity": 14.05,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

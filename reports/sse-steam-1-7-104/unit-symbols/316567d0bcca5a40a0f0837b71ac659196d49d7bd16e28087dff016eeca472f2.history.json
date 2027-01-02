@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/316567d0bcca5a40a0f0837b71ac659196d49d7bd16e28087dff016eeca472f2.json",
+  "versions": [
+    {
+      "sha256": "316567d0bcca5a40a0f0837b71ac659196d49d7bd16e28087dff016eeca472f2",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__real@3c6a161e",
+        "__CxxFrameHandler3",
+        "?CalculateExactLOS@CombatUtilities@@SA_NPEAVActor@@PEAVTESObjectREFR@@AEBUNiPoint3@@2H@Z",
+        "?CalculateLOSLocation@Actor@@QEBA?AUNiPoint3@@W4LosLocation6a2830@@@Z",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "?GetCollisionFilterInfo@Actor@@QEAA?AUCollisionFilter6a2830@@XZ",
+        "??_7SpecificItemCollector@@6B@",
+        "?SetFilter@SpecificItemCollector@@QEAAXHAEBUCollisionFilter6a2830@@@Z",
+        "?g_vector19ba670@@3UhkVector4@@B",
+        "?g_tes32303b8@@3PEAVTES6a2830@@EA",
+        "?Pick@TES6a2830@@QEAAPEAVNiAVObject@@AEAUPickData6a2830@@@Z",
+        "?FindReferenceFor3D@TESObjectREFR@@SAPEAV1@PEAVNiAVObject@@@Z",
+        "??1SpecificItemCollector@@UEAA@XZ",
+        "??1hkpClosestRayHitCollector@@UEAA@XZ"
+      ]
+    }
+  ]
+}

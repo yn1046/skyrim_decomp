@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7a4e50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "spellings and order of the two limits",
+        "forms of the velocity and of the ring",
+        "the push as a member"
+      ],
+      "still_differs": "registers of the two limits; the end of the ring stays in a register",
+      "suspected_cause": "the merged unit 0x7a5390 was not used directly",
+      "best_similarity": 80.99,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

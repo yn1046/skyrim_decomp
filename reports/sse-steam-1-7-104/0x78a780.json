@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "3afddb88b6c9c0e545bf30ce7ebc296199f1da6b9c2066cf568fb583d02a747b",
+        "object_sha256": "c13a86539dc859b12072575d084af97d482cb6c958fc6312039cf291e436f34d",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSReadWriteLock.h",
@@ -47,7 +47,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "66523c31048ed409fcdb7d3fd77d0c7355fa3530",
+    "base_sha": "38d0bc831e180308b10dcce0b321cc27f2601289",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -58,7 +58,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "ad3bc1e467e8f1f43612872f22e98c93334417b5",
+    "head_sha": "9941f9eb5311f2474bf9d9755746b1a11e885c84",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -71,10 +71,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53306743366,
+    "run_id": 53360878016,
     "rva": "0x78a780",
     "schema": 2,
-    "source_sha256": "ef3799a59a078f75694a252622bac4dadd9fb8fa11fd621293b361cd882a1b8f",
+    "source_sha256": "c7f0605b806cfafec1630422cf3b7b83d97255ec891046a5443c51c81a321a14",
     "status": "pass",
     "symbols": [
       "?PopStackableEffects@ProcessLists@@QEAAXAEBQEAVBSTempEffect@@@Z"
@@ -110,7 +110,7 @@
         "candidate": {
           "code_section_sha256": "3ebb8e7cb734c0acf1ad8e482ed79c318de5bb377ef3f3b0ae82689f60cb4f43",
           "code_sections": 2,
-          "object_sha256": "3afddb88b6c9c0e545bf30ce7ebc296199f1da6b9c2066cf568fb583d02a747b"
+          "object_sha256": "c13a86539dc859b12072575d084af97d482cb6c958fc6312039cf291e436f34d"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -186,7 +186,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/ProcessLists_78a780.cpp",
-          "source_revision": "ef3799a59a078f75694a252622bac4dadd9fb8fa11fd621293b361cd882a1b8f"
+          "source_revision": "c7f0605b806cfafec1630422cf3b7b83d97255ec891046a5443c51c81a321a14"
         },
         "symbol_map_sha256": "f0e6b8717b3a148880cab26496dec0616b6a7f18a823bd34c9be934a69b55751",
         "target": {
@@ -199,7 +199,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/ProcessLists_78a780.cpp",
-    "digest": "ef3799a59a078f75694a252622bac4dadd9fb8fa11fd621293b361cd882a1b8f",
+    "digest": "c7f0605b806cfafec1630422cf3b7b83d97255ec891046a5443c51c81a321a14",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSReadWriteLock.h",

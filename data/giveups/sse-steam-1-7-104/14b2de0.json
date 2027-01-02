@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14b2de0",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "one first draft on own classes"
+      ],
+      "still_differs": "the callback pointer, the object with the argument and the release of the pointers are missing",
+      "suspected_cause": "the merged VirtualMachine_14b0e40.h has to be used",
+      "best_similarity": 32.01,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

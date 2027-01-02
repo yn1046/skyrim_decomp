@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6330a839cfed239201a3428e1721b6496dcc36f07c1869380a11ea8691343dc9.json",
+  "versions": [
+    {
+      "sha256": "6330a839cfed239201a3428e1721b6496dcc36f07c1869380a11ea8691343dc9",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?SetCallableFromTasklets1@VirtualMachine@Internal@BSScript@@UEAAXPEBD00_N@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??4BSFixedString@@QEAAAEAV0@PEBD@Z",
+        "?emptyStateName33d3aa8@@3VBSFixedString@@B",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?GetCRC32@@YAXAEAI_K@Z",
+        "?g_noTypeText1b2a520@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "?GetFunction@ObjectTypeInfo@BSScript@@QEBA_NAEBVBSFixedString@@AEAV?$BSTSmartPointer@VIFunction@BSScript@@@@_N@Z",
+        "?GetMemberFunction@ObjectTypeInfo@BSScript@@QEBA_NAEBVBSFixedString@@0AEAV?$BSTSmartPointer@VIFunction@BSScript@@@@_N@Z",
+        "?g_noFunctionText1b2a430@@3QBDB",
+        "?g_noStateFunctionText1b2a4b0@@3QBDB",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_noTypeStateText1b2a590@@3QBDB",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NonNullString@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIFunction@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

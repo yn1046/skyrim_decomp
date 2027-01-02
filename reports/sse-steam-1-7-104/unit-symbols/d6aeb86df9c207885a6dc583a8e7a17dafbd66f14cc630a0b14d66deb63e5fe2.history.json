@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d6aeb86df9c207885a6dc583a8e7a17dafbd66f14cc630a0b14d66deb63e5fe2.json",
+  "versions": [
+    {
+      "sha256": "d6aeb86df9c207885a6dc583a8e7a17dafbd66f14cc630a0b14d66deb63e5fe2",
+      "base": null,
+      "added": [
+        "__real@5f800000",
+        "__real@447a0000",
+        "__imp_GetTickCount",
+        "__CxxFrameHandler3",
+        "__real@3f000000",
+        "?ComputeCenterPoint@SpectatorPackage@@QEAAXXZ",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "__std_terminate",
+        "?Update@SpectatorPackage@@QEAAXPEAVActor@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?AddThreatFromActorToCombatTarget@SpectatorPackage@@QEAAXAEAVActor@@@Z",
+        "?fAISpectatorRememberThreatTimer@@3VSetting@@A",
+        "?DestructItems@?$BSTArray@USpectatorThreatInfo@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?IsKnockedDown@Actor@@QEBA_NXZ",
+        "?g_nullHandle219e55c@@3IB",
+        "?GetDetectionCalculatedValue@Actor@@QEAAHPEAV1@H@Z",
+        "?Update@SpectatorThreatInfo@@QEAAXXZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}
