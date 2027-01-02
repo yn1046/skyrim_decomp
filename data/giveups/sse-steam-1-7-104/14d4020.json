@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14d4020",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "temporaries as constants and as references",
+        "forms of IsArray"
+      ],
+      "still_differs": "the temporaries of the type have places of their own on the stack in the original",
+      "suspected_cause": "TypeInfo has a destructor or a copy of its own",
+      "best_similarity": 34.57,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

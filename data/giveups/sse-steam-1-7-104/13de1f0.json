@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13de1f0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "a draft with equal bytes on the merged request class, set aside in self-review"
+      ],
+      "still_differs": "the original tests the BOOL of WinHttpAddRequestHeaders for a negative value, which never happens",
+      "suspected_cause": "a mistake of the original; a source without that test does not match",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
