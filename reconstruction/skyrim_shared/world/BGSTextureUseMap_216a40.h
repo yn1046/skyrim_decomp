@@ -3,12 +3,13 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/bgstextureusemap.cpp:599
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/modelloader.cpp:2113
-// BGSTextureUseMap, CollectTexUseDataRecursive, ap3D, abCheckActors: SYMBOLS(fnv-x360-pdb)
+// BGSTextureUseMap, CollectTexUseDataRecursive: SYMBOLS(fnv-x360-pdb); read through the cited sibling file
+// ap3D, abCheckActors: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // BGSTextureUseMap::TextureUse: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR, TESBoundObject, objectReference, ObjectRefHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
 // The merged view of TESObjectREFR cannot be included here: it brings its own NiPoint3 and NiMatrix3.
 // kLeveledNPC: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); FormType::LeveledNPC there
-// TESObjectREFR::IsMarker: SYMBOLS(fnv-x360-pdb); the second cited sibling file has the member with the same test
+// TESObjectREFR::IsMarker: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); the second cited sibling file has the member with the same test and gives the symbol file as the source of its name
 // CreateRefHandle, GetBaseObject, TESBoundObject::IsMarker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Slot3B, Slot3C, Slot3D, Slot3E, Slot3F, Slot40, Slot41, HandleValueOf, a_ref, g_invalidHandle219e55c, g_leftOut21a3ec8, g_currentRef21a3f50, defaultUser, useMap, user, a_useMap, a_user, unk30: GUESS(low)
 // BSHandleRefObject, BSMapBase, BSPointerHandle, BSUntypedPointerHandle, BSShaderProperty, NiAVObject, NiNode, NiPointer, NiSourceTexture, TESForm: from the included headers, labelled there
@@ -57,8 +58,8 @@ static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "TESObjectREFR::
 
 extern const ObjectRefHandle g_invalidHandle219e55c;  // data at 0x219e55c; the handle that names nothing
 
-// The value of a reference's handle, or that of the empty handle without a reference. One is a new handle and the other a
-// constant, so what they have in common is the number.
+// The value of a reference's handle, or that of the empty handle without a reference. It is the number and not the handle
+// because the original fills in the caller's handle directly, without a second one in between.
 inline std::uint32_t HandleValueOf(TESObjectREFR* a_ref)
 {
     return a_ref ? a_ref->CreateRefHandle().value : g_invalidHandle219e55c.value;

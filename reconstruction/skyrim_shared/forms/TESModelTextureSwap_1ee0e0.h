@@ -2,7 +2,8 @@
 // Code origin: the walk follows the cited sibling function; declarations follow the community headers and the included merged headers.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesmodeltextureswap.cpp:85
-// TESModelTextureSwap, SwapTexturesRecurse, ap3D, apSwapMap, aiGeomIndex: SYMBOLS(fnv-x360-pdb)
+// TESModelTextureSwap, SwapTexturesRecurse: SYMBOLS(fnv-x360-pdb); read through the cited sibling file
+// ap3D, apSwapMap, aiGeomIndex: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // BGSTextureSet, ToShaderTextureSet: CRASHLOGGER_PDB(59818@2026.10.24)
 // TEX_SWAP: EXE_RTTI; partial view
 // TEX_SWAP::textureSet, TEX_SWAP::index3D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); members of AlternateTexture there
@@ -74,7 +75,7 @@ static_assert(offsetof(BSLightingShaderMaterialBase, textureSet) == 0x78, "BSLig
 class TESModelTextureSwap
 {
 public:
-    // guess: the counter is unsigned, like index3D of the alternate textures in the community header, although the sibling has a
-    // signed one. The key of the map is signed, so a look-up gets a converted copy of the counter.
+    // guess: the counter is unsigned, although the sibling has a signed one. The key of the map is signed, and the original looks
+    // up a converted copy of the counter; a counter of the key's own type would be passed on as it is.
     static bool SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, std::uint32_t& aiGeomIndex);  // compared: 0x1ee0e0
 };

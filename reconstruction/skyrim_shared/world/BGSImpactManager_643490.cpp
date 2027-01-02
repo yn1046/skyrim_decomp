@@ -5,6 +5,7 @@
 // 0x643490 BGSImpactManager::KnockAreaEffect
 // Adapted bodies: KnockAreaEffect, from the cited sibling file (CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d10000_a_f4_mbstarray-nipoint3copy.cpp:125
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d10000_b_f2.cpp:85 resembles ApplyActorKnockEffect (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // kMinMagnitude, sourceLocation, radiusSquared, player, actor, location, distance, distanceSquared, magnitude, i: GUESS(low)
 #include "BGSImpactManager_643490.h"
 
