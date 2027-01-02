@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's type information; the sibling sources named below; merged headers named below; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's type information; a sibling body named below; merged headers named below; the pinned image listing).
 // Code origin: written from the listing; the sort follows the sibling named below; declarations as labelled
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: ArrayQuickSortPartition, ArrayQuickSortRecursive, QuickSort and SetCameraPos from the sibling sources below (CC0-1.0); Swap follows bscore/FreeFunction_326a00.cpp
@@ -23,9 +23,6 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424b0000_7_f4_mbsscraparray-bstarrayheap-bstarray.cpp:673
 // The last three files have similar sort steps; they were not opened while drafting; nothing was adapted from them; CC0-1.0.
 // TESFullName, fullName, GetFullNameLength, GetFullName, TESModel, model, textures, addons, numTextures, numAddons: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view of TESModel
-// ActorState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
-// actorState: GUESS(low); the place of that base class in an actor
-// ActorState::Function11d5f80, a_direction, a_flag: GUESS(low); as in skyrim/ai/AIProcess_7237c0.h, and the same member as GetDirectionVector of momusdigital/f4_decomp@ac7151ed (CC0-1.0)
 // TESForm, BaseFormComponent: from the included headers, labelled there
 #pragma once
 
@@ -223,13 +220,6 @@ public:
 };
 static_assert(offsetof(TES, sky) == 0x100, "TES::sky offset");
 
-// How an actor moves.
-class ActorState
-{
-public:
-    void Function11d5f80(NiPoint3& a_direction, bool a_flag);  // callee at 0x11d5f80
-};
-
 class PlayerCharacter
 {
 public:
@@ -345,11 +335,7 @@ public:
     virtual void Unk_6D();  // 6D
     virtual void Unk_6E();  // 6E
     virtual NiAVObject* Get3D1(bool a_firstPerson) const;  // 6F
-
-    std::uint8_t unk008[0xB8];  // 008
-    ActorState   actorState;    // 0C0
 };
-static_assert(offsetof(PlayerCharacter, actorState) == 0xC0, "PlayerCharacter::actorState offset");
 
 // What the render passes need to know about the scene of this frame.
 struct SceneState34362c0
@@ -519,7 +505,7 @@ class Main
 {
 public:
     Sun* Function657c90();   // compared: 0x657c90
-    void Function65a400();   // compared: 0x65a400
+    void Function65a400();   // callee at 0x65a400
 
     std::uint8_t unk000[0x1D8];  // 000
     bool         unk1D8;         // 1D8

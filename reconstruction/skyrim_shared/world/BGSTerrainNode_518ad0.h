@@ -1,4 +1,4 @@
-// Source exposure: mixed (target listing; permitted sibling reconstruction; the public Fallout 4 decompilation f4_decomp).
+// Source exposure: mixed (target listing; permitted sibling reconstruction).
 // Code origin: adapted Fallout 4 body and target-checked declarations.
 // Adapted bodies: BGSTerrainNode::GetChunkForPoint and handle predicates from the cited CC0 sibling.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1407c0000_6_o2.cpp:6
@@ -7,8 +7,6 @@
 // BGSTerrainNode::manager, BGSTerrainNode::parent, BGSTerrainNode::nodeNumber, BGSTerrainNode::baseCellX, BGSTerrainNode::baseCellY: CRASHLOGGER_PDB(59818@2026.10.24)
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1407c0000_5_f4.cpp:977 (RHandleType::operator->, from ResourceHandle there)
-// BGSTerrainNode::BGSTerrainNode, GetLODFlag, apManager, apParent, asBaseCellX, asBaseCellY, aiLevel: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); src/f4staging/f4blk_1407c0000_4_f4.cpp:94
-// BGSTerrainManager: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSTerrainNode::UnloadData, BGSTerrainNode::CONTENT_TYPE: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim_shared/world/BGSQueuedObjectUpgrade_51b040.h
 // BGSDistantObjectBlock, BGSDistantTreeBlock: EXE_RTTI; the resources of the block and tree databases, as in the merged bssystem/EntryDB_246390.h
 // BGSTerrainNode::NodeState, BGSTerrainNode::kObjects, kTerrain, kTrees, kMap, kTerrainUnloaded, kTerrainStateMask, kObjectsUnloaded, kObjectStateMask, kTreesUnloaded, kTreeStateMask, BGSTerrainNode::SetNodeState, BGSTerrainNode::GetLevel, a_type, a_mask, a_state, a_viewPosition: GUESS(low)
@@ -19,7 +17,6 @@
 struct NiPoint2;
 struct NiPoint3;
 class BGSTerrainChunk;
-class BGSTerrainManager;
 class BGSDistantObjectBlock;
 class BGSDistantTreeBlock;
 namespace BSResource
@@ -51,9 +48,6 @@ template <class T>
 class RHandleType
 {
 public:
-    RHandleType() : pEntry(nullptr) {}
-    ~RHandleType();  // callees at 0x512840 for a terrain chunk, 0x506dd0 for an object block and 0x51a660 for a tree block
-
     // Reports whether the entry exists and holds a loaded or ready resource.
     bool IsLoaded() const { return pEntry && pEntry->IsLoaded(); }
     // Returns the loaded resource; the caller has checked that it is loaded.
@@ -83,8 +77,6 @@ public:
         kTreesUnloaded = 1 << 9,
         kTreeStateMask = 0x7 << 9
     };
-
-    BGSTerrainNode(BGSTerrainManager* apManager, BGSTerrainNode* apParent, short asBaseCellX, short asBaseCellY, unsigned aiLevel);  // compared: 0x5175a0
     void UnloadData(CONTENT_TYPE a_type);  // compared: 0x5186a0
     // Leaves only a_state set in one group of the state bits.
     void SetNodeState(NodeState a_mask, NodeState a_state)
@@ -104,7 +96,7 @@ public:
     bool GetStateBit(unsigned bit) const { return ((uiNodeState >> bit) & 1) != 0; }
     // Returns the indexed child, or null when the node has no children.
     BGSTerrainNode* GetChild(unsigned index) const { return pChildren ? &pChildren[index] : nullptr; }
-    BGSTerrainManager* manager;
+    void* manager;
     BSResource::RHandleType<BGSTerrainChunk> ChunkHandle;
     BSResource::RHandleType<BGSDistantObjectBlock> BlockHandle;
     BSResource::RHandleType<BGSDistantTreeBlock> TreeHandle;
@@ -117,10 +109,6 @@ public:
     short baseCellX;
     short baseCellY;
     float fFade;
-
-private:
-    // The bit that stands for the side of a node in cells, a power of two from 4 to 512.
-    static unsigned GetLODFlag(unsigned aiLevel);
 };
 static_assert(sizeof(BGSTerrainNode) == 0x50, "BGSTerrainNode size");
 static_assert(offsetof(BGSTerrainNode, pChildren) == 0x30, "pChildren offset");

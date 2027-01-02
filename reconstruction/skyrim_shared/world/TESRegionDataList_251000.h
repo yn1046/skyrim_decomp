@@ -1,16 +1,12 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling game-code declarations; sibling sources f4_decomp and f3_decomp, only named by the origin check; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling game-code declarations; sibling source f4_decomp, only named by the origin check; the pinned image listing).
 // Code origin: written from the pinned image listing; the list type and its helpers are taken from pull request 4148, commit 45c50e6b17, skyrim_shared/world/TESRegionObjectList_2588d0.h (same contributor, MIT).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: BSSimpleList::AddHead (after fo4-private@1b765c70 src/BSCore/BSSimpleList.h:112, through the merged skyrim/controls/TESDataHandler_1be500.h), BSSimpleList::IsEmpty, BSSimpleList::IsInList, BSSimpleList::RemoveHead, BSSimpleList::Remove, from pull request 4148, commit 45c50e6b17, skyrim_shared/world/TESRegionObjectList_2588d0.h (same contributor, MIT); BSSimpleList::~BSSimpleList (fo4-private@1b765c70 src/BSCore/BSSimpleList.h:66), through the same header
+// Adapted bodies: BSSimpleList::IsEmpty, BSSimpleList::IsInList, BSSimpleList::RemoveHead, BSSimpleList::Remove, from pull request 4148, commit 45c50e6b17, skyrim_shared/world/TESRegionObjectList_2588d0.h (same contributor, MIT); BSSimpleList::~BSSimpleList (fo4-private@1b765c70 src/BSCore/BSSimpleList.h:66), through the same header
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSSimpleList.h:66
-// Sibling source: fo4-private@1b765c70 src/BSCore/BSSimpleList.h:112 (BSSimpleList::AddHead)
 // Sibling source: fo4-private@1b765c70 src/Shared/Regions/TESRegionDataList.cpp:200
 // BSSimpleList: STANDIN SIBLING(fo4-private@1b765c70, author-permission)
 // m_item, m_pkNext, RemoveAll: SIBLING(fo4-private@1b765c70, author-permission)
-// AddHead: SIBLING(fo4-private@1b765c70, author-permission); operator new and the constructor as in the merged skyrim/controls/TESDataHandler_1be500.h
-// added: GUESS(low)
-// MemoryManager: from bscore/MemoryManager.h, labelled there
-// IsEmpty, IsInList, Next, RemoveHead, Remove, a_item, a_delete, a_data, node, previous, second: GUESS(low); our own names, no sibling body was opened for them
+// IsEmpty, IsInList, RemoveHead, Remove, a_item, a_delete, a_data, node, previous, second: GUESS(low); our own names, no sibling body was opened for them
 // TESRegionData, TESRegionData::GetType: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); reduced to the slots up to the one the lists call
 // Slot01, Slot02: GUESS(low); virtual slots the compared code does not call
 // RegionDataType: STANDIN GUESS(low); the name the merged skyrim_shared/world/TESRegionDataList_251400.h gives the kind of region data
@@ -20,42 +16,26 @@
 // TESRegionDataList::Function251000, TESRegionDataList::Function251130: GUESS(low); placeholder names, the owner follows from the layout, the call to Find and the place among the functions of the class
 // a_regionData, a_type, found, entry: GUESS(low)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e605f0.cpp:162 resembles BSSimpleList::RemoveHead (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f00000_6_o2.cpp:134 resembles BSSimpleList::operator new (found by the origin check; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00700000_o2.cpp:59286 resembles BSSimpleList::AddHead (found by the origin check; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f00000_d_o2.cpp:466 resembles BSSimpleList::AddHead (found by the origin check; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
-
-#include "bscore/MemoryManager.h"
 
 // A singly linked list whose first node is stored in place.
 template <class T>
 class BSSimpleList
 {
 public:
-    BSSimpleList() {}
-    // A node with a value and nothing after it.
-    explicit BSSimpleList(const T& a_item) : m_item(a_item), m_pkNext(nullptr) {}
-
-    // Nodes come from the game's allocator.
-    static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
-
     // Frees the nodes after this one, as the merged list destructor does.
     ~BSSimpleList() { RemoveAll(nullptr, nullptr); }
 
     // One copy per element type: 0x2515a0 for region data; the other units that use this template name theirs.
     void RemoveAll(void (*a_delete)(BSSimpleList*, void*), void* a_data);
 
-    // The node after this one, or null.
-    BSSimpleList* Next() const { return m_pkNext; }
-
     // True when no node holds a value.
     bool IsEmpty() const { return !m_pkNext && !m_item; }
 
     bool IsInList(const T& a_item) const;
-    void AddHead(const T& a_item);
     void RemoveHead(void (*a_delete)(BSSimpleList*, void*), void* a_data);
     void Remove(const T& a_item, void (*a_delete)(BSSimpleList*, void*), void* a_data);
 
@@ -73,18 +53,6 @@ inline bool BSSimpleList<T>::IsInList(const T& a_item) const
         }
     }
     return false;
-}
-
-// Puts a value in front; the value stored in place, if there is one, moves to a new second node.
-template <class T>
-inline void BSSimpleList<T>::AddHead(const T& a_item)
-{
-    if (m_item) {
-        BSSimpleList* added = new BSSimpleList(m_item);
-        added->m_pkNext = m_pkNext;
-        m_pkNext = added;
-    }
-    m_item = a_item;
 }
 
 // Drops the first value: the node stored in place takes over the content of the second node, which is freed.
