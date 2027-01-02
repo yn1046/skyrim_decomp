@@ -7,7 +7,7 @@
 // textureUsage, GRect, GImage, GImageInfo, image, targetWidth, targetHeight, releaseImage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ImageTexUsage, kWrap, format, width, height, pitch, data, dataSize, mipMapCount, colorMap, GColor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GAtomicInt: from GFxSpriteDef_d5a700.h, labelled there
-// GTextureMapRect, GTextureUpdateRect, AddRef, Release, GetRow, a_row: GUESS(low)
+// GTextureMapRect, GTextureUpdateRect, AddRef, Release: GUESS(low)
 #pragma once
 
 #include "GFxSpriteDef_d5a700.h"
@@ -113,9 +113,6 @@ static_assert(sizeof(GImageInfoBaseImpl) == 0x28, "GImageInfoBaseImpl size");
 class GImageBase
 {
 public:
-    // Gives the first pixel of a row.
-    std::uint8_t* GetRow(std::uint32_t a_row) { return data + a_row * pitch; }
-
     std::uint32_t      format;       // 00
     std::uint32_t      width;        // 04
     std::uint32_t      height;       // 08
