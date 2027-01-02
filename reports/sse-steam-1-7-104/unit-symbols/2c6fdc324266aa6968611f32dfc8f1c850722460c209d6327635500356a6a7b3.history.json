@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2c6fdc324266aa6968611f32dfc8f1c850722460c209d6327635500356a6a7b3.json",
+  "versions": [
+    {
+      "sha256": "2c6fdc324266aa6968611f32dfc8f1c850722460c209d6327635500356a6a7b3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetPropertyValue@VirtualMachine_14b3300@Internal@BSScript@@UEAA_NAEAV?$BSTSmartPointer@VObject@BSScript@@@@PEBDAEAVVariable@3@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?Function14b9360@@YA_NPEAXAEBV?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@PEBDAEAV1@AEAUPropertyTypeInfo@BSScript@@@Z",
+        "?missingPropertyMessage@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "?writeOnlyMessage@@3QBDB",
+        "??_7ZeroFunctionArguments@BSScript@@6B@",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?CallPropertyAccessor@VirtualMachine_14bdbe0@Internal@BSScript@@QEAA_N_NAEBV?$BSTSmartPointer@VObject@BSScript@@@@AEBVBSFixedString@@AEBVIFunctionArguments@3@PEAVVariable@3@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1IFunctionArguments@BSScript@@UEAA@XZ",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?unboundMessage14b3300@@3QBDB",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ",
+        "??1PropertyTypeInfo@BSScript@@QEAA@XZ",
+        "??1ZeroFunctionArguments@BSScript@@UEAA@XZ",
+        "??1NonNullString@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIFunction@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}
