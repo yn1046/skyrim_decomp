@@ -14,7 +14,7 @@
 
 // Tells whether two sides of the outline that do not touch cross each other. The line from the last point back to the
 // first one counts only when the polygon is to be closed.
-inline bool TESRegionPointList::SelfIntersects(bool abClosePolygon) const
+inline bool TESRegionPointList::SelfIntersects(bool a_closePolygon) const
 {
     if (iCount < 4) {
         return false;
@@ -27,7 +27,7 @@ inline bool TESRegionPointList::SelfIntersects(bool abClosePolygon) const
         bool quitOther = false;
         do {
             if (!nextOther) {
-                if (abClosePolygon && current != this) {
+                if (a_closePolygon && current != this) {
                     nextOther = this;
                 }
                 quitOther = true;
@@ -49,31 +49,31 @@ inline bool TESRegionPointList::SelfIntersects(bool abClosePolygon) const
 
 // Puts a point at the start of the outline and widens the bounds. A point is refused when it is nearer than the given
 // distance to the one at the start, or when a side of the outline would then cross another one.
-bool TESRegionPointList::Add(TESRegionPoint* apPoint, float afMaxDelta)
+bool TESRegionPointList::Add(TESRegionPoint* a_point, float a_maxDelta)
 {
-    if (!apPoint) {
+    if (!a_point) {
         return false;
     }
-    if (m_item && m_item->GetDistanceSquared(apPoint) < afMaxDelta * afMaxDelta) {
+    if (m_item && m_item->GetDistanceSquared(a_point) < a_maxDelta * a_maxDelta) {
         return false;
     }
-    AddHead(apPoint);
+    AddHead(a_point);
     if (SelfIntersects(false)) {
         RemoveHead(nullptr, nullptr);
         return false;
     }
     ++iCount;
-    if (apPoint->point.x < minimums.x) {
-        minimums.x = apPoint->point.x;
+    if (a_point->point.x < minimums.x) {
+        minimums.x = a_point->point.x;
     }
-    if (apPoint->point.y < minimums.y) {
-        minimums.y = apPoint->point.y;
+    if (a_point->point.y < minimums.y) {
+        minimums.y = a_point->point.y;
     }
-    if (apPoint->point.x > maximums.x) {
-        maximums.x = apPoint->point.x;
+    if (a_point->point.x > maximums.x) {
+        maximums.x = a_point->point.x;
     }
-    if (apPoint->point.y > maximums.y) {
-        maximums.y = apPoint->point.y;
+    if (a_point->point.y > maximums.y) {
+        maximums.y = a_point->point.y;
     }
     return true;
 }

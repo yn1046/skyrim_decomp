@@ -31,7 +31,8 @@ class BSUntypedPointerHandle
 {
 public:
     // A new handle names nothing and a copy names the same reference. The destructor is declared because the class has one of
-    // its own in the community headers. It clears the value there; a cleared value of a handle that goes away is never read.
+    // its own in the community headers. It clears the value there, which is left out here because
+    // the original does not do it: the value of a handle that goes away is never read again.
     BSUntypedPointerHandle() : value(0) {}
     BSUntypedPointerHandle(const BSUntypedPointerHandle& a_other) : value(a_other.value) {}
     ~BSUntypedPointerHandle() {}
