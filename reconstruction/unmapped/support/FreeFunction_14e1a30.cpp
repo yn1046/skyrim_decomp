@@ -1,10 +1,10 @@
-// Source exposure: mixed (the pinned image listing and its run-time type information; community declarations; CrashLogger PDB names; 2013 map names; through the included merged headers also FO4 PDB hints and sibling sources).
-// Code origin: original reconstruction from the pinned image listing; declarations and container templates from the included headers.
+// Source exposure: mixed (the pinned image listing and its run-time type information; community declarations; CrashLogger PDB names; 2013 map names; through the included merged headers and the merged units bsscript/BSTHashMap_14ca280.h, bssystem/UIntMap1f5830.cpp and unmapped/support/Map14e4080.cpp also FO4 PDB hints and sibling sources).
+// Code origin: original reconstruction from the pinned image listing; declarations and container templates from the included headers; the two Lookup specializations follow the merged bsscript/BSTHashMap_14ca280.h, bssystem/UIntMap1f5830.cpp and unmapped/support/Map14e4080.cpp.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x14e1a30 Function14e1a30
 // CI hash: 0x14e1a30 ?Function14e1a30@@YA_NPEAVLinkerProcessor@BSScript@@AEBV?$BSTSmartPointer@VIFunction@BSScript@@@@PEAULinkedObject_14e1a30@@@Z
-// Adapted bodies: none in this unit; container and smart-pointer bodies come from the included headers, labelled there.
+// Adapted bodies: BSTHashMap::Lookup specializations in the header follow bsscript/BSTHashMap_14ca280.h (this project), whose loop follows Map5414f0.cpp / Map7c82f0.cpp (MIT) and UIntMap3df830_3df830.cpp (CC0-1.0); container and smart-pointer bodies come from the included headers, labelled there.
 // PostFormattedError, a_severity, a_format, a_arg1, a_arg2, a_arg3, added, funcName, stateName, stateMap, existing, stateFound, message, previous: GUESS(low)
 #include "FreeFunction_14e1a30.h"
 
@@ -50,6 +50,7 @@ bool Function14e1a30(
 
         if (stateFound) {
             if (existing) {
+                // NOTE: original re-checks GetIsNative() in each else-if arm rather than nesting under the first check.
                 if (!existing->GetIsNative()) {
                     PostFormattedError(a_linker, BSScript::ErrorLogger::Severity::kWarning, g_duplicateFmt1b2e670, funcName.value, stateName.value, a_dest->name.value);
                     added = false;
