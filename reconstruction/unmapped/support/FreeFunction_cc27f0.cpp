@@ -23,7 +23,7 @@ void TestGsk(hkpCdBody* a_bodyA, hkpCdBody* a_bodyB, hkpCollisionInput* /*a_inpu
     aFromB.SetMulInverseMul(*motionA, *motionB);
 
     GskStartCache cache;
-    if (shapeB->type == kShapeTypeTriangle) {
+    if (shapeB->type == kTriangle) {
         cache.InitTriangle(shapeA, shapeB, aFromB);
     } else {
         cache.Init(shapeA, shapeB, aFromB);
