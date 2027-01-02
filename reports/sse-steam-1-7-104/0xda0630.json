@@ -25,7 +25,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "93e2a49a9274616933bc2e65346f89c9bee98fd6f13e6eb645312ef7b3400681",
+        "object_sha256": "3836d8bad2f7650883bc9020a13339e5721ae0b6374d4a8906b51118dbc8aa42",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/thirdparty/scaleform/GASColorProto_d9fa00.h",
@@ -39,7 +39,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "b90ce89a91aa477baa718a2d23a7f08d6aeb72d3",
+    "base_sha": "e83553bd20b2737c071d274d8a35e282b07aae3f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -50,7 +50,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "5cedae46067b7192254fd54295cff916b70658c4",
+    "head_sha": "4838dfa0f7b55f57547cee5ea6c870a914bb65a5",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -63,10 +63,10 @@
     "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53307335048,
+    "run_id": 53329891256,
     "rva": "0xda0630",
     "schema": 2,
-    "source_sha256": "89ac1860f2ca5b1fe7746ece592f34bebd87012ddf57d2eb9ec15db94ab3e4da",
+    "source_sha256": "92d605bebf187047f55f051b76ae4afe0f91fa1a78bb5a74269f5638190d8401",
     "status": "pass",
     "symbols": [
       "?Functionda0630@@YAXAEBVGASFnCall@@@Z"
@@ -102,7 +102,7 @@
         "candidate": {
           "code_section_sha256": "90b0f7f3d8294d887e783b2d2b8b58e2cb592f9ea16d19a431d015c02ac89a91",
           "code_sections": 1,
-          "object_sha256": "93e2a49a9274616933bc2e65346f89c9bee98fd6f13e6eb645312ef7b3400681"
+          "object_sha256": "3836d8bad2f7650883bc9020a13339e5721ae0b6374d4a8906b51118dbc8aa42"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -164,7 +164,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/FreeFunction_da0630.cpp",
-          "source_revision": "89ac1860f2ca5b1fe7746ece592f34bebd87012ddf57d2eb9ec15db94ab3e4da"
+          "source_revision": "92d605bebf187047f55f051b76ae4afe0f91fa1a78bb5a74269f5638190d8401"
         },
         "symbol_map_sha256": "aefe1ddf097195739cec77354a737e7db95e563de499a572de3f06a72f5a92bf",
         "target": {
@@ -177,7 +177,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/FreeFunction_da0630.cpp",
-    "digest": "89ac1860f2ca5b1fe7746ece592f34bebd87012ddf57d2eb9ec15db94ab3e4da",
+    "digest": "92d605bebf187047f55f051b76ae4afe0f91fa1a78bb5a74269f5638190d8401",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/thirdparty/scaleform/GASColorProto_d9fa00.h",

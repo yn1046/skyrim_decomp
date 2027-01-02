@@ -1,11 +1,14 @@
 // Source exposure: mixed (names and body from the sibling momusdigital/f4_decomp@ac7151ed; CrashLogger PDB names; project units; the pinned image listing).
-// Code origin: adapted from the sibling momusdigital/f4_decomp@ac7151ed; the adapted bodies are named in the .cpp.
+// Code origin: adapted from the sibling momusdigital/f4_decomp@ac7151ed; the adapted bodies are named in the .cpp, and BGSLoadFormBuffer::GetChanged is adapted here.
 // SPDX-License-Identifier: CC0-1.0
 // ScriptLocals, ScriptLocals::LoadGame, ScriptLocals::SetActionFlag, ScriptRunManager, ScriptRunManager::Instance, InitActionList, Script, TESForm, TESObjectREFR: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSLoadGameBuffer, BGSLoadFormData, BGSLoadFormBuffer, LoadDataEndian, LoadVariableSizedValue, LoadFormID, GetReference: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // masterScript, actionList, localList: CRASHLOGGER_PDB(59818@2026.10.24)
 // buffer, unk10, unk18, unk1C, unk20, bufferPosition, formID, size, uncompressedSize, unk0C, BGSLoadFormData::form, changeFlags, oldChangeFlags, BGSLoadFormData::flags, unk24, version: CRASHLOGGER_PDB(59818@2026.10.24)
 // form, flags: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BGSLoadFormBuffer::GetChanged: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// auiBit: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140140000_9_f4_mbstarray.cpp:11 (BGSLoadFormBuffer::GetChanged)
 // scriptEffectData, ScriptEffectData, effectStart, effectFinish, secondsElapsed, ActionObject: GUESS(low); chosen here, some after similar names of the sibling
 // SetVariableValue, ScriptVariable, ScriptVariable::id, ScriptVariable::value, VariableList342340, item, next, VariableInfo342340, unk00, kNoInfoIndex342340: GUESS(low); as bsscript/ScriptLocals_342340.h declares them
 // t_infoOwner_tls_0x628, t_info_tls_0x618, t_infoData_tls_0x608, t_infoIndex_tls_0x610, a_id, a_value: GUESS(low); as bsscript/ScriptLocals_342340.h declares them
@@ -95,6 +98,9 @@ public:
 // The buffer that a form is loaded from.
 class BGSLoadFormBuffer : public BGSLoadGameBuffer, public BGSLoadFormData
 {
+public:
+    // Whether the save holds the change with this bit number.
+    bool GetChanged(std::uint32_t auiBit) const { return ((changeFlags >> auiBit) & 1) != 0; }
 };
 
 // A form and what it did to the script.

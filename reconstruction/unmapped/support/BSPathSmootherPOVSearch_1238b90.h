@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // 0x1238b90 BSPathSmootherPOVSearch::Function1238b90
 // PathSmootherEnd::state, PathSmootherEnd::position, PathSmootherEnd::distance, PathSmootherEnd::unk14, PathSmootherEnd::unk30, PathSmootherEnd::unk34, PathSmootherEnd::unk38, PathSmootherEnd::unk40, PathSmootherEnd::operator new, PathSmootherPlacer::Function01: GUESS(low)
-// Allocate, CurrentScrapHeap: from bscore/ScrapHeapAllocator1d04c0.h, labelled there
+// Allocate, MemoryManager, Instance, GetThreadScrapHeap: from bscore/ScrapHeapAllocator1d04c0.h, labelled there
 // BSPathSmootherPOVSearch, buffer2E0, buffer2E8, start, goal, placer, PathSmootherEnd, PathSmootherPlacer, Function1238fb0, Function1239d30, Function123a350, Function123a7f0: from unmapped/support/BSPathSmootherPOVSearch_1238da0.h, labelled there
 // a_position, a_size: GUESS(low)
 // NiPoint3, g_zeroPoint331c458: from gamebryo/nimain/NiQuatTransform.h, labelled there
@@ -25,7 +25,7 @@ struct PathSmootherEnd
     // The ends come from the scrap heap of the running thread.
     static void* operator new(std::size_t a_size)
     {
-        return CurrentScrapHeap()->Allocate(a_size, 8);
+        return MemoryManager::Instance().GetThreadScrapHeap(0)->Allocate(a_size, 8);
     }
 
     std::int32_t  state;          // 00

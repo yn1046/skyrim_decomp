@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?WriteBehaviors_b2c940@@YAXPEAVhkbBehaviorGraph@@PEAXPEBDPEAVBehaviorWriter_b2c940@@PEAVhkStringMap@@@Z": {
+      "rva": 11716928,
+      "size": 323
+    },
+    "?find@hkCachedHashMap@@QEBAPEAUIteratorTag@@PEBD@Z": {
+      "rva": 11229008,
+      "size": null
+    },
+    "?isValid@hkCachedHashMap@@QEBAXAEAUhkBool@@PEAUIteratorTag@@@Z": {
+      "rva": 11230432,
+      "size": null
+    },
+    "?g_behaviorGraphClass@@3VhkClass@@B": {
+      "rva": 52804720,
+      "size": null
+    },
+    "?insert@hkCachedHashMap@@QEAAXPEBDPEAVhkbBehaviorGraph@@@Z": {
+      "rva": 11229968,
+      "size": null
+    },
+    "?g_referenceGeneratorClass@@3VhkClass@@B": {
+      "rva": 52808640,
+      "size": null
+    },
+    "?FindNodes_aefb90@@YAXPEBXPEAX1I1@Z": {
+      "rva": 11467664,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?WriteBehaviors_b2c940@@YAXPEAVhkbBehaviorGraph@@PEAXPEBDPEAVBehaviorWriter_b2c940@@PEAVhkStringMap@@@Z",
+        "rva": "0xb2c940",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?find@hkCachedHashMap@@QEBAPEAUIteratorTag@@PEBD@Z",
+        "rva": "0xab5750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?isValid@hkCachedHashMap@@QEBAXAEAUhkBool@@PEAUIteratorTag@@@Z",
+        "rva": "0xab5ce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_behaviorGraphClass@@3VhkClass@@B",
+        "rva": "0x325bc70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?insert@hkCachedHashMap@@QEAAXPEBDPEAVhkbBehaviorGraph@@@Z",
+        "rva": "0xab5b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_referenceGeneratorClass@@3VhkClass@@B",
+        "rva": "0x325cbc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindNodes_aefb90@@YAXPEBXPEAX1I1@Z",
+        "rva": "0xaefb90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

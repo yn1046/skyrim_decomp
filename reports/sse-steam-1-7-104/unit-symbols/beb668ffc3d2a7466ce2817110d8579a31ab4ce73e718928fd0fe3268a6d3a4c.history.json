@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/beb668ffc3d2a7466ce2817110d8579a31ab4ce73e718928fd0fe3268a6d3a4c.json",
+  "versions": [
+    {
+      "sha256": "beb668ffc3d2a7466ce2817110d8579a31ab4ce73e718928fd0fe3268a6d3a4c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@TESActorBaseData@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "??_R0?AVTESForm@@@8",
+        "??_R0?AVTESActorBaseData@@@8",
+        "__RTDynamicCast",
+        "?gBGSSaveLoadGame@@3PEAVBGSSaveLoadGame@@EA",
+        "?GetChange@BGSSaveLoadGame@@QEBA_NPEAVTESForm@@I@Z",
+        "?LoadVariableSizedValue@BGSLoadGameBuffer@@QEAAIXZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@III@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?LoadFormID@BGSLoadGameBuffer@@QEAA_NAEAI@Z",
+        "?LookupFormById@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVTESFaction@@@8",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

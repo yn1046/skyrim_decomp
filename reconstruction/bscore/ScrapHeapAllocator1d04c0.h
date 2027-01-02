@@ -1,7 +1,8 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; sibling symbol file names (the Fallout 4 program database), through bscore/MemoryManager.h; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; the shape follows the matched 0x1e7ce0 (reconstruction/bsscript/BSVMLoadTask_1e7ce0.cpp).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MemoryManager, GetThreadScrapHeap, ScrapHeap, Allocate, Deallocate: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only what the four functions use is declared, and the image passes GetThreadScrapHeap a zero argument the community header does not have
+// Instance: SYMBOLS(fo4-pdb); as in the merged bscore/MemoryManager.h
 // SetUpOnce, g_memoryManager, g_memoryManagerState, a_state, a_unk, CurrentScrapHeap: GUESS(low)
 // a_block: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ScrapHeapAllocator1d04c0, ScrapHeapAllocatorec9600, ScrapHeapAllocator1562640, Free: STANDIN GUESS(low); these three owners are not known, the functions leave their first argument unread
@@ -25,6 +26,7 @@ public:
 class MemoryManager
 {
 public:
+    static MemoryManager& Instance();
     void       SetUpOnce(std::uint32_t* a_state);         // callee at 0xcde810
     ScrapHeap* GetThreadScrapHeap(std::uint32_t a_unk);  // callee at 0xcdd7e0
 };
@@ -33,13 +35,19 @@ public:
 extern MemoryManager g_memoryManager;
 extern std::uint32_t g_memoryManagerState;
 
-// The scrap heap of the calling thread; sets the manager up first when that has not been done.
-inline ScrapHeap* CurrentScrapHeap()
+// The memory manager, set up first when that has not been done, as in bscore/MemoryManager.h.
+inline MemoryManager& MemoryManager::Instance()
 {
     if (g_memoryManagerState != 2) {
         g_memoryManager.SetUpOnce(&g_memoryManagerState);
     }
-    return g_memoryManager.GetThreadScrapHeap(0);
+    return g_memoryManager;
+}
+
+// The scrap heap of the calling thread; sets the manager up first when that has not been done.
+inline ScrapHeap* CurrentScrapHeap()
+{
+    return MemoryManager::Instance().GetThreadScrapHeap(0);
 }
 
 // Four allocators that hand blocks back to the thread's scrap heap.

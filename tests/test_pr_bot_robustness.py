@@ -3202,10 +3202,11 @@ class PoolTests(WorkDir):
         def sleep(_seconds):
             started.wait(10)
             clock[0] += pr_bot.RECORD_RETRY_EVERY + pr_bot.CLAIM_SWEEP_EVERY + pr_bot.PROBE_SWEEP_EVERY
+            clock[0] += pr_bot.TASK_SWEEP_EVERY_SECONDS
         with mock.patch.object(pr_bot, 'housekeeping', housekeeping), \
                 mock.patch.object(pr_bot.time, 'time', lambda: clock[0]):
             pr_bot.poll(bot, 0, sleep=sleep, rounds=3, refill_every=60)
-        self.assertEqual(due[0], (False, ['refill', 'records', 'claims', 'probes']))
+        self.assertEqual(due[0], (False, ['refill', 'records', 'claims', 'probes', 'tasks']))
         self.assertEqual(due[1], (True, ['records']))
 
     def test_housekeeping_has_its_own_tree_and_a_dry_run_keeps_slot_zero(self):
@@ -3254,6 +3255,87 @@ class PoolTests(WorkDir):
         with mock.patch.object(pr_bot, 'CLAIM_SWEEP_EVERY', 0):
             pr_bot.poll(bot, 0, sleep=lambda s: None, rounds=3)
         self.assertEqual(len(calls), 3)
+
+    def task_folders(self, *names, tree='tree', days=5):
+        made = []
+        for name in names:
+            folder = self.work / tree / '.local/tasks' / name
+            (folder / 'attempts/1').mkdir(parents=True)
+            (folder / 'attempts/1/report.json').write_text('{}')
+            then = time.time() - days * 86400
+            os.utime(folder, (then, then))
+            made.append(folder)
+        return made
+
+    def swept(self, open_prs=(), closed_lately=(), bot=None):
+        bot = bot or PoolTests.PoolBot(self.work)
+        asked = []
+
+        def gh_json(*args):
+            asked.append(args)
+            return [{'number': n} for n in (open_prs if 'open' in args else closed_lately)]
+        bot.gh_json = gh_json
+        return bot.sweep_tasks(self.work / 'state'), asked
+
+    def test_task_sweep_removes_only_old_folders_of_prs_closed_for_days(self):
+        head = 'a' * 8
+        gone = self.task_folders(f'prbot-1-{head}-0', f'prbot-1-{head}-0-vftable-x', f'.previous-1-{head}')
+        gone += self.task_folders(f'prbot-1-{head}-1', tree='tree-1')
+        kept = self.task_folders(f'prbot-2-{head}-0', f'prbot-3-{head}-0', f'prbot-base-pr1-{head}-0', 'mine')
+        kept += self.task_folders(f'prbot-1-{head}-7', days=1)
+        outside = self.work / 'outside'
+        outside.mkdir()
+        link = self.work / 'tree/.local/tasks' / f'prbot-1-{head}-9'
+        link.symlink_to(outside)
+        removed, asked = self.swept(open_prs=[2], closed_lately=[3])
+        self.assertEqual((removed, len(asked)), (4, 2))
+        self.assertFalse([f for f in gone if f.exists()])
+        self.assertFalse([f for f in (*kept, link, outside) if not f.exists()])
+
+    def test_task_sweep_keeps_what_a_pending_record_or_merge_needs(self):
+        kept = self.task_folders(*(f'prbot-{n}-{"a" * 8}-0' for n in (1, 2)))
+        gone = self.task_folders(f'prbot-4-{"a" * 8}-0')
+        for number, extra in ((1, {'merged': True}), (2, {}), (4, {'merged': True, 'recorded': True})):
+            state = pr_bot.State(self.work / 'state', number, 'a' * 40)
+            state.set('records', 'r')
+            state.set('summary', {'merge': True, 'pr': number, 'head': 'a' * 40, 'verdicts': {'0x10': 'matched'}})
+            for key, value in extra.items():
+                state.set(key, value)
+        self.assertEqual(self.swept()[0], 1)
+        self.assertEqual([f.exists() for f in (*kept, *gone)], [True, True, False])
+
+    def test_task_sweep_removes_nothing_when_the_prs_are_not_fully_known(self):
+        folder, = self.task_folders(f'prbot-1-{"a" * 8}-0')
+        with self.assertRaises(pr_bot.Stop):
+            self.swept(open_prs=range(5000, 6000))
+        bot = PoolTests.PoolBot(self.work)
+        bot.gh_json = mock.Mock(side_effect=pr_bot.GhFailure('gh failed'))
+        with self.assertRaises(pr_bot.GhFailure):
+            bot.sweep_tasks(self.work / 'state')
+        self.assertTrue(folder.exists())
+
+    def test_task_sweep_asks_github_nothing_without_old_folders_and_stops_in_time(self):
+        self.task_folders(f'prbot-1-{"a" * 8}-0', days=1)
+        self.assertEqual(self.swept(), (0, []))
+        self.task_folders(f'prbot-1-{"a" * 8}-1')
+        with mock.patch.object(pr_bot, 'TASK_SWEEP_MAX_SECONDS', -1):
+            self.assertEqual(self.swept()[0], 0)
+        self.assertEqual(self.swept()[0], 1)
+
+    def test_poll_sweeps_tasks_once_per_period_and_survives_a_failure(self):
+        calls = []
+
+        class Sweeping(PoolTests.PoolBot):
+            def sweep_tasks(self, directory):
+                calls.append(1)
+                raise pr_bot.Stop('gh failed')
+        bot = Sweeping(self.work)
+        bot.gh_json = lambda *a: []
+        pr_bot.poll(bot, 0, sleep=lambda s: None, rounds=3)
+        self.assertEqual(len(calls), 1)
+        with mock.patch.object(pr_bot, 'TASK_SWEEP_EVERY_SECONDS', 0):
+            pr_bot.poll(bot, 0, sleep=lambda s: None, rounds=3)
+        self.assertEqual(len(calls), 4)
 
     def test_idle_poll_sweeps_probe_prs_and_survives_a_failure(self):
         calls = []

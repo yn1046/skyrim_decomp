@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@358637bd": {
+      "rva": 28687792,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Update@MovementPathManagerAgentStaticAvoider@@UEAAXAEBUMovementPathManagerUpdateData@@AEAVMovementPathManagerAgentReturnData@@@Z": {
+      "rva": 18991584,
+      "size": 870
+    },
+    "?g_name3350af0@@3VBSFixedString@@A": {
+      "rva": 53807856,
+      "size": null
+    },
+    "?Function1250ec0@Obj1250cd0@@QEAAXAEBUNiPoint3@@0M@Z": {
+      "rva": 19205824,
+      "size": null
+    },
+    "?g_fAcceptableErrorRatio20d4468@@3VSetting@@A": {
+      "rva": 34423912,
+      "size": null
+    },
+    "?g_fDefaultAvoidNodeCost20d4480@@3VSetting@@A": {
+      "rva": 34423936,
+      "size": null
+    },
+    "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CE@@@@array_reserve@@6B@": {
+      "rva": 26716512,
+      "size": null
+    },
+    "?AddUninitialized@BSTArrayBase@@QEAAIAEBUIAllocatorFunctor@array_reserve@@II@Z": {
+      "rva": 13503008,
+      "size": null
+    },
+    "?g_bStaticAvoidanceTriggerMovementBlocked20d4408@@3VSetting@@A": {
+      "rva": 34423816,
+      "size": null
+    },
+    "?g_messageInterfaceName3350a40@@3VBSFixedString@@B": {
+      "rva": 53807680,
+      "size": null
+    },
+    "?instance@?$BSTSingletonExplicit@VMovementManager@@@@2PEAVMovementManager@@EA": {
+      "rva": 53807616,
+      "size": null
+    },
+    "??0BSPathingLocation@@QEAA@XZ": {
+      "rva": 18572736,
+      "size": null
+    },
+    "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV0@@Z": {
+      "rva": 18573648,
+      "size": null
+    },
+    "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 18574048,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "?g_fDefaultStaticAvoidNodeRadius20d4498@@3VSetting@@A": {
+      "rva": 34423960,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VMovementMessage@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 7056224,
+      "size": null
+    },
+    "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CE@@@@array_reserve@@UEAA@XZ": {
+      "rva": 9787328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@358637bd",
+        "rva": "0x1b5bdb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@MovementPathManagerAgentStaticAvoider@@UEAAXAEBUMovementPathManagerUpdateData@@AEAVMovementPathManagerAgentReturnData@@@Z",
+        "rva": "0x121c9e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_name3350af0@@3VBSFixedString@@A",
+        "rva": "0x3350af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1250ec0@Obj1250cd0@@QEAAXAEBUNiPoint3@@0M@Z",
+        "rva": "0x1250ec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fAcceptableErrorRatio20d4468@@3VSetting@@A",
+        "rva": "0x20d4468",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fDefaultAvoidNodeCost20d4480@@3VSetting@@A",
+        "rva": "0x20d4480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CE@@@@array_reserve@@6B@",
+        "rva": "0x197a960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddUninitialized@BSTArrayBase@@QEAAIAEBUIAllocatorFunctor@array_reserve@@II@Z",
+        "rva": "0xce0a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bStaticAvoidanceTriggerMovementBlocked20d4408@@3VSetting@@A",
+        "rva": "0x20d4408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_messageInterfaceName3350a40@@3VBSFixedString@@B",
+        "rva": "0x3350a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?instance@?$BSTSingletonExplicit@VMovementManager@@@@2PEAVMovementManager@@EA",
+        "rva": "0x3350a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b65c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV0@@Z",
+        "rva": "0x11b6950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0x11b6ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fDefaultStaticAvoidNodeRadius20d4498@@3VSetting@@A",
+        "rva": "0x20d4498",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VMovementMessage@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x6bab60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CE@@@@array_reserve@@UEAA@XZ",
+        "rva": "0x9557c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

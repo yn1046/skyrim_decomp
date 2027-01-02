@@ -21,6 +21,7 @@
 // BSTArrayAllocatorFunctor: EXE_RTTI; the vftable the inlined array constructor stores is the one the image's type information names BSTArrayAllocatorFunctor<BSScrapArrayAllocator>
 // OutfitItemCapture, OutfitItemCapture::outfit, OutfitItemCapture::self, OutfitItemCapture::level, ForEachOutfitItemGuess: GUESS(low); the names of reconstruction/skyrim_shared/inventory/InventoryChanges.h
 // ExtraDataList::GetLeveledItemIndex, ContainerItemExtra::SetHealthMult, ContainerItemExtra::GetHealthMult, InventoryChanges::AddLeveledObjects, InventoryChanges::AddOutfitItems, InventoryChanges::GetOwnerNPC, ContainerOf: GUESS(low)
+// ActorBaseOf, a_ref: GUESS(low)
 // TESObjectREFR::AsActor, BSSimpleList::IsEmptyNode, kActorFormType, kLeveledItemFormType, BSTArrayAllocatorFunctor::allocator, a_leveledIndex, a_extra, a_capture, a_functor, a_index, a_itemSize, a_newCount, a_oldCount, a_copyFrom, a_copyCount, a_allocator, a_healthMult, a_objects: GUESS(low)
 // TESForm::unk1B, TESForm::unk1C, TESBoundObject::unk20, TESLeveledList::unk14, TESActorBaseData::unk3C, TESNPC::unkA0, TESNPC::unk228, TESObjectREFR::unk20, Allocator: GUESS(low)
 #pragma once
@@ -143,6 +144,7 @@ public:
 template <class T>
 using BSScrapArray = BSTArray<T, BSScrapArrayAllocator>;
 
+// The common part of every record.
 class TESForm : public BaseFormComponent
 {
 public:
@@ -156,6 +158,7 @@ public:
 };
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
 
+// A form that can be placed in the world or carried.
 class TESBoundObject : public TESForm
 {
 public:
@@ -163,6 +166,7 @@ public:
 };
 static_assert(sizeof(TESBoundObject) == 0x30, "TESBoundObject size");
 
+// A set of items an actor wears.
 class BGSOutfit : public TESForm
 {
 public:
@@ -215,6 +219,7 @@ public:
 };
 static_assert(sizeof(TESLeveledList) == 0x28, "TESLeveledList size");
 
+// An item record that stands for the results of its leveled list.
 class TESLevItem : public TESBoundObject, public TESLeveledList
 {
 };
@@ -228,6 +233,7 @@ struct ContainerObject
     ContainerItemExtra* itemExtra;  // 10
 };
 
+// The part of a base object that lists what it contains.
 class TESContainer : public BaseFormComponent
 {
 public:
@@ -235,6 +241,7 @@ public:
     std::uint32_t     numContainerObjects;  // 10
 };
 
+// The stored numbers of an actor base.
 struct ACTOR_BASE_DATA
 {
     std::uint32_t actorBaseFlags;    // 00
@@ -291,6 +298,7 @@ class Actor;
 
 static_assert(sizeof(OBJ_REFR) == 0x20, "OBJ_REFR size");
 
+// An object placed in the world.
 class TESObjectREFR : public TESForm  // partial view: the members after data are left out
 {
 public:
@@ -306,6 +314,7 @@ public:
     OBJ_REFR     data;         // 40
 };
 
+// A reference that is a character or a creature.
 class Actor : public TESObjectREFR
 {
 };
@@ -313,6 +322,13 @@ class Actor : public TESObjectREFR
 inline Actor* TESObjectREFR::AsActor()
 {
     return formType == kActorFormType ? static_cast<Actor*>(this) : nullptr;
+}
+
+// The base of a reference when it is an actor.
+inline TESNPC* ActorBaseOf(TESObjectREFR* a_ref)
+{
+    Actor* actor = a_ref ? a_ref->AsActor() : nullptr;
+    return actor ? static_cast<TESNPC*>(a_ref->GetBaseObject()) : nullptr;
 }
 
 // The container of a reference's base object, or null without a reference.
@@ -324,12 +340,14 @@ inline TESContainer* ContainerOf(const TESObjectREFR* a_ref)
     return nullptr;
 }
 
+// The extra data of one stack of items; partial view without the fields, because other units add their own to it.
 class ExtraDataList
 {
 public:
     std::int32_t GetLeveledItemIndex();  // callee at 0x164e20
 };
 
+// All the stacks of one item in an inventory.
 class InventoryEntryData
 {
 public:
@@ -349,6 +367,7 @@ struct OutfitItemCapture
 };
 void ForEachOutfitItemGuess(BSTArray<TESForm*>* a_items, OutfitItemCapture& a_capture);  // callee at 0x23fa80
 
+// How the contents of an inventory differ from its container record.
 class InventoryChanges
 {
 public:
@@ -365,12 +384,7 @@ public:
     }
 
     // The base of the owner when it is an actor.
-    TESNPC* GetOwnerNPC() const
-    {
-        TESObjectREFR* ref = owner;
-        Actor* actor = ref ? ref->AsActor() : nullptr;
-        return actor ? static_cast<TESNPC*>(ref->GetBaseObject()) : nullptr;
-    }
+    TESNPC* GetOwnerNPC() const { return ActorBaseOf(owner); }
 
     BSSimpleList<InventoryEntryData*>* entryList;    // 00
     TESObjectREFR*                     owner;        // 08

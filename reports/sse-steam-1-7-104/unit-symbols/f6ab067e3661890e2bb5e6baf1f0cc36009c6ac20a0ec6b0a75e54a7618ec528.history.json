@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f6ab067e3661890e2bb5e6baf1f0cc36009c6ac20a0ec6b0a75e54a7618ec528.json",
+  "versions": [
+    {
+      "sha256": "f6ab067e3661890e2bb5e6baf1f0cc36009c6ac20a0ec6b0a75e54a7618ec528",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function8e18b0@@YAXPEAVCombatPathBuilder_8e18b0@@@Z",
+        "??0ExpiredNavmeshesAutoReadLock@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?Function11b6fc0@@YA_NPEBVBSPathingLocation@@AEAUNavMeshTrianglePoint@@@Z",
+        "?g_partialPathDistance_8e18b0@@3MA",
+        "?Function8e4e70@CombatPathRequest_8e18b0@@QEAAXPEAUCombatPathSearch_8e18b0@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "??0BSPathingLocation@@QEAA@AEBV0@@Z",
+        "?niPointZero@@3VNiPoint3@@B",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??0BSPathingNode@@QEAA@AEBVBSPathingLocation@@AEBVNiPoint3@@@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "?Function8df780@@YA_NPEAVCombatPathBuilder_8e18b0@@PEAUCombatPathSearch_8e18b0@@@Z",
+        "??1BSPathingNode@@QEAA@XZ",
+        "?AddVirtualPathingNode@BSPathingSolution@@QEAAIAEBVBSPathingLocation@@@Z",
+        "?SetLoadedVirtualNodeIndices@BSPathingSolution@@QEAAXHH@Z",
+        "?Function11b6ae0@@YAXPEAVBSPathingLocation@@AEBV1@@Z",
+        "?Deallocate@EdgeStorage_8e18b0@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1ExpiredNavmeshesAutoReadLock@@QEAA@XZ",
+        "??1EdgeArray_8e18b0@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

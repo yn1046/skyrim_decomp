@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bad8dce031b4991d594ee975f478f7d589cd99344994197dd4eefb93c4dd7384.json",
+  "versions": [
+    {
+      "sha256": "bad8dce031b4991d594ee975f478f7d589cd99344994197dd4eefb93c4dd7384",
+      "base": null,
+      "added": [
+        "__real@3f86bca2",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "?Function596780@@YAXXZ",
+        "?g_pendingReset_3210fc4@@3_NA",
+        "?g_pendingHead_3210eb8@@3PEAUPendingNode_596780@@EA",
+        "??1Content125ac80@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_entries_3210ed0@@3UEntryArray_596780@@A",
+        "?g_mgr_32049c0@@3PEAUTable5f3e70@@EA",
+        "?CancelHandle_5f6ab0@@YAXPEAUTable5f3e70@@PEBX@Z",
+        "?g_handle_3210ef8@@3PEBXEB",
+        "??1String_596780@@QEAA@XZ",
+        "?FreeArray_ce0ed0@@YAXPEAUEntryArray_596780@@@Z",
+        "?g_handle_20b43b8@@3PEBXEB",
+        "?ClearWork1_597d50@@YAXXZ",
+        "?g_handle_20b43c0@@3PEBXEB",
+        "?ClearWork2_5985d0@@YAXXZ",
+        "?g_progressTable_31e0138@@3PEAVProgressTable_596780@@EA",
+        "?GetProgress@ProgressTable_596780@@QEAAMPEBX@Z",
+        "??$_Emplace_reallocate@AEBTEventArg_596780@@@?$vector@TEventArg_596780@@V?$allocator@TEventArg_596780@@@std@@@std@@QEAAPEATEventArg_596780@@QEAT2@AEBT2@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?DispatchEvent_15bb460@@YAXIPEAXI@Z",
+        "?Function5f3e70@@YAHPEAUTable5f3e70@@PEBX@Z",
+        "?g_lastPercent_3210fb8@@3IA",
+        "?Report597ee0@@YAXII@Z",
+        "?g_lastPercent_3210fbc@@3IA",
+        "?Report598760@@YAXII@Z",
+        "??1?$vector@TEventArg_596780@@V?$allocator@TEventArg_596780@@@std@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

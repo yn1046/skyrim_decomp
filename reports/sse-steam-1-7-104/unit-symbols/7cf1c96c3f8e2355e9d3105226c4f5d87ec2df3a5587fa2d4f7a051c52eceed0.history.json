@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7cf1c96c3f8e2355e9d3105226c4f5d87ec2df3a5587fa2d4f7a051c52eceed0.json",
+  "versions": [
+    {
+      "sha256": "7cf1c96c3f8e2355e9d3105226c4f5d87ec2df3a5587fa2d4f7a051c52eceed0",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?Function1189430@Renderer_1189430@@QEAAXXZ",
+        "?Resize@ObjectArrayA_1189430@@QEAAXPEBX_K@Z",
+        "?Resize@ObjectArrayB_1189430@@QEAAXPEBX_K@Z",
+        "?ReleasePending@Renderer_1189430@@QEAAXXZ",
+        "?NotifyTextureHandlers_1189430@@YAXPEAVTexture_1189430@@I@Z",
+        "?ReleaseLater@Renderer_1189430@@QEAAXPEAVComObject_1189430@@@Z",
+        "?NotifyHandlers@RenderTarget_1189430@@QEAAXI@Z"
+      ]
+    }
+  ]
+}
