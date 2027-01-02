@@ -10,7 +10,8 @@
 // GFxASCharacter::GetBounds, GFxASCharacter::AddRef, GFxASCharacter::refCount, GFxASCharacter::parent: GUESS(low) STANDIN
 // GFxCharacterHandle: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxMovieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named here
-// GFxCharacterHandle::ResolveCharacter, GFxASCharacter::Release: CRASHLOGGER_PDB(59818@2026.10.24)
+// ResolveCharacter, Release: CRASHLOGGER_PDB(59818@2026.10.24); there GFxValue::ObjectInterface::ResolveCharacter and GRefCountNTSImpl::Release
+// GFxCharacterHandle::ResolveCharacter, GFxASCharacter::Release: GUESS(low) STANDIN; the classes that have them here
 // Concatenate_d6e3e0, ColorTransformObject_da3e50: from unmapped/support/FreeFunction_da3e50.h; labelled there
 // Adapted bodies, MIT and treated as adapted: CollectedPtr::~CollectedPtr, shaped like CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GPtr.h:77.
 #pragma once

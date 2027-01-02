@@ -22,7 +22,8 @@
 // ObjectstoAcquire: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hRef, pObject, bSteal, bKill: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/ActorProcess_726820.h
 // iAmount, ObjectRefHandle::handle: STANDIN GUESS(low); as in the merged skyrim/ai/ActorProcess_726820.h
-// ObjectRefHandle, Actor::actorState1, GetSitSleepState, GetActorBase: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ObjectRefHandle, Actor::actorState1, GetSitSleepState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GetActorBase: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a member of Actor there
 // ActorPackage::Clear: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/ActorProcess_6eac50.h
 // GetCurrentPackage: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESForm, FormType, FormType::NPC, TESForm::formType: from skyrim_shared/forms/TESForm.h, labelled there

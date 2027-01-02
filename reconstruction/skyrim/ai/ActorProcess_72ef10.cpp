@@ -4,7 +4,7 @@
 // 0x72ef10 ActorProcess::CheckforNewPackage_MiddleHigh
 // CI hash: 0x72ef10 ?CheckforNewPackage_MiddleHigh@ActorProcess@@QEAA_NPEAVActor@@_N@Z
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh-root-includes.json
-// Adapted bodies: none in this file; BSSimpleList::~BSSimpleList, GetItem, RemoveAll, RemoveHead, IsEmpty and Remove are in ActorProcess_72ef10.h, which names their sources
+// Adapted bodies: none in this file; BSSimpleList::~BSSimpleList, RemoveAll, RemoveHead, IsEmpty and Remove are in ActorProcess_72ef10.h, which names their sources
 #include "ActorProcess_72ef10.h"
 
 // An actor that stands, sits or sleeps looks for another package; when one is found, the objects it wanted are dropped and a
