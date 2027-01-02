@@ -29,6 +29,7 @@
 // a_isStealing, a_setOwner, a_removeOwner: GUESS(low); after abStealing, abowner and abRemoveOwnership in the code of the cited sibling body
 // Function23a960, AsActor, GetFormFlag, kActorFormType, ItemsInList, GetFirstExtraList, FindEntry, a_bit, a_size, a_charge, a_changes, a_extra, a_extraList, a_node, a_unk2, a_extraNode, a_isLast, a_isRestart, a_keepQuestItems, a_moveTo, a_reference, a_dropLocation, a_rotation, a_refFormID, unk*: GUESS(low)
 // searching, node, extraNode, extra, ref, lock: GUESS(low); locals, like entry of FindEntry and count of ItemsInList
+// ExtraDataList::GetLeveledItem, ExtraDataList::Function16eca0, InventoryEntryData::GetCountDelta, InventoryEntryData::SetCountDelta, InventoryChanges::Function23c830: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -193,6 +194,8 @@ public:
     BSPointerHandle<TESObjectREFR> GetReferenceHandle() const;  // callee at 0x164c80; the merged ExtraDataList_164c80 has the result as a parameter
     void SetCharge(float a_charge);  // callee at 0x160960
     void RemoveCharge();             // callee at 0x16e890
+    BSExtraData* GetLeveledItem() const;  // callee at 0x164830
+    void Function16eca0();           // callee at 0x16eca0; takes out the record that GetLeveledItem finds
     bool IsQuestItem() const;        // callee at 0x172d30
     std::int16_t GetCount() const;   // callee at 0x1648f0
     std::uint32_t CountNodes();      // callee at 0x17ee40
@@ -302,8 +305,13 @@ public:
     static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
 
     InventoryEntryData(TESBoundObject* a_object, std::int32_t a_count);  // callee at 0x227ef0
+    ~InventoryEntryData();                                               // callee at 0x228110
 
     void SetCharge(float a_charge, InventoryChanges* a_changes, ExtraDataList* a_extraList);  // compared: 0x229a20
+
+    // How many items more or less than in the container.
+    std::int32_t GetCountDelta() const { return countDelta; }
+    void SetCountDelta(std::int32_t a_count) { countDelta = a_count; }
 
     // The extra data of the first stack, or none.
     ExtraDataList* GetFirstExtraList() const { return extraLists ? extraLists->m_item : nullptr; }
@@ -369,6 +377,7 @@ public:
         ExtraDataList* a_extraList, TESObjectREFR* a_moveTo, const NiPoint3* a_dropLocation, const NiPoint3* a_rotation);  // callee at 0x22da70
 
     void InitScripts();  // compared: 0x232ac0
+    void Function23c830();  // compared: 0x23c830
     void SetFavorite(InventoryEntryData* a_entry, ExtraDataList* a_extra);  // compared: 0x2374c0
 
     void Function22cd20(InventoryEntryData* a_entry, bool a_unk2);  // callee at 0x22cd20
