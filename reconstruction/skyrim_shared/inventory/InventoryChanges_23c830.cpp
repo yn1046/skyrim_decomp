@@ -15,6 +15,7 @@ void InventoryChanges::Function23c830()
         owner->AddChange(kLeveledInventory);
     }
 
+    // An empty list is one node with neither an entry nor a next node. A node that has lost only its entry ends the walk too.
     BSSimpleList<InventoryEntryData*>* entryNode = entryList;
     while (entryNode && !entryNode->IsEmpty()) {
         InventoryEntryData* const entry = entryNode->m_item;

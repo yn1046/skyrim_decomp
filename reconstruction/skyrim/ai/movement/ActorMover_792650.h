@@ -1,5 +1,5 @@
 // Source exposure: mixed (community headers, CrashLogger PDB names, sibling sources and a sibling symbol map through the included header; a Fallout 4 sibling body; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing, corrected after the cited sibling body was read; names as labelled below
+// Code origin: declarations; BuildRequest is adapted in part, as the .cpp says; otherwise from the pinned image listing, corrected after the cited sibling body was read; names as labelled below
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // The adapted body of ActorMover::BuildRequest: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)

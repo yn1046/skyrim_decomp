@@ -1,7 +1,8 @@
-// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; sibling sources; the 2013 linker map of this game; the image's run-time type information; the sources of the included headers).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; sibling sources, fo4-private among them through a merged header; the 2013 linker map of this game; the image's run-time type information; the sources of the included headers).
 // Code origin: original reconstruction from the pinned image listing, with adapted bodies as listed below; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: BSTSmartPointerIntrusiveRefCount and BSTSmartPointer, from the merged bscore/BSTSmartPointer_739a40.h; that header has no converting constructor and an implicit copy constructor, so the class is declared here with both constructors as the 2013 map has them
+// SPDX-License-Identifier: LicenseRef-Author-Permission
+// Adapted bodies: BSTSmartPointerIntrusiveRefCount and BSTSmartPointer, from the merged bscore/BSTSmartPointer_739a40.h; that header has no converting constructor and an implicit copy constructor, so the class is declared here with both constructors as the 2013 map has them; the constructors of SubtitleArray::Iterator, from the merged bscore/ErasableArray984de0.h, which follows the iterator of the merged bscore/ErasableArray190370.h
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1404f0000_a_f4.cpp:308 (TOPIC_INFO_RESULT_SCRIPT, DialogueItem::RunResult and AIProcess::ClearLipAnim, declarations; names only)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140580000_d_f4.cpp:398 (ACTOR_ACTION_TYPE and BGSScene::EvaluateProgressionFlag, declarations; names only)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1404e0000_5_o2.cpp:661 resembles BSString::c_str (read after drafting; nothing was adapted from it; CC0-1.0)
@@ -43,8 +44,9 @@
 // BSPointerHandle, BSUntypedPointerHandle, BSHandleRefObject, GetHandle: from skyrim_shared/refs/BSPointerHandle_5e4540.h; TESForm, FormType: from skyrim_shared/forms/TESForm_2e1810.h; BSIntrusiveRefCounted: from bscore/BSIntrusiveRefCounted.h; SettingT: from bsmain/Setting_86b5d0.h; labelled there
 // SubtitleInfo, SubtitleInfo::subtitle, targetDistance, forceDisplay, SubtitleManager::subtitles, SubtitleManager::lock, currentSpeaker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); SubtitleInfo has one unnamed word at 04 here
 // SubtitleManager::CreateHUDSubtitleMessage: CRASHLOGGER_PDB(59818@2026.10.24)
-// SubtitleArray, SubtitleArray::Iterator, SubtitleArray::Erase, SubtitleArray::empty, SubtitleArray::begin, SubtitleArray::end: GUESS(low) STANDIN; the community header has a BSTArray there. The merged bscore/ErasableArray984de0.h compares the callee on an element whose type was not known
-// SubtitleManager::kClearText, MenuTopicManager::IsMenuOpen, a_kind, a_text, a_item, a_other, a_where, item: GUESS(low)
+// SubtitleArray::Iterator, SubtitleArray::Iterator::Iterator, SubtitleArray::Iterator::item, SubtitleArray::Erase: SIBLING(fo4-private@1b765c70, author-permission); as in the merged bscore/ErasableArray984de0.h
+// SubtitleArray, SubtitleArray::empty, SubtitleArray::begin, SubtitleArray::end: GUESS(low) STANDIN; the community header has a BSTArray there. The merged bscore/ErasableArray984de0.h compares the callee on an element whose type was not known
+// SubtitleManager::kClearText, MenuTopicManager::IsMenuOpen, a_kind, a_text, a_item, a_other, a_where: GUESS(low)
 // TESObjectREFR::IsActor: GUESS(low); after TESForm::IsActor of the merged skyrim/ai/Actor.h
 // IUIMessageData: EXE_RTTI; forward-declared only
 // BSSpinLock: from bscore/BSSpinLockGuard_9c2260.h, labelled there
@@ -255,7 +257,7 @@ public:
         SubtitleInfo* item;  // 00
     };
 
-    // Takes a line out and returns the position of the one that followed it.
+    // Takes a line out and returns the position of the one that followed it, which names nothing when the array is empty then.
     Iterator Erase(Iterator a_where);  // callee at 0x984de0
 
     bool     empty() const { return size == 0; }
