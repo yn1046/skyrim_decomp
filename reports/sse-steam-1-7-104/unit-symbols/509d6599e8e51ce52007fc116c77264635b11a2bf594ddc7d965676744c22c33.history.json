@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/509d6599e8e51ce52007fc116c77264635b11a2bf594ddc7d965676744c22c33.json",
+  "versions": [
+    {
+      "sha256": "509d6599e8e51ce52007fc116c77264635b11a2bf594ddc7d965676744c22c33",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@3ae4c37c",
+        "__real@40000000",
+        "?Function15831c0@ImageSpaceEffectGetHit@@QEAA_NXZ",
+        "?g_param0@@3MA",
+        "?g_param1@@3MA",
+        "?g_getHitState@@3PEAUGetHitState_15831c0@@EA",
+        "?g_time@@3MA",
+        "?Function152b170@ShaderParam152b170@@QEAAXHMMMM@Z",
+        "__libm_sse2_sincosf_",
+        "?g_param2@@3MA"
+      ]
+    }
+  ]
+}

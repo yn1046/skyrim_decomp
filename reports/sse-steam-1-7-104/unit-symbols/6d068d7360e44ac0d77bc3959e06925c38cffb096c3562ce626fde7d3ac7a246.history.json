@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6d068d7360e44ac0d77bc3959e06925c38cffb096c3562ce626fde7d3ac7a246.json",
+  "versions": [
+    {
+      "sha256": "6d068d7360e44ac0d77bc3959e06925c38cffb096c3562ce626fde7d3ac7a246",
+      "base": null,
+      "added": [
+        "__C_specific_handler",
+        "__scrt_is_nonwritable_in_current_image",
+        "?g_currentImageHeader@@3UPeDosHeader@@A"
+      ]
+    }
+  ]
+}

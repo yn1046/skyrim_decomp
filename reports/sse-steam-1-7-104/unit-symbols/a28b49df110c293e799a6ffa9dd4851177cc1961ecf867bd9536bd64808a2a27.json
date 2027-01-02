@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?MapRange@PageTable_1190ce0@@QEAA_NPEAX_K@Z": {
+      "rva": 18416960,
+      "size": 1011
+    },
+    "?Allocate@Starter_1190ce0@@QEAAPEAX_K0@Z": {
+      "rva": 18416768,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    },
+    "?UnmapRange@PageTable_1190ce0@@QEAAXPEAX_K@Z": {
+      "rva": 18418912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?MapRange@PageTable_1190ce0@@QEAA_NPEAX_K@Z",
+        "rva": "0x1190540",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@Starter_1190ce0@@QEAAPEAX_K0@Z",
+        "rva": "0x1190480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnmapRange@PageTable_1190ce0@@QEAAXPEAX_K@Z",
+        "rva": "0x1190ce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

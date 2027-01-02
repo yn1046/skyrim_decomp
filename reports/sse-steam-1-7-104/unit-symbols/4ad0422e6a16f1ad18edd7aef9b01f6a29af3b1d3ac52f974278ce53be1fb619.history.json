@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4ad0422e6a16f1ad18edd7aef9b01f6a29af3b1d3ac52f974278ce53be1fb619.json",
+  "versions": [
+    {
+      "sha256": "4ad0422e6a16f1ad18edd7aef9b01f6a29af3b1d3ac52f974278ce53be1fb619",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?CalculateCameraViewProj@State@BSGraphics@@QEBAXAEAUXMMATRIX@DirectX@@00AEBVNiPoint3@@11AEBUNiFrustum@@@Z",
+        "__xmm@80000000800000008000000080000000",
+        "?MatrixMultiply@@YQ?AUXMMATRIX@DirectX@@U12@AEBU12@@Z"
+      ]
+    }
+  ]
+}

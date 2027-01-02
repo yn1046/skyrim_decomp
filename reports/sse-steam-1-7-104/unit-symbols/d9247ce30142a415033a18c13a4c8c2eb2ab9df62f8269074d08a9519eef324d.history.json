@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d9247ce30142a415033a18c13a4c8c2eb2ab9df62f8269074d08a9519eef324d.json",
+  "versions": [
+    {
+      "sha256": "d9247ce30142a415033a18c13a4c8c2eb2ab9df62f8269074d08a9519eef324d",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RemoveSubtitle@SubtitleManager@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?hNull@BSUntypedPointerHandle@@2V1@B",
+        "??0?$BSPointerHandle@VTESObjectREFR@@@@QEAA@PEAVTESObjectREFR@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Erase@SubtitleArray@@QEAA?AVIterator@1@V21@@Z",
+        "?g_menuTopicManager31df408@@3PEAVMenuTopicManager@@EA",
+        "?HideDialogueText@SendUIMessage@@SAXXZ",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?liveInstance@?$BSTSingletonSDM@VInterfaceStrings@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVInterfaceStrings@@EA",
+        "?CreateHUDSubtitleMessage@SubtitleManager@@SAPEAVIUIMessageData@@IPEBD@Z",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "?Function6f4050@AIProcess@@QEAAX_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

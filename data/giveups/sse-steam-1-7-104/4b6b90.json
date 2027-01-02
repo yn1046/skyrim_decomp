@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4b6b90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Initialized both points componentwise, normalized the cross product and factored shared rotation terms."
+      ],
+      "still_differs": "One extra floating temporary is saved and rotation products are issued in a different order.",
+      "suspected_cause": "The lifetime of the transformed normal across the normalization branch may increase register pressure.",
+      "best_similarity": 26.43,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

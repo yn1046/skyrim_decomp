@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function152de80@@YAXPEAUShader_152de80@@PEAURenderPass_152de80@@I@Z": {
+      "rva": 22208128,
+      "size": 803
+    },
+    "?g_currentVertexShader_152de80@@3PEAUVertexShader_152de80@@EA": {
+      "rva": 34406216,
+      "size": null
+    },
+    "?g_currentPixelShader_152de80@@3PEAUPixelShader_152de80@@EA": {
+      "rva": 34406224,
+      "size": null
+    },
+    "?g_context_152de80@@3PEAUDeviceContext_152de80@@EA": {
+      "rva": 53681968,
+      "size": null
+    },
+    "?Function15170c0@@YAXPEAUMatrix4x4_152de80@@PEBUNiTransform_152de80@@@Z": {
+      "rva": 22114496,
+      "size": null
+    },
+    "?g_viewProjection_152de80@@3UMatrix4x4_152de80@@B": {
+      "rva": 34406448,
+      "size": null
+    },
+    "D3DXMatrixMultiplyTranspose": {
+      "rva": 22715548,
+      "size": null
+    },
+    "?g_alphaScale_152de80@@3MA": {
+      "rva": 34434460,
+      "size": null
+    },
+    "?g_modeFactor_152de80@@3MA": {
+      "rva": 34434456,
+      "size": null
+    },
+    "?g_modeAlphaScale_152de80@@3MA": {
+      "rva": 54746128,
+      "size": null
+    },
+    "?g_vertexParam_152de80@@3MA": {
+      "rva": 54746132,
+      "size": null
+    },
+    "?g_vertexVec_152de80@@3UFloat4_152de80@@A": {
+      "rva": 54746144,
+      "size": null
+    },
+    "?g_textures_152de80@@3PAPEAXA": {
+      "rva": 34405696,
+      "size": null
+    },
+    "?g_textureModified_152de80@@3IA": {
+      "rva": 34405380,
+      "size": null
+    },
+    "?g_textureAddressMode_152de80@@3PAIA": {
+      "rva": 34405564,
+      "size": null
+    },
+    "?g_samplerModified_152de80@@3IA": {
+      "rva": 34405384,
+      "size": null
+    },
+    "?g_textureFilterMode_152de80@@3PAIA": {
+      "rva": 34405628,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function152de80@@YAXPEAUShader_152de80@@PEAURenderPass_152de80@@I@Z",
+        "rva": "0x152de80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_currentVertexShader_152de80@@3PEAUVertexShader_152de80@@EA",
+        "rva": "0x20cff48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_currentPixelShader_152de80@@3PEAUPixelShader_152de80@@EA",
+        "rva": "0x20cff50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_context_152de80@@3PEAUDeviceContext_152de80@@EA",
+        "rva": "0x3331f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function15170c0@@YAXPEAUMatrix4x4_152de80@@PEBUNiTransform_152de80@@@Z",
+        "rva": "0x15170c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_viewProjection_152de80@@3UMatrix4x4_152de80@@B",
+        "rva": "0x20d0030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "D3DXMatrixMultiplyTranspose",
+        "rva": "0x15a9c9c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_alphaScale_152de80@@3MA",
+        "rva": "0x20d6d9c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_modeFactor_152de80@@3MA",
+        "rva": "0x20d6d98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_modeAlphaScale_152de80@@3MA",
+        "rva": "0x3435c10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_vertexParam_152de80@@3MA",
+        "rva": "0x3435c14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_vertexVec_152de80@@3UFloat4_152de80@@A",
+        "rva": "0x3435c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textures_152de80@@3PAPEAXA",
+        "rva": "0x20cfd40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textureModified_152de80@@3IA",
+        "rva": "0x20cfc04",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textureAddressMode_152de80@@3PAIA",
+        "rva": "0x20cfcbc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_samplerModified_152de80@@3IA",
+        "rva": "0x20cfc08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textureFilterMode_152de80@@3PAIA",
+        "rva": "0x20cfcfc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

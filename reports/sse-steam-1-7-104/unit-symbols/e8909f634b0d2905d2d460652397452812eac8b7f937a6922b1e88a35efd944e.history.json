@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e8909f634b0d2905d2d460652397452812eac8b7f937a6922b1e88a35efd944e.json",
+  "versions": [
+    {
+      "sha256": "e8909f634b0d2905d2d460652397452812eac8b7f937a6922b1e88a35efd944e",
+      "base": null,
+      "added": [
+        "?ReadID@AnimationStreamLoadGame@@UEAA_NAEAUID@BSResource@@@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "??0FileID@BSResource@@QEAA@II@Z"
+      ]
+    }
+  ]
+}

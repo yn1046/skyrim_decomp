@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9ae1c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Read endian-aware words, retained pairs in the engine array and loaded named bindings with intrusive pointers."
+      ],
+      "still_differs": "The count stays in a register and the retained entry cleanup uses different stack temporaries.",
+      "suspected_cause": "The reference assignment and stream helper boundaries likely change which values can escape to the caller.",
+      "best_similarity": 55.25,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

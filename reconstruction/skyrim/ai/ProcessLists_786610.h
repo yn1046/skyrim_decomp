@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names and layout; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names and layout; sibling source f4_decomp, only named by the origin check; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ProcessLists, ProcessLists::highActorHandles: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); highActorHandles at 0x30 as in RE/P/ProcessLists.h
@@ -13,15 +13,22 @@
 // Community source: CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:469 resembles BSTArray::operator[] (found by the origin check after drafting; the accessor shape follows CommonLibSSE-NG as labelled above, the body was not copied; MIT)
 // TESForm: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the size is declared
 // TESForm::unk08: GUESS(low)
-// TESObjectREFR, ObjectRefHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the bases are declared
+// TESObjectREFR, ObjectRefHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the bases and the place are declared
+// OBJ_REFR, TESBoundObject, data, objectReference, angle, location: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::unk30: GUESS(low)
+// NiPoint3: from gamebryo/nimain/NiPoint3_f23b90.h, labelled there
+// Actor::Function69fc00, a_magnitude, a_aggressor: GUESS(low); as in the merged skyrim_shared/actors/Actor_689370.h
 // Actor, ActorHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the bases are declared
 // ActorRefPtr, RefPtr17ebe0, RefPtr: STANDIN GUESS(low); local names for the shared smart pointer
 // BSPointerHandleManagerInterface, HandleManager17ebe0, BSPointerHandleSmartPointer, NiPointer, BSPointerHandle, BSHandleRefObject: from skyrim_shared/refs/BSPointerHandleLookup.h, labelled there
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142740000_1_f4.cpp:350 resembles BSTArray::data (found by the origin check; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140f2c800.cpp:41 resembles BSTArray::operator[] (found by the origin check; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+#include "../../gamebryo/nimain/NiPoint3_f23b90.h"
 #include "../../skyrim_shared/refs/BSPointerHandleLookup.h"
 
 class TESForm
@@ -33,16 +40,31 @@ public:
 };
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
 
+class TESBoundObject;
+
+// What is placed, and where.
+struct OBJ_REFR
+{
+    TESBoundObject* objectReference;  // 00
+    NiPoint3        angle;            // 08
+    NiPoint3        location;         // 14
+};
+
 class TESObjectREFR : public TESForm, public BSHandleRefObject
 {
+public:
+    std::uint8_t unk30[0x10];  // 30
+    OBJ_REFR     data;         // 40
 };
+static_assert(offsetof(TESObjectREFR, data) == 0x40, "TESObjectREFR::data offset");
 
 using ObjectRefHandle = BSPointerHandle<TESObjectREFR>;
 
 class Actor : public TESObjectREFR
 {
 public:
-    void Function69cf00(bool a_flag);  // compared callee: 0x69cf00
+    void Function69cf00(bool a_flag);                            // compared callee: 0x69cf00
+    void Function69fc00(float a_magnitude, Actor* a_aggressor);  // compared callee: 0x69fc00
 };
 
 using ActorHandle = BSPointerHandle<Actor>;

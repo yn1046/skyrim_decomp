@@ -36,9 +36,11 @@
 // UnlinkedFunctionNode: GUESS(low); the sibling calls it FuncNode
 // Object::operator new, Object::operator delete: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared there by its heap macro
 // Array::operator delete: GUESS(low); written like that of Object
+// Variable::PreSave, Stack::GetPageForFrame, Stack::GetStackFrameVariable, a_pageHint: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 #pragma once
 
 #include "bsscript/ErrorLogger_149a140.h"
+#include "bsscript/SimpleAllocMemoryPagePolicy_14a3c20.h"
 
 namespace BSJobs { class JobList; }
 namespace SkyrimScript { class SaveFileHandleReaderWriter; }
@@ -204,6 +206,9 @@ namespace BSScript
         void Cleanup();                                      // callee at 0x1491a00
         void Assign(const Variable& a_rhs);                  // callee at 0x1491b00
         bool Load(const BSStorage* a_storage, IVMSaveLoadInterface* a_saveLoad, IVirtualMachine* a_vm, bool* a_unk);  // callee at 0x1491000
+
+        // Enters the string or the script object that the value holds into the tables of a save.
+        void PreSave(IVMSaveLoadInterface& a_saveLoad) const;  // callee at 0x1490ac0
 
         TypeInfo varType;  // 00
         Value value;       // 08
@@ -506,12 +511,17 @@ namespace BSScript
 
         ~Stack();  // callee at 0x149e350
 
+        // The index of the memory page that holds the frame, or the number of pages when none does.
+        std::uint32_t GetPageForFrame(const StackFrame* a_frame) const;
+        // A variable of the frame; a_pageHint is the page that probably holds the frame.
+        Variable& GetStackFrameVariable(const StackFrame* a_frame, std::uint32_t a_index, std::uint32_t a_pageHint);
+
         void WriteTrace(const char* a_str, ErrorLogger::Severity a_severity, char* a_buffer, std::uint32_t a_size);  // callee at 0x149ab10
 
         std::uint32_t pad04;                    // 04
         IMemoryPagePolicy* policy;              // 08
         IProfilePolicy* profilePolicy;          // 10
-        std::uint64_t pages[8];                 // 18
+        StackPages pages;                       // 18
         std::uint32_t frames;                   // 58
         std::uint32_t pad5C;                    // 5C
         StackFrame* top;                        // 60

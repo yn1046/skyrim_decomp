@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x928d50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the check for the kind of the selection as an inline member, as nested conditions and as a switch",
+        "the message in an inline helper that returns false, which puts the two exits in the right order",
+        "about 1,800 combinations of spellings for the two exits, the loop over the effects and the early return"
+      ],
+      "still_differs": "with the keyword helper forced inline only the order in which three saved registers are restored; without forcing, the second use of that helper stays a call and the function is 27 bytes short",
+      "suspected_cause": "another way of returning after the message, and another shape of the keyword helper",
+      "best_distance": 14.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/928d50.cpp"
+      }
+    }
+  ]
+}

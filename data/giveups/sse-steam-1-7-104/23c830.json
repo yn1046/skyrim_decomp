@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "a draft with equal bytes on the merged list class, set aside in self-review",
+        "each of the two conditions alone"
+      ],
+      "still_differs": "the walk asks whether the node is empty and then for its entry, which makes the first question redundant",
+      "suspected_cause": "an iterator of the original list class that asks both",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

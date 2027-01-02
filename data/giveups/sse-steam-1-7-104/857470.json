@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x857470",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Loaded timestamps and places, resolved threat IDs in a helper and applied unordered removal with shared array destruction."
+      ],
+      "still_differs": "The buffer uses a different saved register across all reads, and the threat loop makes a separate count copy.",
+      "suspected_cause": "The buffer and the two array traversal counts compete for the same saved registers despite identical overall length.",
+      "best_similarity": 78.49,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
