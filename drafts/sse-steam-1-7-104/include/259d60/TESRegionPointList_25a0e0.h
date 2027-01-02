@@ -12,7 +12,8 @@
 // TESRegionPoint::TESRegionPoint: GUESS(low)
 // GetDistanceSquared: CRASHLOGGER_PDB(59818@2026.10.24)
 // IsInsideRegion: SYMBOLS(tesv-2013-map); as in the merged TESRegionPointList_25ad80.h
-// Add, SelfIntersects, LineSegmentsIntersect, apPoint, afMaxDelta, abClosePolygon: SYMBOLS(fnv-x360-pdb); through momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/region system/tesregionpointlist.cpp:225
+// Add, SelfIntersects, LineSegmentsIntersect: SYMBOLS(fnv-x360-pdb); through momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/region system/tesregionpointlist.cpp:225
+// apPoint, afMaxDelta, abClosePolygon: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // apA, apB, apC, apD: GUESS(low)
 // Copy, GetScaleBasedOnLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // IsNearPoint: from unmapped/support/FreeFunction_2592a0.h, labelled there; it takes ThresholdPoint_2592a0 there, two coordinates that stand in for this point

@@ -1,8 +1,9 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; other repository units; the pinned image listing; a sibling resemblance reported by the origin check).
 // Code origin: reconstructed from the pinned image listing with adapted bodies as listed under Adapted bodies.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: TraverseScenegraphGeometries, ShaderPropertyOf, IsLightingProperty and NiNode::ChildAt, after gamebryo/nimain/NiAVObject_43da10.h; BSShaderProperty::HasFlag, after bsshader/BSLightingShaderProperty_1519430.h
+// Adapted bodies: TraverseScenegraphGeometries, ShaderPropertyOf, IsLightingProperty and NiNode::ChildAt, after gamebryo/nimain/NiAVObject_43da10.h; NiAVObject::SetAppCulled, after gamebryo/nimain/NiNode_21f3b0.h; BSShaderProperty::HasFlag, after bsshader/BSLightingShaderProperty_1519430.h
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140680000_6_o2.cpp:723 resembles TraverseScenegraphGeometries (reported by the origin check after drafting; nothing was adapted from it; CC0-1.0)
+// Community source: CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiAVObject.cpp:154 resembles NiAVObject::SetAppCulled (not opened while drafting; MIT)
 // NiObjectNET, NiAVObject, NiNode, NiTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the layout is whole, but only the leading virtual functions are declared; simplified here: name is a BSFixedString there and children is a NiTObjectArray there, whose base has an allocator parameter
 // NiObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI; through gamebryo/nimain/NiObject.h
 // NiRefObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI; through gamebryo/nimain/NiObject.h
