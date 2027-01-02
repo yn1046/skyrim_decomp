@@ -17,23 +17,26 @@
 // BSPathingLocation::flags, BSPathingStart::location, BSPathingStart::tangent, targetPoint, targetAngleTolerance, BSPathingGoal::location, zDelta, goalRadius, normalizeSpeedAtGoal, avoidNodeArray: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSPathingActorAttributes::radius, height, lockData, BSPathingActorAttributes::data, start, goal, restrictions, actorAttributes, BSPathingLockData: CRASHLOGGER_PDB(59818@2026.10.24)
 // searchParameters, preferredCostFactor, tangentSmoothingFactor, retryCount, BSPathingSearchParameters::flags: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
-// areaCenter, areaRadius, CombatPathingRequest::actor, GetClientData, SetClientData: GUESS(low); as in the merged CombatPath_8da190.h
+// areaCenter, areaRadius: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim/ai/movement/MovementPlannerAgentWarp_7a9f20.h
+// CombatPathingRequest::actor, GetClientData, SetClientData: GUESS(low); as in the merged CombatPath_8da190.h
 // SetPointToFace: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_7146e0.h
 // SetGoalKind, kGoalKindPoint: GUESS(low); as in the merged skyrim/ai/BGSProcedurePatrol_47a880.h
 // kGoalKindUnk1, kGoalKindMask, kFacingMask, ClearFacing, SetGoalRadius, kAvoidCost, IsAtLeast, IsBeyond: GUESS(low)
 // BSPathingAvoidNode, AVOID_NODE_TYPE, Point1, Point2, fRadius, fCost, eType: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/movement/MovementPlannerAgentWarp_7a9f20.h
 // BSPathingAvoidNodeArray: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/SpectatorPackage_7c1aa0.h
-// kOnePlace, BSPathingAvoidNodeArray::operator new: GUESS(low); as in the merged skyrim/ai/SpectatorPackage_7c1aa0.h
+// kOnePlace: GUESS(low); as in the merged skyrim/ai/SpectatorPackage_7c1aa0.h
 // CombatTargetLocationData, uiTriangleKey, TargetLocation, Location, CombatTargetLocationSearchResult, pTargetLocationSearchResult, GoalTriangleKeyArray, GoalLocationArray: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // hActor, hTarget, uiTargetID, fDistance, fActorSize, eState, STATE, kSearching, BSFastNavmeshTriHandle, pNavMesh, usTriangle: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // GetSquaredDistance, CombatTargetLocationSearch::kFailed, Reset, Function859230, CombatPathResult, unkA9, refCount: GUESS(low)
-// State, kFound, CombatNavmeshSearch::State::kFailed, state, currentNode, startNode, bestNode, builder, request, result: GUESS(low); as in the merged CombatNavmeshSearchT.h
+// State, kFound, CombatNavmeshSearch::State::kFailed, currentNode, startNode, bestNode, builder, request, result: GUESS(low); as in the merged CombatNavmeshSearchT.h
+// CombatNavmeshSearch::state: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged CombatNavmeshSearchT.h
 // GetObjectType, SaveGame, LoadGame: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CombatManager: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN
-// SampleQuery85fa50, SampleMap_85fa50, Function85fa50, SampleQuery85fa50::actor, SampleQuery85fa50::position, out, samples: GUESS(low) STANDIN; as in the merged unmapped/support/SampleMap_85fa50.h, which holds the actor as a number and the offset as three numbers
+// SampleQuery85fa50::actor, SampleQuery85fa50::position, samples: GUESS(low)
+// SampleQuery85fa50, SampleMap_85fa50, Function85fa50, out: GUESS(low) STANDIN; as in the merged unmapped/support/SampleMap_85fa50.h, which holds the actor as a number and the offset as three numbers
 // Pathing: EXE_RTTI STANDIN; partial view
 // Function4dab30: GUESS(low); as in the merged skyrim_shared/pathfinding/Pathing_4dab30.cpp
-// fCombatTargetLocationMaxDistance, fCombatTargetLocationPathingRadius, fCombatTargetLocationAvoidNodeRadiusOffset, fCombatAngleTolerance: GUESS(low); the name that each setting holds in the image
+// fCombatTargetLocationMaxDistance, fCombatTargetLocationPathingRadius, fCombatTargetLocationAvoidNodeRadiusOffset, fCombatAngleTolerance: OBSERVED; the name that each setting holds in the image
 // g_pathing31df208, g_combatManager3254a78, g_radiansPerDegree18121c8: GUESS(low)
 // a_from, a_to, a_radius, a_data, a_kind, a_point, a_tolerance, a_arg3, a_size, a_buffer, a_search, a_actor, a_position, a_out, a_key, a_query, a_first, a_second, difference, unkNN: GUESS(low)
 // BSNavmesh, BSNavmeshInfo, BSPathingCell, BGSSaveGameBuffer, BGSLoadGameBuffer: EXE_RTTI; declared only
