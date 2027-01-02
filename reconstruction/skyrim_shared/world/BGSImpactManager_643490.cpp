@@ -10,11 +10,11 @@
 
 #include <cmath>
 
-// A push that is weaker than this is left out.
+// A stagger that is weaker than this is left out.
 constexpr float kMinMagnitude = 0.0001f;
 
-// Pushes one actor when it stands inside the radius; the push gets weaker with the square of the distance. What the called
-// function does with the push is a guess: the sibling calls the same step a knock.
+// Makes one actor stagger when it stands inside the radius; the strength falls with the square of the distance. The sibling
+// calls this step a knock; the merged skyrim_shared/actors/Actor_69fc00.cpp shows that the called function starts a stagger.
 inline void BGSImpactManager::ApplyActorKnockEffect(Actor* apActor, const NiPoint3& arSourceLocation, float afMagnitude, float afRadiusSquared)
 {
     const NiPoint3& location = apActor->data.location;
@@ -30,7 +30,7 @@ inline void BGSImpactManager::ApplyActorKnockEffect(Actor* apActor, const NiPoin
     }
 }
 
-// Pushes the actors around an object. The object itself is left out, also when it is the player.
+// Makes the actors around an object stagger. The object itself is left out, also when it is the player.
 void BGSImpactManager::KnockAreaEffect(TESObjectREFR* apRefObject, float afMagnitude, float afRadius)
 {
     const NiPoint3 sourceLocation = apRefObject->data.location;

@@ -74,6 +74,7 @@ static_assert(offsetof(BSLightingShaderMaterialBase, textureSet) == 0x78, "BSLig
 class TESModelTextureSwap
 {
 public:
-    // The counter is unsigned while the key of the map is not, so a look-up gets a converted copy of it.
+    // guess: the counter is unsigned, like index3D of the alternate textures in the community header, although the sibling has a
+    // signed one. The key of the map is signed, so a look-up gets a converted copy of the counter.
     static bool SwapTexturesRecurse(NiAVObject* ap3D, BSMapBase<int, TEX_SWAP*>* apSwapMap, std::uint32_t& aiGeomIndex);  // compared: 0x1ee0e0
 };
