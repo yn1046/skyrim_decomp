@@ -15,7 +15,7 @@
 // NiTransform: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); through gamebryo/nimain/NiPoint3_331c458.h
 // _data, _capacity, _freeIdx, _size, _growthSize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unk03C, unk10A, lodMode: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiProperty, NiShadeProperty, BSGeometry, BSShaderProperty, BSLightingShaderProperty, BSEffectShaderProperty: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the virtual functions they add, except those of the shader property, and the lighting property's members after emissiveColor, are left out
+// NiProperty, NiShadeProperty, BSGeometry, BSShaderProperty, BSLightingShaderProperty, BSEffectShaderProperty: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); of the virtual functions they add, only slots 25 and 26 of NiProperty and those of BSShaderProperty up to ForEachTexture are declared, the latter all in that class; the lighting property's members after emissiveColor are left out
 // name, NiColor, red, green, blue, NiRTTI_BSLightingShaderProperty, NiRTTI_BSEffectShaderProperty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiRTTI: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; through gamebryo/nimain/NiObject.h
 // States, State, kProperty, kEffect, kTotal, modelBound, properties, skinInstance, rendererData, unk20, vertexDesc, type, TriShape, desc, NiSkinInstance: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); type is an enumeration there
