@@ -43,3 +43,6 @@ public:
     std::uint32_t   unk14;     // 14
 };
 static_assert(offsetof(ObjectListArray_452810, size) == 0x10, "ObjectListArray_452810::size offset");
+
+// Function4529b0, lhs, rhs, equal: GUESS(low)
+bool Function4529b0(const ObjectListArray_452810& lhs, const ObjectListArray_452810& rhs);  // compared: 0x4529b0

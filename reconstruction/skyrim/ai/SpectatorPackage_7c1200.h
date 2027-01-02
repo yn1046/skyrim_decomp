@@ -1,12 +1,13 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the Fallout 4 decompilation momusdigital/f4_decomp@ac7151ed; merged units; the pinned image listing).
 // Code origin: declarations; the member layout is that of the merged skyrim/ai/SpectatorPackage_7c08a0.h, offsets checked in the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: SpectatorThreatInfo::GetTarget from momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f50000_9_f4.cpp (CC0-1.0)
+// Adapted bodies: SpectatorThreatInfo::GetTarget and GetSource from momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f50000_9_f4.cpp (CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f50000_9_f4.cpp:510 SpectatorThreatInfo::GetTarget
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f50000_9_f4.cpp:269 SpectatorThreatInfo::GetSource
 // SpectatorPackage: CRASHLOGGER_PDB(59818@2026.10.24) EXE_RTTI STANDIN; declared again because the merged SpectatorPackage_7c08a0.h, SpectatorPackage_7c1f40.h and SpectatorPackage_7c2210.h bring a TESPackage, NiPoint3, NiPointer or handle class that differs from the one of skyrim/ai/Actor.h
-// SpectatorThreatInfo, MakeCombatComment, GetTarget, ComputeCenterPoint: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// SpectatorThreatInfo, SpectatorThreatInfo::Update, SpectatorPackage::Update, AddThreatFromActorToCombatTarget, MakeCombatComment, GetSource, GetTarget, ComputeCenterPoint: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // lastPathRequestTime, timer, conversationTimer, eventRadius, completed, eventCenter, threatInfoList, debugGeometry: GUESS(low); the names of the merged SpectatorPackage_7c08a0.h
-// source, target, unk08, unk48: GUESS(low); Fallout 4 has hSource and hTarget
+// source, target, threatLevel, lastPerceivedTime, unk36, unk48, a_sourceActor: GUESS(low); Fallout 4 has hSource, hTarget, eThreatLevel and iLastPerceivedTime
 // DIALOGUE_TYPE, kMiscellaneous: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the value used here
 // DIALOGUE_SUBTYPE: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // kObserveCombat: CRASHLOGGER_PDB(59818@2026.10.24); only the value used here
@@ -51,18 +52,25 @@ struct SpectatorThreatInfo
     // The one who is attacked.
     ActorHandle GetTarget() const { return target; }
 
+    // The one who attacks.
+    ActorHandle GetSource() const { return source; }
+
     // Fills in the place or line that a path should keep away from because of this pair.
     void GetAvoidNode(BSPathingAvoidNode& a_node) const;
 
-    ActorHandle  source;          // 00
-    ActorHandle  target;          // 04
-    std::uint8_t unk08[0x10];     // 08
-    float        radius;          // 18
-    NiPoint3     sourcePosition;  // 1C
-    NiPoint3     targetPosition;  // 28
-    bool         hasSource;       // 34
-    bool         hasTarget;       // 35
-    std::uint8_t unk36[0x0A];     // 36
+    void Update();  // callee at 0x7c0430
+
+    ActorHandle   source;             // 00
+    ActorHandle   target;             // 04
+    std::int32_t  threatLevel;        // 08
+    std::uint64_t lastPerceivedTime;  // 10, milliseconds
+    float         radius;             // 18
+    NiPoint3      sourcePosition;     // 1C
+    NiPoint3      targetPosition;     // 28
+    bool          hasSource;          // 34
+    bool          hasTarget;          // 35
+    std::uint8_t  unk36[2];           // 36
+    NiPointer<NiAVObject> debugGeometry;  // 38
 };
 static_assert(sizeof(SpectatorThreatInfo) == 0x40, "SpectatorThreatInfo size");
 
@@ -70,6 +78,8 @@ static_assert(sizeof(SpectatorThreatInfo) == 0x40, "SpectatorThreatInfo size");
 class SpectatorPackage : public TESPackage
 {
 public:
+    void Update(Actor* a_actor);  // compared: 0x7c0c70
+    void AddThreatFromActorToCombatTarget(Actor& a_sourceActor);  // callee at 0x7c1530
     void MakeCombatComment(Actor* a_actor, bool a_flag);  // compared: 0x7c1200
     BSPathingAvoidNodeArray* CreateAvoidNodeArray() const;  // compared: 0x7c1aa0
     void ComputeCenterPoint();  // compared: 0x7c23f0

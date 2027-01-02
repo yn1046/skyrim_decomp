@@ -33,6 +33,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "a draft with equal bytes on the merged array"
+      ],
+      "still_differs": "the original compares the place it has just found with the mark for no place, which never holds; refused",
+      "suspected_cause": "the shared insert function of the array",
+      "best_similarity": 96.59,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

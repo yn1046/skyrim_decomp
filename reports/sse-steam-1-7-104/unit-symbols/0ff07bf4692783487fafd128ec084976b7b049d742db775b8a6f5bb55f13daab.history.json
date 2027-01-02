@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0ff07bf4692783487fafd128ec084976b7b049d742db775b8a6f5bb55f13daab.json",
+  "versions": [
+    {
+      "sha256": "0ff07bf4692783487fafd128ec084976b7b049d742db775b8a6f5bb55f13daab",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??1ScatterTable_205d10@@QEAA@XZ",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "?DestroyValue_206290@@YAXPEAU?$ScatterTableEntry@I_N@@PEA_N@Z"
+      ]
+    }
+  ]
+}

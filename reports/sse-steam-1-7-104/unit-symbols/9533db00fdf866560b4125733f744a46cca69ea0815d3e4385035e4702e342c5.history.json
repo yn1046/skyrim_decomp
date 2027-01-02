@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9533db00fdf866560b4125733f744a46cca69ea0815d3e4385035e4702e342c5.json",
+  "versions": [
+    {
+      "sha256": "9533db00fdf866560b4125733f744a46cca69ea0815d3e4385035e4702e342c5",
+      "base": null,
+      "added": [
+        "__real@3a83126f",
+        "__real@3f800000",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@ba83126f",
+        "__xmm@80000000800000008000000080000000",
+        "?Callee11fc480@Owner11fc6c0@@SA_NAEBUFlatCircle@@AEBUCircleSegment@@AEAUCircleIntersections@@@Z"
+      ]
+    }
+  ]
+}

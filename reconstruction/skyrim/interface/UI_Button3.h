@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // UI_Button3: EXE_RTTI
-// kButtonKind, HitTest, SetActive, MoveCentre, SetBounds, Width, Height, LabelText, label, Press, OnPress, a_action, SetState, SetIconColor, a_color, ShowFocused, kState_Focused, SetSelected, a_selected, SetLabelText, SetIcon, a_icon, Scroll, a_across, a_down, labelTop, labelLeft, enabled, unk61, state, icon, actions, sound, textColor, dimColor, focusColor, greyColor: GUESS(low)
+// kButtonKind, HitTest, SetActive, MoveCentre, SetBounds, Width, Height, LabelText, label, Press, OnPress, a_action, SetState, SetIconColor, a_color, ShowFocused, kState_Focused, ShowReady, kState_Ready, SetSelected, a_selected, SetLabelText, SetIcon, a_icon, Scroll, a_across, a_down, labelTop, labelLeft, enabled, selected, state, icon, actions, sound, textColor, dimColor, focusColor, greyColor: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -19,10 +19,12 @@ class UI_Button3 : public UI_element
 public:
     // The kind this class gives its elements.
     static constexpr std::int32_t kButtonKind = 1;
+    // The state of a button that is ready but does not have the focus, as in the merged UI_Button15f1f60.
+    static constexpr std::int32_t kState_Ready = 0;
     // The state of a button that has the focus, as in the merged UI_Button15f1f60.
     static constexpr std::int32_t kState_Focused = 1;
 
-    UI_Button3(UI_element* a_parent, std::uint32_t a_id, UIRect a_bounds);
+    UI_Button3(UI_element* a_parent, std::uint32_t a_id, UIRect a_bounds);  // compared: 0x15f2370
     virtual ~UI_Button3();                                        // 00
     virtual bool  HitTest(const UIPoint& a_point, UIHit* a_hit);  // 04
     virtual void  SetActive(bool a_active);                       // 06
@@ -50,6 +52,18 @@ public:
         }
     }
 
+    // Puts the button into the state for being ready without the focus; the same as that part of SetState.
+    void ShowReady()
+    {
+        state = kState_Ready;
+        if (label) {
+            label->SetColor(dimColor);
+        }
+        if (icon) {
+            SetIconColor(greyColor);
+        }
+    }
+
     void SetSelected(bool a_selected);                // callee at 0x15f2070
     void SetLabelText(const char* a_text);            // callee at 0x15f2210
     void SetIcon(UI_image* a_icon);
@@ -58,7 +72,7 @@ public:
     float                              labelTop;     // 58
     float                              labelLeft;    // 5C
     bool                               enabled;      // 60
-    bool                               unk61;        // 61
+    bool                               selected;     // 61
     std::int32_t                       state;        // 64
     UI_Text*                           label;        // 68
     UI_image*                          icon;         // 70

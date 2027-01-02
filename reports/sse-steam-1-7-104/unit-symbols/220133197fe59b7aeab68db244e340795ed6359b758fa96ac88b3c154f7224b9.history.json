@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/220133197fe59b7aeab68db244e340795ed6359b758fa96ac88b3c154f7224b9.json",
+  "versions": [
+    {
+      "sha256": "220133197fe59b7aeab68db244e340795ed6359b758fa96ac88b3c154f7224b9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?PromoteReferences@BGSDynamicPersistenceManager@@QEAAXAEBV?$BSTArray@UUnloadedRefData@@@@PEAVTESForm@@AEAV?$BSTArray@V?$BSPointerHandle@VTESObjectREFR@@@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_promotingReferences_tls_0x5dc@@3_NA",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?Functionce0c10@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@III@Z",
+        "?g_sentinel2079388@@3U?$ScatterTableEntry@I_N@@A",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?LookupFormByID205ff0@@YAPEAVTESForm@@I@Z",
+        "?PromoteReference@BGSDynamicPersistenceManager@@QEAA_NPEAVTESObjectREFR@@PEAVTESForm@@@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?SizeOf32@CRC32Calculator@@SAXAEAII@Z",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@UScatterTableTraits_2059c0@@@@QEAA_NAEBIAEB_NAEAUNoOpPreviousValueFunctor@@@Z",
+        "?ConstructUnloadedRef@@YAXAEBUUnloadedRefData@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_saveLoadGame3223e18@@3PEAVBGSSaveLoadGame@@EA",
+        "?Function615af0@BGSSaveLoadGame@@QEAAX_N@Z",
+        "??1ScatterTable_205d10@@QEAA@XZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSScrapArray@PEBUUnloadedRefData@@@@QEAA@XZ",
+        "??1RefIDMap@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -53,6 +53,11 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140db0000_1_f5.cpp:290 resembles TESPackage::GetPackType (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // AIProcess::ProcessAcquire_MiddleHigh, AIProcess::ProcessAccompany_High, ObjectList, pObjectReference, pCurrentProcess, ePROCEDURE_TYPE, GetCurrentDestinationCoordinate: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // PROCESS_TYPE, PROCESS_TYPE_MIDDLE_HIGH, PTYPE_FIND, PTYPE_ESCORT: GUESS(low); the process levels and package types have these meanings in merged units
+// ExistInSameSpace, IsPerch, SetMarkerReserved, SetMarkerUsed, IsInSittingSleepingState, IsInKillMove, SetSitSleepState, uiBoolFlags, sitHeadingDelta, MiddleLowProcessData: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// QueuedItem: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// pQueuedItems, hOccupiedFurniture, iReservedMarker, iCurrentFurnitureMarkerId, pMiddleLow, ucProcessLevel: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// AIProcess::InitLoadGame, ClearFurniture, CheckCachedValueFlags: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Function6e0b40, Function7274c0, Function7286d0, Function729da0, kFurnitureType: GUESS(low); names chosen here
 // GetInitialTargetCount, GetProcedureIndexRunning, GetDesiredProcessLevel, DoGetMoveMode: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetCurrentProcessType: SYMBOLS(tesv-2013-map); as in the merged skyrim/ai/Actor.h
 // SetProcedureIndexRunning, SetTarget: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -71,17 +76,22 @@
 
 class AIProcess;
 class Actor;
+class BGSLoadFormBuffer;
 class BGSLocation;
 class BSPathingAvoidNodeArray;
 class ObjectstoAcquire;
 class PackageLocation;
 class PackageTarget;
+class QueuedItem;
+class TESPackage;
+class MiddleLowProcessData;
 class TESWorldSpace;
 
 // A form of the game's data. Its table of virtual functions has 0x3B slots.
 class TESForm
 {
 public:
+    static constexpr std::uint8_t kFurnitureType = 0x28;
     static constexpr std::uint8_t kActorType = 0x3E;
 
     virtual ~TESForm();
@@ -280,6 +290,12 @@ public:
     bool Function2e8440(std::uint32_t value);                                                             // external: 0x2e8440
     float GetDistanceSqFromPoint(const NiPoint3& arPoint) const;                                                  // external: 0x2f40e0
 
+    static bool ExistInSameSpace(const TESObjectREFR* apRef1, const TESObjectREFR* apRef2, bool abSameIfSameLandData);  // external: 0x2dd3e0
+    bool IsPerch() const;                                                                                       // external: 0x2ffa60
+    bool SetMarkerReserved(std::uint32_t auiMarker, Actor* apActor, bool abReserved, bool abAllowOverwriting);  // external: 0x2ff520
+    // Marks a place on the furniture as used. The name follows the sibling.
+    bool SetMarkerUsed(std::uint32_t auiMarker, Actor* apActor, bool abUsed, bool abUnknown);                   // external: 0x2ff270
+
     bool IsDeleted() const { return (iFormFlags >> 5) & 1; }
     bool IsDisabled() const { return (iFormFlags >> 11) & 1; }
 
@@ -324,6 +340,27 @@ class ActorState
 {
 public:
     virtual ~ActorState();  // 00
+    virtual void Slot01();
+    virtual void Slot02();
+    virtual void Slot03();
+    virtual void Slot04();
+    virtual void Slot05();
+    virtual void Slot06();
+    virtual void Slot07();
+    virtual void Slot08();
+    virtual void Slot09();
+    virtual void Slot0A();
+    virtual void Slot0B();
+    virtual void Slot0C();
+    virtual void Slot0D();
+    virtual void Slot0E();
+    virtual void Slot0F();
+    virtual void Slot10();
+    virtual void Slot11();
+    virtual void Slot12();
+    virtual void Slot13();
+    virtual bool SetSitSleepState(SIT_SLEEP_STATE aeState);  // 14
+    virtual void Slot15();
 
     // Changes nMoveMode.
     bool DoSetMoveMode(std::uint16_t a_mode);  // external: 0x6e1490
@@ -427,15 +464,21 @@ public:
         PACKAGE_OBJECT_TYPE& areFoundType) const;                     // external: 0x68be80
 
     SIT_SLEEP_STATE GetSitSleepState() const { return static_cast<SIT_SLEEP_STATE>(actorState.nSitSleepState); }
+    bool IsInSittingSleepingState(bool abIncludeTransitions);  // external: 0x679460
+
+    // Whether the actor takes part in a killing move.
+    bool IsInKillMove() const { return (uiBoolFlags >> 14) & 1; }
     void SetAmbushing(bool abAmbushing) { actorState.bAmbushing = abAmbushing; }
 
     std::uint64_t unk68[11];   // 68
     ActorState    actorState;  // C0
     std::uint64_t unkD0[5];    // D0
     AIProcess*    pCurrentProcess;  // F8
+    std::uint8_t  unk100[0x104];    // 100
+    std::uint32_t uiBoolFlags;      // 204
 };
 static_assert(offsetof(Actor, pCurrentProcess) == 0xF8, "Actor::pCurrentProcess offset");
-static_assert(sizeof(Actor) == 0x100, "the part of Actor that is declared here");
+static_assert(sizeof(Actor) == 0x208, "the part of Actor that is declared here");
 
 inline Actor* TESForm::IsActor()
 {
@@ -457,7 +500,9 @@ public:
 
     bool BlocksSleepInterrupt() const { return bBlocksSleepInterrupt; }
 
-    std::uint8_t unk100[0xAE8];  // 100
+    std::uint8_t unk208[0x728];  // 208
+    float sitHeadingDelta;       // 930
+    std::uint8_t unk934[0x2B4];  // 934
     std::uint8_t unkBE8_0 : 1;   // BE8
     std::uint8_t bBlocksSleepInterrupt : 1;
 };
@@ -565,6 +610,7 @@ public:
     static constexpr std::uint32_t kFlag9 = 1 << 9;
 
     void Clear(Actor& arActor);  // external: 0x6e0210
+    void Function6e0b40(BGSLoadFormBuffer* apLoadGameBuffer);  // external: 0x6e0b40
 
     bool TestFlag(std::uint32_t auiFlag) const { return (iModifiedPackageFlag & auiFlag) != 0; }
     // The handle of the reference that the package is about.
@@ -681,9 +727,16 @@ public:
     ActorPackage RunOncePackage;              // 058
     std::uint8_t unk80[0x60];                 // 080
     NiPoint3 lastSeenPosition;                // 0E0
-    std::uint8_t unkEC[0x164];                // 0EC
+    std::uint8_t unkEC[0x9C];                 // 0EC
+    QueuedItem* pQueuedItems;                 // 188
+    std::uint8_t unk190[0x78];                // 190
+    BSPointerHandle<TESObjectREFR> hOccupiedFurniture;  // 208
+    std::uint8_t unk20C[0x44];                // 20C
     bhkCharacterController* pCharController;  // 250
-    std::uint8_t unk258[0xA8];                // 258
+    std::uint8_t unk258[0x8C];                // 258
+    std::int32_t iReservedMarker;             // 2E4
+    std::uint32_t iCurrentFurnitureMarkerId;  // 2E8
+    std::uint8_t unk2EC[0x14];                // 2EC
     PACKAGE_OBJECT_TYPE eFoundObjectType;     // 300
 };
 static_assert(offsetof(MiddleHighProcessData, RunOncePackage) == 0x58, "MiddleHighProcessData::RunOncePackage offset");
@@ -766,6 +819,11 @@ public:
     void Function731f20(Actor* apActor);                                             // external: 0x731f20
     // Whether an actor has what its package is about; aiCount is the number that is wanted.
     bool Function732930(Actor* apActor, std::int32_t aiCount);                       // compared: 0x732930
+    void ClearFurniture(Actor* apActor);                                             // external: 0x71fec0
+    void CheckCachedValueFlags(Actor* apActor);                                      // external: 0x727b20
+    void Function7274c0(Actor* apActor);                                             // external: 0x7274c0
+    void Function7286d0();                                                           // external: 0x7286d0
+    void Function729da0();                                                           // external: 0x729da0
     void ClearCurrentPackage(Actor& arActor);                                        // external: 0x6e99e0
     bool CheckforNewPackage(Actor* apActor, bool abFlag);                            // external: 0x6e8240
     void SetupNewPackage();                                                          // external: 0x6f3ef0
@@ -776,6 +834,9 @@ public:
 
     // Follows the target of the package while the actor is processed at the high level; the result is always false.
     bool ProcessFollowOneHour_High(Actor* apActor, bool abInterateIndex);  // compared: 0x709000
+
+    // Brings a loaded process back to work: its packages, the furniture that it uses and the objects that wait to be equipped.
+    void InitLoadGame(BGSLoadFormBuffer* apLoadGameBuffer);  // compared: 0x6fc0d0
 
     // Reads back how the body of the actor moved when the game was saved.
     void LoadCharController(BGSLoadFormBuffer* apLoadGameBuffer);  // compared: 0x728ae0
@@ -798,7 +859,7 @@ private:
     void ProcessWander_High(Actor* apActor, const NiPoint3* apCenter, float afRadius);  // external: 0x718dd0
     bool SetupPathFinding(Actor* apActor, const NiPoint3& arLocation, TESObjectCELL* apCell, TESWorldSpace* apWorldSpace);  // external: 0x6eb870
 
-    std::uint64_t unk000;                    // 000
+    MiddleLowProcessData* pMiddleLow;        // 000
     MiddleHighProcessData* pMiddleHigh;      // 008
     HighProcessData* pHigh;                  // 010
     ActorPackage CurrentPackage;             // 018
@@ -808,6 +869,8 @@ private:
     ObjectstoAcquire* pAcquireObject;        // 080
     std::uint8_t unk088[0x8C];               // 088
     BSPointerHandle<TESObjectREFR> hTarget;  // 114
+    std::uint8_t unk118[0x1F];               // 118
+    std::uint8_t ucProcessLevel;             // 137
 };
 
 // A setting of the game that holds a number.

@@ -5,7 +5,7 @@
 // ThreadGroup1345dd0, StartedThreads1345dd0, ThreadStarter1345dd0, ThreadOptions1345dd0, ThreadNames1345dd0, ThreadNumbers1345dd0, WorkerPool1345dd0: GUESS(low) STANDIN; the classes are not identified. The merged Host1345d90 is a view of the starter and EntryTable_1346a70 one of the group, both without types or this constructor
 // Worker1345dd0, StartedThread1345dd0, ThreadFunction1345dd0: GUESS(low)
 // Start, names, numbers, room, run, pool, options, firstIndex, starter, started, count, threads, workers, unk0000: GUESS(low); from what the callee at 0x1347f50 does with them
-// a_other, a_run, a_pool, a_options, a_starter, a_count: GUESS(low)
+// At, a_index, a_other, a_run, a_pool, a_options, a_starter, a_count: GUESS(low)
 // Buffer1281e30, Buffer13463c0: declared and labelled in the included headers
 #pragma once
 
@@ -24,6 +24,19 @@ using ThreadFunction1345dd0 = void (*)(Worker1345dd0* a_worker);
 // The names of the threads; the first four fit in place.
 struct ThreadNames1345dd0 : Buffer1281e30
 {
+    // The name for the thread at a_index, the first in place when there are not that many.
+    const char* const& At(std::size_t a_index) const
+    {
+        // The cast is needed because the merged buffer declares the number of elements as a pointer.
+        if (a_index < reinterpret_cast<std::size_t>(extra)) {
+            if (inner.begin != inner.end) {
+                return static_cast<const char* const*>(inner.begin)[a_index];
+            }
+            return room[a_index];
+        }
+        return room[0];
+    }
+
     const char* room[4];  // 20
 };
 static_assert(sizeof(ThreadNames1345dd0) == 0x40, "ThreadNames1345dd0 size");
@@ -31,6 +44,19 @@ static_assert(sizeof(ThreadNames1345dd0) == 0x40, "ThreadNames1345dd0 size");
 // A number for each thread; the first four fit in place.
 struct ThreadNumbers1345dd0 : Buffer13463c0
 {
+    // The number for the thread at a_index, the first in place when there are not that many.
+    const std::uint32_t& At(std::size_t a_index) const
+    {
+        // The cast is needed because the merged buffer declares the number of elements as a pointer.
+        if (a_index < reinterpret_cast<std::size_t>(extra)) {
+            if (inner.begin != inner.end) {
+                return static_cast<const std::uint32_t*>(inner.begin)[a_index];
+            }
+            return room[a_index];
+        }
+        return room[0];
+    }
+
     std::uint32_t room[4];  // 20
 };
 static_assert(sizeof(ThreadNumbers1345dd0) == 0x30, "ThreadNumbers1345dd0 size");
@@ -68,8 +94,8 @@ struct ThreadStarter1345dd0
     {
     }
 
-    // Starts a_count threads and returns what it keeps of them; null when the pool has fewer elements.
-    StartedThread1345dd0* Start(std::size_t a_count);  // callee at 0x1347f50, declared only
+    // Starts a_count threads and returns what it keeps of them; null without a pool, or when the last thread would be more than one element past the end of it.
+    StartedThread1345dd0* Start(std::size_t a_count);  // compared: 0x1347f50
 
     ThreadFunction1345dd0 run;         // 00
     WorkerPool1345dd0*    pool;        // 08

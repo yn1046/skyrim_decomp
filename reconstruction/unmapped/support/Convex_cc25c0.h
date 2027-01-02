@@ -5,13 +5,16 @@
 // Unk_08, Unk_09, Unk_0A, Unk_0B, Unk_0C, Unk_0D, Unk_0E, radius, cache, solver, first, second, a, b, normal, relative, v, flag, x, y, z: GUESS(low)
 // hkTransform, SetMulInverseMul, hkpShape, hkpCdBody, hkBool, hkpCollisionInput, hkTimerBeginList, hkTimerSplitList, hkTimerEndList, RotationMath: from bshavok/hkpTransformAgent_c8a1e0.h, bshavok/RotationMath.h and includes, labelled there
 // Test, Collector, Pair, collector, status, distance, g_convexList1a1eec8, g_first1a1eed0, g_second1a1eed8: GUESS(low)
+// Cache::Init, Cache::InitTriangle, a_shapeA, a_shapeB, a_aFromB: GUESS(low); the first two are named as in bshavok/hkpConvexListAgent_c8c8f0.h and bshavok/AgentShape_c2f390.h
 #pragma once
 
 #include "bshavok/hkpTransformAgent_c8a1e0.h"
 #include "bshavok/RotationMath.h"
 
+// An agent that keeps the state of its last search between two convex shapes.
 struct Convex_cc25c0
 {
+    // A convex shape with a rounded surface.
     struct Shape : hkpShape
     {
         virtual void Unk_08();
@@ -25,20 +28,27 @@ struct Convex_cc25c0
         float radius;
     };
 
+    // The vertices of both shapes that a search starts from.
     struct Cache
     {
+        // Picks the first vertices for two shapes.
+        void Init(const hkpShape* a_shapeA, const hkpShape* a_shapeB, const hkTransform& a_aFromB);  // callee at 0xc95760
+        // The same when the second shape is a triangle.
+        void InitTriangle(const hkpShape* a_shapeA, const hkpShape* a_shapeB, const hkTransform& a_aFromB);  // callee at 0xc95900
         unsigned short keys[4];
         unsigned char countA;
         unsigned char countB;
         unsigned char dims;
     };
 
+    // Receives the pairs of bodies that touch.
     struct Collector
     {
         virtual ~Collector();
         virtual void Pair(const hkpCdBody&, const hkpCdBody&);
     };
 
+    // Searches the nearest points of two convex shapes.
     struct Solver
     {
         int countA;

@@ -1,18 +1,23 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; CrashLogger PDB names and layouts; names from sibling symbol files (the 2013 linker map and the Fallout 4 PDB); community declarations; a name from the Fallout 4 sibling momusdigital/f4_decomp@ac7151ed; through the included headers, the sources named there).
 // Code origin: original reconstruction from the pinned image listing; the pick views follow the merged skyrim_shared/actors/Actor_74b910.h; the bodies named under "Adapted bodies" come from merged headers; names as labelled in the header.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: WorldLock::WorldLock and WorldLock::~WorldLock from the merged bshavok/bhkRigidBody.h (MIT), with the constructor argument of the merged bshavok/bhkWorld_104ac30.h; ToHavok6a2830 and the pick view members Reset, SetTo and SetCollector from the merged skyrim_shared/actors/Actor_74b910.h.
+// Adapted bodies: WorldLock::WorldLock and WorldLock::~WorldLock from the merged bshavok/bhkRigidBody.h (MIT), with the constructor argument of the merged bshavok/bhkWorld_104ac30.h; ToHavok6a2830 and the pick view members Reset, SetTo and SetCollector from the merged skyrim_shared/actors/Actor_74b910.h; PickData6a2830::SetStartEnd from momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140020000_6_o2.cpp (CC0-1.0), its scaling of the two points only; the Reset functions and the constructor of hkpClosestRayHitCollector follow the merged skyrim_shared/inventory/SpecificItemCollector_404230.h.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140020000_6_o2.cpp:304 bhkPickData::SetStartEnd
+// Community source: hkpRayHitCollector::Reset and hkpClosestRayHitCollector::Reset resemble CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/H/hkpRayHitCollector.h:20 and include/RE/H/hkpClosestRayHitCollector.h:22 (found by the origin check after drafting; nothing was adapted from them; MIT)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00560000_o2.cpp:24381 resembles hkpClosestRayHitCollector::hkpClosestRayHitCollector (found by the origin check after drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00560000_o2.cpp:24378 resembles hkpClosestRayHitCollector::Reset (found by the origin check after drafting; nothing was adapted from it; CC0-1.0)
 // Actor, TESObjectREFR, TESObjectCELL, bhkCharacterController, hkpRayHitCollector, hkpClosestRayHitCollector, bhkWorld: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // OBJ_REFR, hkpBroadPhase: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorProcess6a2830: GUESS(low) STANDIN; partial view of ActorProcess
 // Actor::RequestLOS, ActorProcess6a2830::GetHeadNode: CRASHLOGGER_PDB(59818@2026.10.24)
-// objectReference, angle, location, data, parentCell, Get3D2, currentProcess, dialogueItemTarget, currentCombatTarget: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Actor::CalculateLOSLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// TESObjectREFR::GetBoundMin, TESObjectREFR::GetBoundMax, objectReference, angle, location, data, parentCell, Get3D2, currentProcess, dialogueItemTarget, currentCombatTarget: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::CalculateLOSLocation, SetStartEnd: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // LosLocation6a2830, kNone, kEyes, kHead, kTorso, kLowerBody: GUESS(low)
 // Function3ccaa0, GetEyeHeight685b30, Function687450, a_fromEyes: GUESS(low); as in the merged skyrim_shared/actors/Actor_785fe0.h
 // GetHeadingTo, GetEyeLocation, ReadCollisionFilter, ActorPointer6a2830, targetActor, viewCone, point, losLocation: GUESS(low)
 // CollisionFilter6a2830, CollisionFilter6a2830::filter: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); CFilter there
 // OnLayer, kGroupMask, a_out: GUESS(low)
+// Actor::GetCollisionFilterInfo: CRASHLOGGER_PDB(59818@2026.10.24)
 // bhkCharacterController::GetCollisionFilterInfo: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorProcess6a2830::GetCharacterController, a_filter: GUESS(low); ActorProcess::GetCharacterController_14067BDF0 in CrashLogger
 // SpecificItemCollector: STANDIN EXE_RTTI
@@ -24,14 +29,12 @@
 // PickData6a2830, rayInput, rayOutput, ray, PickData6a2830::aabbCache, closestRayHitCollector, allRayHitCollector, allRayHitTempCollector, pickFailed: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); bhkPickData there
 // hkpAllRayHitCollector, hkpAllRayHitTempCollector: CRASHLOGGER_PDB(59818@2026.10.24); declared only
 // hkpCdBody, hkpCollidable, hkpShapeRayCastCollectorOutput: CRASHLOGGER_PDB(59818@2026.10.24); declared only
-// Reset, SetTo, SetCollector, kNoShapeKey, body, hitOutput, a_layer, a_owner, a_to, a_collector, ToHavok6a2830: GUESS(low)
+// Reset, SetTo, SetCollector, kNoShapeKey, body, hitOutput, a_layer, a_owner, a_to, a_collector, ToHavok6a2830, SetFilter, ScaleToHavok, a_start, a_end, a_point: GUESS(low)
 // TES6a2830, a_pickData: GUESS(low) STANDIN; TES in the community headers
 // TES6a2830::Pick: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR::FindReferenceFor3D: CRASHLOGGER_PDB(59818@2026.10.24)
-// object: GUESS(low)
-// IncludePoint: GUESS(low)
+// object, IncludePoint, a_cache: GUESS(low)
 // GetAabbCacheSize, CalcAabbCache, a_aabb: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// a_cache: GUESS(low)
 // AhkpWorld6a2830, AhkpWorld6a2830::userData, AhkpWorld6a2830::broadPhase: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); ahkpWorld there
 // GetWorld1, GetWorld2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // LockForRead, UnlockForRead, LockForWrite, UnlockForWrite: SYMBOLS(tesv-2013-map)
@@ -41,7 +44,7 @@
 // cellFlags, cellGameFlags, cellState, GetbhkWorld: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kLOS: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a value of COL_LAYER there
 // g_detectionViewConeSetting, g_tes32303b8, g_player3230778, g_actor31df300, kWorldToHavok, kDegToRad, kFullTurn, kCellAttached, Slot*, unk*: GUESS(low)
-// NiAVObject, NiPoint3: from gamebryo/nimain/NiAVObject_fd90b0.h; BSHandleRefObject, BSPointerHandle, BSPointerHandleSmartPointer, HandleManager18ff80: from skyrim_shared/refs/BSPointerHandle_7ec1f0.h; Setting: from bsmain/Setting_675110.h; labelled there
+// NiAVObject: from gamebryo/nimain/NiAVObject_153ae40.h; NiPoint3: from gamebryo/nimain/NiPoint3_2dfa60.h; BSHandleRefObject, BSPointerHandle, BSPointerHandleSmartPointer, HandleManager18ff80: from skyrim_shared/refs/BSPointerHandle_7ec1f0.h; Setting: from bsmain/Setting_675110.h; labelled there
 // TESForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); this class and the types declared with it are labelled in the included skyrim_shared/forms/TESForm.h
 #pragma once
 
@@ -51,7 +54,7 @@
 
 #include "bshavok/hkLifoAllocator_bf6460.h"
 #include "bsmain/Setting_675110.h"
-#include "gamebryo/nimain/NiAVObject_fd90b0.h"
+#include "gamebryo/nimain/NiAVObject_153ae40.h"
 #include "skyrim_shared/refs/BSPointerHandle_7ec1f0.h"
 #include "../forms/TESForm.h"
 
@@ -142,12 +145,24 @@ public:
     virtual void AddRayHit(const hkpCdBody& body, const hkpShapeRayCastCollectorOutput& hitOutput) = 0;  // 00
     virtual ~hkpRayHitCollector() {}                                                                     // 01
 
+    // Takes hits along the whole ray.
+    void Reset() { earlyOutHitFraction = 1.0f; }
+
     float earlyOutHitFraction;  // 08
 };
 
 class hkpClosestRayHitCollector : public hkpRayHitCollector
 {
 public:
+    hkpClosestRayHitCollector() { Reset(); }
+
+    // Forgets the hit.
+    void Reset()
+    {
+        rayHit.Reset();
+        hkpRayHitCollector::Reset();
+    }
+
     void AddRayHit(const hkpCdBody& body, const hkpShapeRayCastCollectorOutput& hitOutput) override;  // 00
 
     WorldRayCastOutput6a2830 rayHit;  // 10
@@ -159,6 +174,13 @@ class SpecificItemCollector : public hkpClosestRayHitCollector
 {
 public:
     SpecificItemCollector(std::int32_t a_layer, Actor* a_owner);                                       // callee at 0x404230
+    // Starts with no hit and an empty filter, then takes the given one.
+    SpecificItemCollector(std::int32_t a_layer, const CollisionFilter6a2830& a_filter)
+    {
+        filter.filter = 0;
+        SetFilter(a_layer, a_filter);
+    }
+    void SetFilter(std::int32_t a_layer, const CollisionFilter6a2830& a_filter);                       // callee at 0x404350
     void AddRayHit(const hkpCdBody& body, const hkpShapeRayCastCollectorOutput& hitOutput) override;  // 00
 
     CollisionFilter6a2830 filter;          // 70
@@ -212,6 +234,25 @@ struct PickData6a2830
     {
         ray = g_vector19ba670;
         rayInput.to = a_to;
+    }
+
+    // Sets both ends of the ray from points of the game world.
+    void SetStartEnd(const NiPoint3& a_start, const NiPoint3& a_end)
+    {
+        rayInput.from = ScaleToHavok(a_start);
+        SetTo(ScaleToHavok(a_end));
+    }
+
+    // A point of the game world, scaled to the physics world.
+    static hkVector4 ScaleToHavok(const NiPoint3& a_point)
+    {
+        const float* const components = &a_point.x;
+        hkVector4          scaled;
+        for (std::int32_t i = 0; i < 3; ++i) {
+            scaled.quad.m128_f32[i] = components[i] * kWorldToHavok;
+        }
+        scaled.quad.m128_f32[3] = 0.0f;
+        return scaled;
     }
 
     // Only one kind of collector is used at a time.
@@ -394,6 +435,9 @@ public:
     virtual void Slot65(); virtual void Slot66(); virtual void Slot67(); virtual void Slot68(); virtual void Slot69(); virtual void Slot6A();
     virtual void Slot6B(); virtual void Slot6C(); virtual void Slot6D(); virtual void Slot6E(); virtual void Slot6F();
     virtual NiAVObject* Get3D2() const;  // 70
+    virtual void Slot71(); virtual void Slot72();
+    virtual NiPoint3 GetBoundMin() const;  // 73
+    virtual NiPoint3 GetBoundMax() const;  // 74
 
     // The reference that the object belongs to, or null.
     static TESObjectREFR* FindReferenceFor3D(NiAVObject* object);  // callee at 0x2eece0
@@ -430,6 +474,7 @@ public:
     float    Function687450() const;                                    // callee at 0x687450; guess: the eye level above the feet
     NiPoint3 CalculateLOSLocation(LosLocation6a2830 losLocation) const; // callee at 0x6a30c0
     float    GetHeadingTo(const NiPoint3& point);                       // callee at 0x6a32c0
+    CollisionFilter6a2830 GetCollisionFilterInfo();                     // callee at 0x690be0
 
     // The place of the eyes: the head node, or else the eye level, which is lower in the poses Function3ccaa0 tells about.
     NiPoint3 GetEyeLocation() const

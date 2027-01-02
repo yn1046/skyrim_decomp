@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f000000": {
+      "rva": 28687892,
+      "size": null
+    },
+    "__real@3c6a161e": {
+      "rva": 25157212,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?CalculateExactLOS@CombatUtilities@@SA_NPEAVActor@@PEAVTESObjectREFR@@AEBUNiPoint3@@2H@Z": {
+      "rva": 8817120,
+      "size": 941
+    },
+    "?CalculateLOSLocation@Actor@@QEBA?AUNiPoint3@@W4LosLocation6a2830@@@Z": {
+      "rva": 6959296,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3UNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?GetCollisionFilterInfo@Actor@@QEAA?AUCollisionFilter6a2830@@XZ": {
+      "rva": 6884320,
+      "size": null
+    },
+    "??_7SpecificItemCollector@@6B@": {
+      "rva": 25589328,
+      "size": null
+    },
+    "?SetFilter@SpecificItemCollector@@QEAAXHAEBUCollisionFilter6a2830@@@Z": {
+      "rva": 4211536,
+      "size": null
+    },
+    "?g_vector19ba670@@3UhkVector4@@B": {
+      "rva": 26977904,
+      "size": null
+    },
+    "?g_tes32303b8@@3PEAVTES6a2830@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?Pick@TES6a2830@@QEAAPEAVNiAVObject@@AEAUPickData6a2830@@@Z": {
+      "rva": 1732480,
+      "size": null
+    },
+    "?FindReferenceFor3D@TESObjectREFR@@SAPEAV1@PEAVNiAVObject@@@Z": {
+      "rva": 3075296,
+      "size": null
+    },
+    "??1SpecificItemCollector@@UEAA@XZ": {
+      "rva": 7057072,
+      "size": null
+    },
+    "??1hkpClosestRayHitCollector@@UEAA@XZ": {
+      "rva": 4211600,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f000000",
+        "rva": "0x1b5be14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3c6a161e",
+        "rva": "0x17fde5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateExactLOS@CombatUtilities@@SA_NPEAVActor@@PEAVTESObjectREFR@@AEBUNiPoint3@@2H@Z",
+        "rva": "0x8689e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateLOSLocation@Actor@@QEBA?AUNiPoint3@@W4LosLocation6a2830@@@Z",
+        "rva": "0x6a30c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCollisionFilterInfo@Actor@@QEAA?AUCollisionFilter6a2830@@XZ",
+        "rva": "0x690be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SpecificItemCollector@@6B@",
+        "rva": "0x1867650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFilter@SpecificItemCollector@@QEAAXHAEBUCollisionFilter6a2830@@@Z",
+        "rva": "0x404350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_vector19ba670@@3UhkVector4@@B",
+        "rva": "0x19ba670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tes32303b8@@3PEAVTES6a2830@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Pick@TES6a2830@@QEAAPEAVNiAVObject@@AEAUPickData6a2830@@@Z",
+        "rva": "0x1a6f80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindReferenceFor3D@TESObjectREFR@@SAPEAV1@PEAVNiAVObject@@@Z",
+        "rva": "0x2eece0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SpecificItemCollector@@UEAA@XZ",
+        "rva": "0x6baeb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpClosestRayHitCollector@@UEAA@XZ",
+        "rva": "0x404390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

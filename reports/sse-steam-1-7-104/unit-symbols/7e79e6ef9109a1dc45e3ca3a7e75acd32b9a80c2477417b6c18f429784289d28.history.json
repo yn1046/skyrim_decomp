@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7e79e6ef9109a1dc45e3ca3a7e75acd32b9a80c2477417b6c18f429784289d28.json",
+  "versions": [
+    {
+      "sha256": "7e79e6ef9109a1dc45e3ca3a7e75acd32b9a80c2477417b6c18f429784289d28",
+      "base": null,
+      "added": [
+        "?AddContactPoint@hkpSimpleContactConstraintData@@QEAAHAEAVhkpConstraintOwner@@PEAPEAUhkContactPoint@@PEAPEAUhkpContactPointProperties@@@Z",
+        "?MakeRoomForPoint@@YAPEAUhkpSimpleContactConstraintAtom@@PEAU1@AEA_N@Z",
+        "?ReplaceAtoms@hkpConstraintInstance@@QEAAXPEAUhkpSimpleContactConstraintAtom@@0G@Z",
+        "?Add@ByteSlotList@@QEAAHH@Z"
+      ]
+    }
+  ]
+}

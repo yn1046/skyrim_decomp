@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "state by value, the store through SetAt",
+        "nested conditions for the early returns"
+      ],
+      "still_differs": "the original saves its registers after the tests of the two cells, ours at the start",
+      "suspected_cause": "the search is an inline function of its own",
+      "best_similarity": 73.53,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

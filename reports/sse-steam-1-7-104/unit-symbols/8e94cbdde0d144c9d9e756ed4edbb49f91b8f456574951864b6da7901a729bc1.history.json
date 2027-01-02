@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8e94cbdde0d144c9d9e756ed4edbb49f91b8f456574951864b6da7901a729bc1.json",
+  "versions": [
+    {
+      "sha256": "8e94cbdde0d144c9d9e756ed4edbb49f91b8f456574951864b6da7901a729bc1",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?Init@CombatPathingGoalPolicyFindTargetLocation@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "?Init@CombatPathingGoalPolicyStandard@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "?fCombatTargetLocationMaxDistance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_pathing31df208@@3PEAVPathing@@EA",
+        "?Function4dab30@Pathing@@QEAA_NAEAVBSPathingLocation@@0@Z",
+        "?Function859230@CombatTargetLocationSearch@@QEAA_NPEAVCombatNavmeshSearch@@@Z",
+        "?fCombatTargetLocationPathingRadius@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fCombatAngleTolerance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_radiansPerDegree18121c8@@3MB",
+        "?SetPointToFace@BSPathingGoal@@QEAAXAEBVNiPoint3@@M_N@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "??2BSPathingAvoidNodeArray@@SAPEAX_K@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1BSPathingAvoidNodeArray@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?fCombatTargetLocationAvoidNodeRadiusOffset@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?Add@?$BSTArray@VBSPathingAvoidNode@@VBSTArrayHeapAllocator@@@@QEAAIAEBVBSPathingAvoidNode@@@Z",
+        "?g_combatManager3254a78@@3PEAVCombatManager@@EA",
+        "?Function85fa50@SampleMap_85fa50@@QEAAXIPEAUSampleQuery85fa50@@@Z",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1c2590",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "a rough draft"
+      ],
+      "still_differs": "the original counts twice and drops both results, which is refused",
+      "suspected_cause": "a report that was compiled out",
+      "best_similarity": 28.89,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

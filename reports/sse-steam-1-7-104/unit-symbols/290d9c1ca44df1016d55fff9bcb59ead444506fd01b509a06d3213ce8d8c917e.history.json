@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/290d9c1ca44df1016d55fff9bcb59ead444506fd01b509a06d3213ce8d8c917e.json",
+  "versions": [
+    {
+      "sha256": "290d9c1ca44df1016d55fff9bcb59ead444506fd01b509a06d3213ce8d8c917e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEachImpl@V?$Shim@VReference3DUpdater2cfbb0@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@VReference3DUpdater2cfbb0@@@0@@Z",
+        "?g_multiBoundBase31df250@@3PEAVTESBoundObject@@EA",
+        "?g_multiBoundBase31df240@@3PEAVTESBoundObject@@EA",
+        "?g_static31df258@@3PEAVTESBoundObject@@EA",
+        "?Function2e4a20@TESObjectREFR@@QEBA_NXZ",
+        "?sub_14027A490@TESObjectREFR@@SA_NPEBV1@_N@Z",
+        "?Function17fcd0@TESObjectREFR@@QEAAXI_N@Z",
+        "?Function675c30@Actor@@QEBA_NXZ",
+        "?Function2e9e40@TESObjectREFR@@QEAA_NXZ",
+        "?g_modelLoader219e5e8@@3PEAVModelLoader@@EA",
+        "?QueueReference@ModelLoader@@QEAAXPEAVTESObjectREFR@@W4IO_TASK_PRIORITY@@_N@Z",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

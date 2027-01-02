@@ -38,6 +38,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a visitor for the loop over the effects",
+        "iterator classes, functors and lambdas",
+        "about 15000 forms of the loop, its guard and its result"
+      ],
+      "still_differs": "two registers are exchanged; with a visitor that can stop they agree, but the loop tests at the other end",
+      "suspected_cause": "a loop over the array with a result that stops it",
+      "best_similarity": 92.99,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

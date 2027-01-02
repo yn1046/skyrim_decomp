@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8762dc3d189757d9b95106823cef7c0f71242ceb4f32fae0b3ced432f88c82f3.json",
+  "versions": [
+    {
+      "sha256": "8762dc3d189757d9b95106823cef7c0f71242ceb4f32fae0b3ced432f88c82f3",
+      "base": null,
+      "added": [
+        "?sub_14027A490@TESObjectREFR@@SA_NPEBV1@_N@Z",
+        "?Function675c30@Actor@@QEBA_NXZ"
+      ]
+    }
+  ]
+}

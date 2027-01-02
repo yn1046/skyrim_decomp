@@ -5,12 +5,14 @@
 // BSScript, BSScript::Internal, IFuncCallQuery, CallType, kMember, kStatic, kGetter, kSetter, GetFunctionCallInfo, a_callType, a_arg2, a_arg3, a_arg4, a_arg5: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Variable, Variable::Cleanup, varType, value, TypeInfo, TypeInfo::RawType, kNone, ObjectTypeInfo, ObjectTypeInfo::name, size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; reduced views
 // IVMSaveLoadInterface, SaveGame, LoadGame, MarkSaveInvalid, GetSaveGameVersion, CleanupSave, Unk_06, DropAllRunningData, Unk_08, Unk_09, Unk_0A, Unk_0B, Unk_0C, Unk_0D, Unk_0E, GetStackByID, GetWritableStringTable, GetWritableStringTable2, WritableStringTable: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot signatures reduced
-// IFuncCallQuery::PreSave, Variable::PreSave, AddToStringTable, saveLoad, string, rawType, data: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// IFuncCallQuery::PreSave, Variable::PreSave, Variable::operator=, Variable::Assign, AddToStringTable, saveLoad, string, rawType, data: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // parentTypeInfo, docString, ObjectTypeInfo::data, a_type: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// unk0C, unk20, unk24, unk28: GUESS(low)
+// unk0C, unk20, unk24, unk28, a_rhs: GUESS(low)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141317920.cpp:19 resembles TypeInfo::TypeInfo (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140533d20.cpp:68 resembles Variable::~Variable (not opened while drafting; nothing was adapted from it; CC0-1.0)
-// Adapted bodies: the constructor of TypeInfo from f4blk_142790000_4_f4.cpp:215. Variable::~Variable resembles powerof3/CommonLibSSE@654e55f src/RE/V/Variable.cpp:44 (GPL-3.0; found by the origin check, nothing was adapted from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142700000_9_f4.cpp:107
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141314cf0.cpp:98 resembles Variable::operator= (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Adapted bodies: the constructor of TypeInfo from f4blk_142790000_4_f4.cpp:215; Variable::operator= from f4blk_142700000_9_f4.cpp:107. Variable::~Variable resembles powerof3/CommonLibSSE@654e55f src/RE/V/Variable.cpp:44 (GPL-3.0; found by the origin check, nothing was adapted from it)
 // Variable::PreSave is CollectSaveStrings in the CrashLogger names
 // BSFixedString, BSFixedStringCS, BSIntrusiveRefCounted, BSScrapArray, BSTSmartPointer: from the included headers, labelled there
 #pragma once
@@ -56,13 +58,20 @@ namespace BSScript
         Variable() : varType(TypeInfo::kNone), value(nullptr) {}
         ~Variable() { Cleanup(); }
 
+        Variable& operator=(const Variable& a_rhs)
+        {
+            Assign(a_rhs);
+            return *this;
+        }
+
         void PreSave(IVMSaveLoadInterface& saveLoad) const;  // callee at 0x1490ac0
 
         TypeInfo varType;  // 00
         void*    value;    // 08
 
     private:
-        void Cleanup();  // callee at 0x1491a00
+        void Assign(const Variable& a_rhs);  // callee at 0x1491b00
+        void Cleanup();                      // callee at 0x1491a00
     };
 
     class ObjectTypeInfo : public BSIntrusiveRefCounted  // 00

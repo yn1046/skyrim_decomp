@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fb1ace7d7ff7089d8656bc4d208db57554188e3d2ef9f99cbf519bf5a1d79b90.json",
+  "versions": [
+    {
+      "sha256": "fb1ace7d7ff7089d8656bc4d208db57554188e3d2ef9f99cbf519bf5a1d79b90",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?InitLoadGame@AIProcess@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function6e0b40@ActorPackage@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?GetActor@BGSLoadFormData@@QEAAPEAVActor@@XZ",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?ClearFurniture@AIProcess@@QEAAXPEAVActor@@@Z",
+        "?ExistInSameSpace@TESObjectREFR@@SA_NPEBV1@0_N@Z",
+        "?IsPerch@TESObjectREFR@@QEBA_NXZ",
+        "?SetMarkerReserved@TESObjectREFR@@QEAA_NIPEAVActor@@_N1@Z",
+        "?SetMarkerUsed@TESObjectREFR@@QEAA_NIPEAVActor@@_N1@Z",
+        "?IsInSittingSleepingState@Actor@@QEAA_N_N@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Function729da0@AIProcess@@QEAAXXZ",
+        "?Function7274c0@AIProcess@@QEAAXPEAVActor@@@Z",
+        "?CheckCachedValueFlags@AIProcess@@QEAAXPEAVActor@@@Z",
+        "?Function7286d0@AIProcess@@QEAAXXZ",
+        "?InitLoadGame_QueuedItems@MiddleHighUtil@@YAXAEAPEAVQueuedItem@@PEAVBGSLoadFormBuffer@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

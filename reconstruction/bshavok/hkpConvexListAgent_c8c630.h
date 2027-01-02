@@ -1,11 +1,12 @@
-// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names; community declarations; the pinned image listing).
+// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names; community declarations; the Fallout 3 sibling decompilation, for two names; the pinned image listing).
 // Code origin: written from the pinned image listing; the timed calls follow hkpDefaultWorldMaintenanceMgr_b80a80 (reconstruction/bshavok/hkpDefaultWorldMaintenanceMgr_b80a80.cpp) in open pull request 4119 (commit a9ff0c2244, same contributor, MIT).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // hkpConvexListAgent: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; CrashLogger lists 0xc8c630 as its member without a real name
-// hkpConvexListAgent::Functionc8c630, Functioncc27f0: GUESS(low)
+// hkpConvexListAgent::Functionc8c630: GUESS(low)
+// TestGsk, AddCdBodyPair: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); src/havok/physics/collide/agent/convexagent/gjk/hkpgskbaseagent.cpp:901
 // Func00d2e970: GUESS(low); the placeholder name of the merged unit bshavok/Globals_c8baa0.cpp, which has no declaration to include
 // hkpFlagCdBodyPairCollector, hkpCdBodyPairCollector: EXE_RTTI STANDIN; the table the function stores, and its base. The base is also in bshavok/hkpCdBodyPairCollector_408b50.h, without the flag and with a destructor of its own, which this function does not call
-// earlyOut, Slot01, Slot02: GUESS(low); a flag and the two virtual slots after the destructor, whose names are unknown
+// earlyOut, Slot02: GUESS(low); a flag and the second virtual slot after the destructor, whose name is unknown
 // a_bodyA, a_bodyB, a_input, a_collector: GUESS(low)
 // g_timerList1a1ae90, g_timerName1a1aea0, g_timerName1a1aeb0: GUESS(low); strings in the image, named by address
 // hkpCdBody, hkpCollisionInput, hkTimerBeginList, hkTimerSplitList, hkTimerEndList: from bshavok/hkpWorld_b5a190.h, labelled there
@@ -31,7 +32,7 @@ public:
     hkpCdBodyPairCollector() : earlyOut(false) {}
     // Empty: the collectors own nothing.
     virtual ~hkpCdBodyPairCollector() {}
-    virtual void Slot01(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) = 0;  // 01
+    virtual void AddCdBodyPair(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) = 0;  // 01
     virtual void Slot02();                                                        // 02
 
     bool earlyOut;  // 08
@@ -42,13 +43,14 @@ static_assert(offsetof(hkpCdBodyPairCollector, earlyOut) == 0x8, "hkpCdBodyPairC
 class hkpFlagCdBodyPairCollector : public hkpCdBodyPairCollector
 {
 public:
-    void Slot01(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) override;  // 01
+    void AddCdBodyPair(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) override;  // 01
 };
 static_assert(sizeof(hkpFlagCdBodyPairCollector) == 0x10, "hkpFlagCdBodyPairCollector size");
 
-// callee at 0xcc27f0; a guess: reports the pair when the two shapes touch
-void Functioncc27f0(hkpCdBody* a_bodyA, hkpCdBody* a_bodyB, hkpCollisionInput* a_input, hkpCdBodyPairCollector& a_collector);
+// callee at 0xcc27f0; reports the pair when the two shapes overlap or the search for their distance fails
+void TestGsk(hkpCdBody* a_bodyA, hkpCdBody* a_bodyB, hkpCollisionInput* a_input, hkpCdBodyPairCollector& a_collector);
 
+// Collides a convex shape with a list of convex shapes.
 class hkpConvexListAgent
 {
 public:

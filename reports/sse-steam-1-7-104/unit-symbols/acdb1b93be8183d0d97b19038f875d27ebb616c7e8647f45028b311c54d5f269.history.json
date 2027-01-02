@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/acdb1b93be8183d0d97b19038f875d27ebb616c7e8647f45028b311c54d5f269.json",
+  "versions": [
+    {
+      "sha256": "acdb1b93be8183d0d97b19038f875d27ebb616c7e8647f45028b311c54d5f269",
+      "base": null,
+      "added": [
+        "__imp_CoCreateGuid",
+        "?GetText@SessionText_12531b0@@QEAAXAEAUFixedText_12531b0@@@Z",
+        "?GetProcessUtility@BSWin32SystemUtility@@SAPEAV1@XZ",
+        "?Function15993d0@BSWin32SystemUtility@@QEAA_NXZ",
+        "?g_guidWord20d5060@@3V?$SettingT@VINIPrefSettingCollection@@@@A",
+        "?g_guidWord20d5078@@3V?$SettingT@VINIPrefSettingCollection@@@@A",
+        "?g_guidWord20d5090@@3V?$SettingT@VINIPrefSettingCollection@@@@A",
+        "?g_guidWord20d50a8@@3V?$SettingT@VINIPrefSettingCollection@@@@A",
+        "?g_emptyText1b58020@@3QBDB",
+        "CopyText_10c240",
+        "?g_identifierFormat1acd550@@3QBDB",
+        "?Format@FixedText_1291880@@QEAAHPEBDZZ",
+        "?g_savedFormat1ad3450@@3QBDB",
+        "?g_savedName1ad3440@@3QBDB",
+        "?Function5ec450@Obj5ec450@@SAXPEBDZZ",
+        "?GetPreferences_665c30@@YAPEAVINIPrefSettingCollection@@XZ",
+        "?g_loadedFormat1ad34a0@@3QBDB"
+      ]
+    }
+  ]
+}

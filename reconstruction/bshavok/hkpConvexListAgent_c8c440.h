@@ -1,10 +1,11 @@
-// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names; community declarations; the pinned image listing).
+// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names; community declarations; the Fallout 3 sibling decompilation, for two names; the pinned image listing).
 // Code origin: written from the pinned image listing; the pair collectors and the timed calls follow hkpConvexListAgent_c8c630 (reconstruction/bshavok/hkpConvexListAgent_c8c630.cpp) in open pull request 4184 (commit 8d3b9660eb, contrib/batch-59, same contributor, MIT).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // hkpConvexListAgent: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger lists 0xc8c440 as its member without a real name; declared again because the merged bshavok/hkpSymmetricAgentLinearCast_c7bc10.h has the class without this function
-// hkpConvexListAgent::Functionc8c440, Functioncc27f0, Functioncc2b00: GUESS(low)
+// hkpConvexListAgent::Functionc8c440, Functioncc2b00: GUESS(low)
+// TestGsk, AddCdBodyPair: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); src/havok/physics/collide/agent/convexagent/gjk/hkpgskbaseagent.cpp:901
 // hkpFlagCdBodyPairCollector, hkpCdBodyPairCollector: STANDIN EXE_RTTI; the table the function stores, and its base; hkpCdBodyPairCollector is declared again because the merged bshavok/hkpCdBodyPairCollector_408b50.h has it without the flag and with a destructor of its own, which this function does not call
-// earlyOut, Slot01, Slot02: GUESS(low); a flag and the two virtual slots after the destructor, whose names are unknown
+// earlyOut, Slot02: GUESS(low); a flag and the second virtual slot after the destructor, whose name is unknown
 // hkpClosestCdPointCollector: STANDIN EXE_RTTI; the table the function stores; declared again because the merged bshavok/hkpCdPointCollector_3ffe90.h has it without its members and with a destructor that is a call
 // hkpCdPointCollector, AddCdPoint, Reset, earlyOutDistance, a_point: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared again because the merged bshavok/hkpCdPointCollector_3ffe90.h has only the destructor and bshavok/hkpSymmetricAgentLinearCast_c7bc10.h has its own hkpCollisionInput, which cannot stand beside bshavok/hkpWorld_b5a190.h
 // hkContactPoint, position, separatingNormal, hkpCdPoint, contact, unweldedNormal, cdBodyA, cdBodyB, hkpRootCdPoint, rootCollidableA, shapeKeyA, rootCollidableB, shapeKeyB: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); hkContactPoint is declared again because bshavok/hkpSymmetricAgentLinearCast_c7bc10.h cannot be included, hkpRootCdPoint because the merged bshavok/bhkCharProxyController.h has only its member at 0x30
@@ -103,7 +104,7 @@ public:
     hkpCdBodyPairCollector() : earlyOut(false) {}
     // Empty: the collectors own nothing.
     virtual ~hkpCdBodyPairCollector() {}
-    virtual void Slot01(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) = 0;  // 01
+    virtual void AddCdBodyPair(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) = 0;  // 01
     virtual void Slot02();                                                        // 02
 
     bool earlyOut;  // 08
@@ -114,7 +115,7 @@ static_assert(offsetof(hkpCdBodyPairCollector, earlyOut) == 0x8, "hkpCdBodyPairC
 class hkpFlagCdBodyPairCollector : public hkpCdBodyPairCollector
 {
 public:
-    void Slot01(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) override;  // 01
+    void AddCdBodyPair(const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB) override;  // 01
 };
 static_assert(sizeof(hkpFlagCdBodyPairCollector) == 0x10, "hkpFlagCdBodyPairCollector size");
 
@@ -126,11 +127,12 @@ struct ConvexListShapec8c440 : public hkpShape
 };
 static_assert(offsetof(ConvexListShapec8c440, minDistanceToUseConvexHullForGetClosestPoints) == 0x30, "ConvexListShapec8c440::minDistanceToUseConvexHullForGetClosestPoints offset");
 
-// callee at 0xcc27f0; a guess: reports the pair when the two shapes touch
-void Functioncc27f0(hkpCdBody* a_bodyA, hkpCdBody* a_bodyB, hkpCollisionInput* a_input, hkpCdBodyPairCollector& a_collector);
+// callee at 0xcc27f0; reports the pair when the two shapes overlap or the search for their distance fails
+void TestGsk(hkpCdBody* a_bodyA, hkpCdBody* a_bodyB, hkpCollisionInput* a_input, hkpCdBodyPairCollector& a_collector);
 // callee at 0xcc2b00; a guess: reports the closest points of the two shapes
 void Functioncc2b00(hkpCdBody* a_bodyA, hkpCdBody* a_bodyB, hkpCollisionInput* a_input, hkpCdPointCollector& a_collector);
 
+// Collides a convex shape with a list of convex shapes.
 class hkpConvexListAgent
 {
 public:

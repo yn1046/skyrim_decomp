@@ -3,6 +3,8 @@
 // SPDX-License-Identifier: CC0-1.0
 // hkpExtendedMeshShape: EXE_RTTI
 // hkClass: CRASHLOGGER_PDB(59818@2026.10.24)
+// hkpMeshShape: EXE_RTTI
+// a_mesh: GUESS(low)
 // type, materialIndexStridingType, materialStriding, materialIndexBase, materialIndexStriding, numMaterials, materialBase, userData, numTriangleShapes, vertexBase, numVertices, indexBase, vertexStriding, triangleOffset, indexStriding, stridingType, flipAlternateTriangles, extrusion, transform, childShapes, rotation, translation, embeddedTrianglesSubpart, padding: OBSERVED; names, offsets and kinds as in the class descriptions in the image
 // aabbHalfExtents, aabbCenter, materialClass, numBitsForSubpartIndex, trianglesSubparts, shapesSubparts, weldingInfo, weldingType, defaultCollisionFilterInfo, cachedNumChildShapes, triangleRadius: OBSERVED; names, offsets and kinds as in the class descriptions in the image
 // recalculateAabbExtents, SetWeldingType, Subpart, TrianglesSubpart, ShapesSubpart, a_radius, a_numBitsForSubpartIndex, a_flag, a_rhs: GUESS(low)
@@ -20,6 +22,7 @@
 #include "bshavok/hkpShape_c56dc0.h"
 
 class hkClass;
+class hkpMeshShape;
 struct hkTransform;
 
 // Triangles and shapes that keep their data elsewhere.
@@ -57,8 +60,8 @@ public:
         TrianglesSubpart() :
             flipAlternateTriangles(0)
         {
-            userData = 0;
             extrusion.setZero();
+            userData = 0;
             transform.translation.setZero();
             transform.rotation = g_vector19ba510;
             transform.scale = hkVector4(1.0f, 1.0f, 1.0f, 1.0f);
@@ -99,6 +102,7 @@ public:
     static_assert(sizeof(ShapesSubpart) == 0x60, "ShapesSubpart size");
 
     hkpExtendedMeshShape(float a_radius, int a_numBitsForSubpartIndex);
+    hkpExtendedMeshShape(const hkpMeshShape* a_mesh);  // compared: 0xc56ef0
     hkpExtendedMeshShape(hkFinishLoadedObjectFlag a_flag);  // callee at 0xc58660
     ~hkpExtendedMeshShape() override;
 
