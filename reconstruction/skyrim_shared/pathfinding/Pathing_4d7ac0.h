@@ -25,14 +25,13 @@
 // BSNavmeshInfo: CRASHLOGGER_PDB(59818@2026.10.24); declared only
 // BSPathingLocation, location, navMeshInfo, navMeshInfoArray, pathingCell, triangle, flags, clientData: CRASHLOGGER_PDB(59818@2026.10.24)
 // FindRandomPointWithinRadius, BSRandom, BSRandom::Float: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged BSNavmesh_11e43d0.h
-// HasNavMeshData, GetNavMeshAndTriangle: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetRandomNumber: CRASHLOGGER_PDB(59818@2026.10.24)
 // Pathing: STANDIN EXE_RTTI; partial view
 // TESObjectCELL, TESWorldSpace: EXE_RTTI; declared only
 // GetPathingCell, a_location, a_radius, a_cell, a_worldSpace, a_cellOut, a_pointOut: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 // RandomGenerator, RandomGenerator::GetSingleton, kAllNumbers, generator, number, a_min, a_max, a_limit: GUESS(low); as in the merged BSNavmesh_11e43d0.h
 // Function11b6e50, Function11b70b0, Function4d75a0, Function4d7ac0, Function11e31d0, GetTriangleCenter, kNoTriangle: GUESS(low)
-// a_navMesh, a_center, a_result, a_point, a_triangle, a_triangleOut, a_flagOut, corners, center, first, second, third: GUESS(low)
+// a_navMesh, a_center, a_result, a_point, a_triangle, a_triangleOut, a_flagOut, corners, center: GUESS(low)
 // unk00C, unk0C, unk2C: GUESS(low); named by offset
 #pragma once
 
@@ -152,12 +151,9 @@ public:
     NiPoint3 GetTriangleCenter(std::uint16_t a_triangle) const
     {
         const BSNavmeshTriangle& corners = triangles.data()[a_triangle];
-        const BSNavmeshVertex    first = vertices.data()[corners.vertices[0]];
-        const BSNavmeshVertex    second = vertices.data()[corners.vertices[1]];
-        const BSNavmeshVertex    third = vertices.data()[corners.vertices[2]];
-        NiPoint3                 center = first.location;
-        center += second.location;
-        center += third.location;
+        NiPoint3                 center = vertices.data()[corners.vertices[0]].location;
+        center += vertices.data()[corners.vertices[1]].location;
+        center += vertices.data()[corners.vertices[2]].location;
         center *= 0.333333f;  // one third, to the digits the game has
         return center;
     }
@@ -189,12 +185,6 @@ public:
     // guess: works out the navmesh and the triangle of the location when they are not known yet and keeps them; false when
     // there are none.
     bool Function11b70b0();  // callee at 0x11b70b0
-
-    // Whether the location has navmesh data.
-    bool HasNavMeshData() const;  // callee at 0x11b7080
-
-    // Hands out the navmesh and the triangle of a location that is placed on a navmesh.
-    bool GetNavMeshAndTriangle(BSTSmartPointer<BSNavmesh>& a_navMesh, std::uint16_t& a_triangle) const;  // callee at 0x11b6f20
 
     NiPoint3                       location;          // 00
     std::uint32_t                  unk0C;             // 0C
