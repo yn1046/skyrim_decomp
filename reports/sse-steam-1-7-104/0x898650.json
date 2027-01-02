@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "48ff926a9fc9993d81af4289c9004a1dbd9a38664df08e75796611800f106861",
+        "object_sha256": "1ac3ee7106c7e53d269aa865cbd1eb1c9c8506534ea9e8275def2101116c7ec9",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTSmartPointer.h",
@@ -48,7 +48,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "584e5925851e142873f9740c96c75ff70ae5a44e",
+    "base_sha": "1d10f4cd5f8f7469ed6e05312412bf74427c1d4f",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -59,7 +59,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "f62d802dafcfd14dec792a662519c1a733842d41",
+    "head_sha": "eb25167ee476aa72015f2825271e0f3457db1992",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -72,10 +72,10 @@
     "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53315232194,
+    "run_id": 53354960039,
     "rva": "0x898650",
     "schema": 2,
-    "source_sha256": "9a1031148b81736d19dd5369c1ca2bb285caeceab431d690cb757f3542520d07",
+    "source_sha256": "dc00380d68f3ffa1123a409aa69e9b61508e1e7427466db00533e82d7b55265c",
     "status": "pass",
     "symbols": [
       "?Function898650@CombatBehaviorStalk_898650@@QEAAXXZ"
@@ -111,7 +111,7 @@
         "candidate": {
           "code_section_sha256": "166128e84f5544822dfae8e2d4fb1f0f2af63b0d916bad29c3f9a16ec9b20882",
           "code_sections": 5,
-          "object_sha256": "48ff926a9fc9993d81af4289c9004a1dbd9a38664df08e75796611800f106861"
+          "object_sha256": "1ac3ee7106c7e53d269aa865cbd1eb1c9c8506534ea9e8275def2101116c7ec9"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -212,7 +212,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatBehaviorStalk_898650.cpp",
-          "source_revision": "9a1031148b81736d19dd5369c1ca2bb285caeceab431d690cb757f3542520d07"
+          "source_revision": "dc00380d68f3ffa1123a409aa69e9b61508e1e7427466db00533e82d7b55265c"
         },
         "symbol_map_sha256": "ead5279800c029b893c1014b30caa7138d44e939148d4978fb7d10478ecc7628",
         "target": {
@@ -225,7 +225,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatBehaviorStalk_898650.cpp",
-    "digest": "9a1031148b81736d19dd5369c1ca2bb285caeceab431d690cb757f3542520d07",
+    "digest": "dc00380d68f3ffa1123a409aa69e9b61508e1e7427466db00533e82d7b55265c",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTSmartPointer.h",

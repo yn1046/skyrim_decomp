@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b93ceb85c4cb301a8f1f94474349112e6f1fda233391aa8fb8371a9609568ba4.json",
+  "versions": [
+    {
+      "sha256": "b93ceb85c4cb301a8f1f94474349112e6f1fda233391aa8fb8371a9609568ba4",
+      "base": null,
+      "added": [
+        "__real@447a0000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?InitLoadGame@SandBoxActorPackageData@@UEAAXPEAVActorPackageLoadFormBuffer@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function2e4920@TESObjectREFR@@QEAAX_N@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?Function2ff6d0@TESObjectREFR@@QEAA_N_N@Z",
+        "?SetMarkerReserved@TESObjectREFR@@QEAA_NIPEAVActor@@_N1@Z",
+        "?g_nullHandle219e55c@@3IB",
+        "?GetLinkedRef@ExtraDataList@@QEBAPEAVTESObjectREFR@@PEBVBGSKeyword@@@Z",
+        "?Function16d980@ExtraDataList@@QEAAPEAUPatrolRefData@@XZ",
+        "?g_counterValue3275610@@3IA",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}
