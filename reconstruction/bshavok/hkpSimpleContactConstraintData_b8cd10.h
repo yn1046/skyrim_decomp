@@ -21,7 +21,7 @@
 #include <cstddef>
 #include <cstdint>
 
-#include "../../../../reconstruction/bshavok/ByteSlotList_b8d890.h"
+#include "ByteSlotList_b8d890.h"
 
 class hkpConstraintInstance;
 class hkpEntity;
