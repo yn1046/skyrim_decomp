@@ -11,8 +11,7 @@
 
 ## What differed
 
-The test of the shape after the path without collision data, and the registers around it. The original also takes the
-address of the transform once, before that test.
+The test of the shape after the path without collision data, and the registers around it.
 
 ## Spellings tried that did not help
 

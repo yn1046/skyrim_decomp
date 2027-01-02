@@ -96,6 +96,7 @@ constexpr std::int32_t kLockModeNone = 0;
 constexpr std::int32_t kLockModeLocked = 1;
 
 // Chooses how reference counts are guarded, for all objects.
+// It is a free function here, because the included class does not declare it.
 void setLockMode(std::int32_t a_mode);  // callee at 0xaa2ab0
 
 // The pool whose workers are threads of the processor the game runs on.

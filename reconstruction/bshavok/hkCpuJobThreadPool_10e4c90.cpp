@@ -36,7 +36,7 @@ hkCpuJobThreadPool::hkCpuJobThreadPool(const hkCpuJobThreadPoolSettings& a_setti
         worker.timerEnd = nullptr;
         worker.isKilled = false;
         worker.clearTimers = false;
-        // The caller gives either no list or a list with a processor for every worker.
+        // A list must name a processor for every worker; this is not tested.
         if (a_settings.hardwareThreadIds._size > 0) {
             worker.processor = a_settings.hardwareThreadIds._data[i];
         } else {
