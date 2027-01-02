@@ -1,5 +1,6 @@
 // Source exposure: mixed (pinned image listing and shared headers with community declarations and sibling credits).
 // Code origin: reconstructed using shared A* code. Names and filter construction updated from the public Fallout 4 sibling after matching.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140770000_e_o2.cpp:1125 (the default arm of the switch over the answer of the node map; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140780000_a_f5_mbstarrayheap-bstarray-nipoint3copy-nipoint3math-nipoint3ops-nipoint3.cpp:614 (BuildNodePath, consulted after the match)
 // Adapted bodies: the two hide filter constructors follow lines 597 and 604 of that file (CC0-1.0).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
@@ -168,6 +169,8 @@ public:
             node = nullptr;
             break;
         default:
+            // NOTE: original keeps a separate defensive default arm that repeats the null, as in the merged
+            // NavMeshSearchFitSphere_4eaa20.h and BSPrecomputedNavmeshInfoSearch_11c9980.h and in the cited Fallout 4 sibling switch.
             node = nullptr;
             break;
         }

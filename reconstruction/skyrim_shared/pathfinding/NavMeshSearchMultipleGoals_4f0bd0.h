@@ -2,6 +2,7 @@
 // Code origin: reconstructed from the pinned image listing with adapted bodies as listed under Adapted bodies.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations through Pathing_4d7ac0.h; full text: licenses/CommonLibSSE-GPL-3.0.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140770000_e_o2.cpp:1125 (the default arm of the switch over the answer of the node map; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140780000_3_o2.cpp:1236 (node creation, by way of the merged BSNavmeshSearch_11ff790.h; the file itself was not opened; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_d_o2.cpp:1061 (AddNode, by way of the merged BSNavmeshSearch_11ff790.h; the file itself was not opened; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142510000_a_f2.cpp:129 (AddStartNode and BSFastNavmeshTriLocation::Key, by way of the merged BSNavmeshSearch_11ff790.h; the file itself was not opened; CC0-1.0)
@@ -52,6 +53,8 @@ public:
             node = nullptr;
             break;
         default:
+            // NOTE: original keeps a separate defensive default arm that repeats the null, as in the merged
+            // NavMeshSearchFitSphere_4eaa20.h and BSPrecomputedNavmeshInfoSearch_11c9980.h and in the cited Fallout 4 sibling switch.
             node = nullptr;
             break;
         }
