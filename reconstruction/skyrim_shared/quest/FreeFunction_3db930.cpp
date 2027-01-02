@@ -15,3 +15,11 @@ BSContainer::ForEachResult ForEachAlias_3db930(const BSTArray<BGSBaseAlias*>& a_
     }
     return BSContainer::ForEachResult::kContinue;
 }
+
+// 0x3d31d0 Function3d31d0
+// Adapted bodies: none. Calls the traversal defined above.
+BSContainer::ForEachResult Function3d31d0(const TESQuest& quest)
+{
+    ClearCachedText clear;
+    return ForEachAlias_3db930(quest.aliases, clear);
+}

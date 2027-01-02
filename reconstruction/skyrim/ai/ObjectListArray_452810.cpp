@@ -22,3 +22,11 @@ bool ObjectListArray_452810::Equals(const ObjectListArray_452810& a_other, const
     }
     return false;
 }
+
+// 0x4529b0 Function4529b0
+// Adapted bodies: none. Calls the traversal defined above.
+bool Function4529b0(const ObjectListArray_452810& lhs, const ObjectListArray_452810& rhs)
+{
+    ItemsEqual_452810 equal;
+    return lhs.Equals(rhs, equal);
+}
