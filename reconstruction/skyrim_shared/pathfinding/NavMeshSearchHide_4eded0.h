@@ -163,11 +163,15 @@ public:
             return created;
         }
         case ASTAR_MUST_SET_LINKDATA:
-            return node;
+            break;
         case ASTAR_OLD_COST_IS_BETTER:
-            return nullptr;
+            node = nullptr;
+            break;
+        default:
+            node = nullptr;
+            break;
         }
-        return nullptr;
+        return node;
     }
 
     // Remember the first start triangle in the search.

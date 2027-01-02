@@ -12,7 +12,7 @@ bool Parser14a6a50::Function14a6a50(const char* const& a_name, Type14a6a50*& a_o
 {
     Type14a6a50 type;
     const char* sourceName = source->GetName();
-    const bool parsed = Parse14dac00(type, unk18, source, unk30, unk31, false, (unk32 & kBoth) == kBoth, sourceName, errorLogger);
+    const bool parsed = Parse14dac00(type, &stringTable, source, unk30, unk31, false, (unk32 & kBoth) == kBoth, sourceName, errorLogger);
     if (parsed) {
         if (type.isNative) {
             char text[0x400];

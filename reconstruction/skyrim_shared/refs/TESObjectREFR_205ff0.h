@@ -2,6 +2,8 @@
 // Code origin: original; a partial view of a placed reference, shared by FreeFunction_205ff0 and PathingDoor_4e12e0; offsets come from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR, TESObjectREFR::parentCell, TESObjectCELL, TESWorldSpace, NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::CreateRefHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSPointerHandle: declared in the included BSPointerHandleLookup.h
 // TESObjectREFR::GetWorldSpace: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // TESObjectREFR::Function3010a0, unk30: GUESS(low) STANDIN
 // TESForm, BSHandleRefObject: declared in the included headers
@@ -20,6 +22,8 @@ class TESWorldSpace;
 class TESObjectREFR : public TESForm, public BSHandleRefObject
 {
 public:
+    BSPointerHandle<TESObjectREFR> CreateRefHandle();  // callee at 0x2f60c0
+
     TESWorldSpace*  GetWorldSpace() const;  // callee at 0x2f3e00
     const NiPoint3& Function3010a0();       // callee at 0x3010a0
 
