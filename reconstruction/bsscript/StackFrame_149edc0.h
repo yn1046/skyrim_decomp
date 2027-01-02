@@ -4,7 +4,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142700000_1_f4.cpp:240
 // UnlinkedTypes::Function, returnTypeName, docString, isNative, isGlobal, isPropertyFunction, userFlags, paramNameArray, paramTypeArray, localNameArray, localTypeArray, instructionStream: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in bsscript/Function_14da610.h, whose BSFixedString cannot be included together with bscore/BSFixedString.h
 // UnlinkedTypes::Function::AddToStringTable: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// StringArray, InstructionStream: STANDIN GUESS(low); only what their destructors need; the full classes are in bscore/BSTArray_ce0a20.h and bsscript/InstructionStream_14d7570.h
+// StringArray, StringArray::size, InstructionStream: STANDIN GUESS(low); only what their destructors need; the full classes are in bscore/BSTArray_ce0a20.h and bsscript/InstructionStream_14d7570.h
 // UnlinkFunction14a1a00, a_function, a_type, a_machine, a_unlinked, a_table, heap, buffer, allocSize, unk00, unk12, unk14, unk1C: GUESS(low)
 // Stack, StackFrame, IFunction, IVirtualMachine: from bsscript/StackFrame_14a1bf0.h, labelled there
 #pragma once

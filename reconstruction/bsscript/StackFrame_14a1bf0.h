@@ -10,7 +10,7 @@
 // StackFrame, parent, previousFrame, owningFunction, owningObjectType, instructionPointer, self, size, Stack, policy, profilePolicy, pages, frames, top, returnValue, MemoryPage, pageSize, buf, MemoryPageData, page: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
 // StackFrame::instructionsValid: CRASHLOGGER_PDB(59818@2026.10.24)
 // Stack::PreSave: GUESS(low); named after StackFrame::PreSave, which it calls for each frame
-// PageList, PageList::GetCount, PageList::GetData, MemoryPage::GetSize, capacity, isLocal, heapPages, localPages, count, freeBytes, NoneVariable, none, kScriptContext, unk04, unk68, unk5C, a_address, a_saveLoad, a_machine, found, offset, firstPage, lastPage, context, i: GUESS(low)
+// PageList, PageList::GetCount, PageList::GetData, PageList::operator[], MemoryPage::GetSize, capacity, isLocal, heapPages, localPages, count, freeBytes, NoneVariable, none, kScriptContext, unk04, unk68, unk5C, a_address, a_saveLoad, a_machine, found, offset, firstPage, lastPage, context, i: GUESS(low)
 // IVirtualMachine, a_index, a_frame, a_pageHint: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AutoMemContext, BSFixedString, BSIntrusiveRefCounted, BSTSmartPointer, IVMSaveLoadInterface, ObjectTypeInfo, Variable: from the included headers, labelled there
 #pragma once

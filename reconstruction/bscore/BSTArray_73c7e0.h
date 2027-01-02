@@ -4,7 +4,6 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140790000_b_f5_mbsscraparray-bstarray-nipoint3copy-nipoint3.cpp:196 (similar body: BSTArray::BSTArray, CC0-1.0; found by the origin check after drafting, not opened, nothing adapted)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140276080.cpp:109 (similar body: BSTArray::begin, CC0-1.0; found by the origin check after drafting, not opened, nothing adapted)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140b05740.cpp:93 (similar body: BSTArray::AddUninitialized, CC0-1.0; found by the origin check after drafting, not opened, nothing adapted)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14009bfa0.cpp:539 resembles BSTArray::operator[] (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // BSTArray, BSTArrayHeapAllocator, BSTArrayBase, _data, _capacity, _size: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IAllocatorFunctor, Allocate, Reallocate, Deallocate, a_num, a_elemSize, a_minNewSizeInItems, a_frontCopyCount, a_shiftCount, a_backCopyCount, a_capacity: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayAllocatorFunctor: EXE_RTTI STANDIN
@@ -12,8 +11,7 @@
 // AppendIndex: GUESS(medium); named as in the merged BSTArrayAppendBase.h
 // BSTArray::AddUninitialized: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSTArray::begin, BSTArray::push_back, a_value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSTArray::operator[]: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// _allocator, a_index, a_allocator, a_functor, a_count, functor, index, Allocator: GUESS(low)
+// _allocator, a_allocator, a_functor, a_count, functor, index, Allocator: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -97,9 +95,6 @@ public:
 
     // The first element.
     T* begin() { return static_cast<T*>(this->_data); }
-
-    // One element; the index is not checked.
-    T& operator[](std::uint32_t a_index) { return static_cast<T*>(this->_data)[a_index]; }
 
     // Appends a copy of a_value; leaves the array as it is when there is no room.
     void push_back(const T& a_value)
