@@ -30,7 +30,7 @@
 // Calendar, Calendar::GetHour, g_calendar21a05d0: from skyrim_shared/world/Calendar_785fe0.h, labelled there
 // TESPackage, TESNPC, TESObjectREFR, Actor, TESBoundObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members used here
 // Actor::IsAlarmed: CRASHLOGGER_PDB(59818@2026.10.24)
-// Actor::IsInDialogue: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim/ai/Actor.h
+// Actor::IsInDialogue: GUESS(low); the name of the merged skyrim/ai/Actor.h, which credits CrashLogger; the committed name list has no name for 0x6a15e0
 // Actor::Function696a40, Actor::Function6a15c0, Actor::Function6a2150, TESNPC::Function3c4440, ActorProcess::Function6f71b0: GUESS(low); named by address
 // ActorProcess::SetCurrentActionComplete, ActorProcess::SetPackageDone, ActorProcess::SetTargetActivated: GUESS(low); the names merged units give them
 // SIT_SLEEP_STATE: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_709000.h
