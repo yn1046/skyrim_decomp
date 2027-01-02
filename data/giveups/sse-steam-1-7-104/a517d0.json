@@ -32,6 +32,21 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "smart pointers moved, swapped and copied",
+        "named results, other returns and flags"
+      ],
+      "still_differs": "the address of the result is not stored at the start, and one more place on the stack is used",
+      "suspected_cause": "an inline function with a second return and an object passed by value",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
