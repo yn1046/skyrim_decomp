@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/427e1ea551a96a95a329a4f1b7b98e8c26c9cd75b0c670e0ea91971b96475a2b.json",
+  "versions": [
+    {
+      "sha256": "427e1ea551a96a95a329a4f1b7b98e8c26c9cd75b0c670e0ea91971b96475a2b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ForEachAlias_3db930@@YA?AW4ForEachResult@BSContainer@@AEBV?$BSTArray@PEAVBGSBaseAlias@@VBSTArrayHeapAllocator@@@@AEBUClearCachedText@@@Z",
+        "?g_refAliasTypeName31e0290@@3VBSFixedString@@B",
+        "?HashKeyce25f0@@YAXPEAIPEBX@Z",
+        "?gPtrTable2fb870@@3UPtrTable2fb870@@A",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?g_invalidHandle219e55c@@3IB",
+        "?SizeOf32@CRC32Calculator@@SAXAEAII@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetExtraTextDisplayData@ExtraDataList@@QEBAPEAVExtraTextDisplayData@@XZ",
+        "?sub@ExtraTextDisplayData@@QEAAAEAVBSFixedString@@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "?Function3d31d0@@YA?AW4ForEachResult@BSContainer@@AEBVTESQuest@@@Z"
+      ]
+    }
+  ]
+}

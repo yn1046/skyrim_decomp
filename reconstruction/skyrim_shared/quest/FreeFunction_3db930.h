@@ -22,6 +22,7 @@
 #include "../../bscore/BSTHashMap_3d5c70.h"
 #include "../refs/BSPointerHandleLookup.h"
 
+class BGSBaseAlias;
 class TESQuest;
 class TESObjectREFR;
 using ObjectRefHandle = BSPointerHandle<TESObjectREFR>;
@@ -94,11 +95,14 @@ public:
         return handle;
     }
 
-    std::uint8_t                               unk000[0x70];     // 000
+    std::uint8_t                               unk000[0x58];     // 000
+    // TESQuest::aliases: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in TESQuest.h
+    BSTArray<BGSBaseAlias*>                    aliases;          // 058
     BSTHashMap<std::uint32_t, ObjectRefHandle> refAliasMap;      // 070
     std::uint8_t                               unk0A0[0x30];     // 0A0
     mutable BSReadWriteLock                    aliasAccessLock;  // 0D0
 };
+static_assert(offsetof(TESQuest, aliases) == 0x58, "TESQuest::aliases offset");
 static_assert(offsetof(TESQuest, refAliasMap) == 0x70, "TESQuest::refAliasMap offset");
 static_assert(offsetof(TESQuest, aliasAccessLock) == 0xD0, "TESQuest::aliasAccessLock offset");
 
@@ -204,3 +208,6 @@ struct ClearCachedText
 };
 
 BSContainer::ForEachResult ForEachAlias_3db930(const BSTArray<BGSBaseAlias*>& a_aliases, const ClearCachedText& a_functor);  // compared: 0x3db930
+
+// Function3d31d0, quest, clear: GUESS(low)
+BSContainer::ForEachResult Function3d31d0(const TESQuest& quest);  // compared: 0x3d31d0
