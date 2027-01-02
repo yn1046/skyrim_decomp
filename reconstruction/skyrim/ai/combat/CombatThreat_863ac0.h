@@ -8,8 +8,10 @@
 // DeleteThis: as in ThreatTable_8655b0.h, labelled there
 // NiPoint3, NiMatrix3, BuildFromAnglesZYX, SqrLength: from NiTransform_3508d0.h and its includes, labelled there
 // AnyShape, Line863ac0, Capsule863ac0, Cone863ac0, Sphere863ac0, Moving863ac0: GUESS(low) STANDIN; shape layouts as in skyrim/ai/SweptShape_56b580.h
+// kind: GUESS(low); as in ThreatTable_8655b0.h
+// capsule, cone, movingSphere, movingCapsule, movingCone: GUESS(low)
 // location, angle, reach, spread, cachedLinearVelocity: GUESS(low); as in skyrim/ai/combat/CombatThreat_863f50.h
-// a_start, a_vector, a_radius, a_end, a_shape, a_move, a_factor, a_point, Scale, data, Tag, a_time, a_path, type, line, start, vector, length2, radius, end, shape, move, center, Set, Store, rotation, direction, kConeSpread: GUESS(low)
+// a_start, a_vector, a_radius, a_end, a_shape, a_move, a_factor, a_point, Scale, Tag, a_time, a_path, type, line, start, vector, length2, radius, end, shape, move, center, Set, Store, rotation, direction, kConeSpread: GUESS(low)
 // g_forward20ced58, g_sphere32049a0, g_capsule32049a4, g_movingSphere32049a8, g_cone32049ac, g_movingCone32049b0, g_movingCapsule32049b4: GUESS(low)
 #pragma once
 #include <cstddef>
@@ -81,10 +83,21 @@ struct Moving863ac0
     NiPoint3 move;
 };
 
+// ThreatTable_8655b0.h supplies a 56-byte destination and reads its leading shape tag.
+// These are the five alternatives written by PredictPath. Each starts with the tag.
 struct AnyShape
 {
-    std::uint32_t data[14];
+    union
+    {
+        std::uint8_t kind = 0xFF;
+        Capsule863ac0 capsule;
+        Cone863ac0 cone;
+        Moving863ac0<Sphere863ac0, g_movingSphere32049a8> movingSphere;
+        Moving863ac0<Capsule863ac0, g_movingCapsule32049b4> movingCapsule;
+        Moving863ac0<Cone863ac0, g_movingCone32049b0> movingCone;
+    };
 };
+static_assert(sizeof(AnyShape) == 0x38, "AnyShape size");
 
 // Copy only the selected shape into the caller's path storage.
 template<class T>
