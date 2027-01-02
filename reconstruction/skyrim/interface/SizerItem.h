@@ -43,8 +43,17 @@ namespace Sizing
             bounds.Set(0.0f, 0.0f, a_width, a_height);
         }
 
+        // Start with the element's current bounds until its sizer lays it out.
         SizerItem(mpSizer& a_sizer, UI_element& a_element, std::int32_t a_proportion,
-            std::uint32_t a_flags, std::int32_t a_border);
+            std::uint32_t a_flags, std::int32_t a_border) :
+            element(&a_element)
+        {
+            sizer = &a_sizer;
+            proportion = a_proportion;
+            flags = a_flags;
+            border = a_border;
+            bounds.Set(a_element.GetRect());
+        }
 
         static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
 
@@ -83,7 +92,7 @@ namespace Sizing
         virtual void AddSpace(float a_width, float a_height, std::int32_t a_proportion, std::uint32_t a_flags,
             std::int32_t a_border);                                   // 0E
         virtual void Add(UI_element* a_element, std::int32_t a_proportion, std::uint32_t a_flags,
-            std::int32_t a_border);                                   // 0F
+            std::int32_t a_border);                                   // 0F, compared: 0x15f9ba0
         virtual void InsertSpace(std::uint32_t a_index, float a_width, float a_height, std::int32_t a_proportion,
             std::uint32_t a_flags, std::int32_t a_border);            // 10
         virtual void Insert(std::uint32_t a_index, UI_element* a_element, std::int32_t a_proportion,

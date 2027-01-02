@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4a56086da9af266daadac82ed7a89478ef03a5fd0c0bcbc4c90f344909c19346.json",
+  "versions": [
+    {
+      "sha256": "4a56086da9af266daadac82ed7a89478ef03a5fd0c0bcbc4c90f344909c19346",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0AutoWater_520cb0@@QEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_autoWater_520cb0@@3PEAVAutoWater_520cb0@@EA",
+        "??1Entry_520cb0@@QEAA@XZ",
+        "??0Entry_520cb0@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "memset",
+        "??0WaterArrayAlloc_520cb0@@QEAA@XZ",
+        "??0WaterArrayBase_520cb0@@QEAA@XZ",
+        "?g_meshesDir_520cb0@@3QBDB",
+        "?g_waterNifFmt_520cb0@@3QBDB",
+        "FormatString_520cb0",
+        "?DemandModel_520cb0@@YAHPEBDAEAV?$WaterPtr_520cb0@VNiNode_520cb0@@@@AEBUModelArgs_520cb0@@@Z",
+        "?g_ripplesNifFmt_520cb0@@3QBDB",
+        "??1AutoWaterSingleton_520cb0@@QEAA@XZ",
+        "??1EntryBlock_520cb0@@QEAA@XZ",
+        "??1WaterArray_520cb0@@QEAA@XZ",
+        "??1?$WaterPtr_520cb0@VNiAVObject_520cb0@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$WaterPtr_520cb0@VNiNode_520cb0@@@@QEAA@XZ",
+        "??1WaterArrayAlloc_520cb0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

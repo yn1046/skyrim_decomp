@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f92072c8044f99e83378a4fed52f47f20d10bce2560f405de688ceec5390f144.json",
+  "versions": [
+    {
+      "sha256": "f92072c8044f99e83378a4fed52f47f20d10bce2560f405de688ceec5390f144",
+      "base": null,
+      "added": [
+        "__real@41a00000",
+        "__real@4034000000000000",
+        "__GSHandlerCheck",
+        "?globalToLocal@GASMovieClipProto@@SAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "?GetTarget_d606c0@GFxSprite@@SAPEAV1@AEBVGASFnCall@@@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToObjectInterface_d0e5f0@GASValue@@QEBAPEAVGASObjectInterface@@PEAVGASEnvironment@@@Z",
+        "?ToNumber_d0e090@GASValue@@QEBANPEAVGASEnvironment@@@Z",
+        "??0GMatrix2D@@QEAA@XZ",
+        "?GetWorldMatrix@GFxCharacter@@QEBAXPEAVGMatrix2D@@@Z",
+        "?TransformByInverse@GMatrix2D@@QEBAXPEAV?$GPoint@M@@AEBV2@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

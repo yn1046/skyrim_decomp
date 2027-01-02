@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9283d0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "helpers and lambdas with returns, nested tests, loops that run once",
+        "the list with and without a constructor"
+      ],
+      "still_differs": "the code agrees; two clean-up states without an action are missing",
+      "suspected_cause": "a jump out of a nested scope inside the scope of the item",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

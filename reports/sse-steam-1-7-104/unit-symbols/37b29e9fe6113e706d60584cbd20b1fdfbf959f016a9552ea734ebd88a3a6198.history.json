@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/37b29e9fe6113e706d60584cbd20b1fdfbf959f016a9552ea734ebd88a3a6198.json",
+  "versions": [
+    {
+      "sha256": "37b29e9fe6113e706d60584cbd20b1fdfbf959f016a9552ea734ebd88a3a6198",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function116b6e0@UI@@QEAAXAEBVBSFixedString@@_N@Z",
+        "?Function116b9c0@UI@@QEAAXAEBVBSFixedString@@@Z",
+        "?GetAt@?$BSTHashMap@VBSFixedString@@UUIMenuEntry@@@@QEBA_NAEBVBSFixedString@@AEAUUIMenuEntry@@@Z",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "??1UIMenuEntry@@QEAA@XZ",
+        "?Function116f0e0@IMenu@@QEAAXXZ",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$PointerMapTraits@VBSFixedString@@UUIMenuEntry@@@@@@QEAA_NAEBVBSFixedString@@AEBUUIMenuEntry@@AEAUNoOpPreviousValueFunctor@@@Z"
+      ]
+    }
+  ]
+}

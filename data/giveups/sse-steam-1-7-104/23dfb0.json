@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x23dfb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "shapes of the loops",
+        "two list headers",
+        "several search helpers"
+      ],
+      "still_differs": "the owner and the lock have each other s register; one deleting destructor is called in the original and expanded in ours",
+      "suspected_cause": "another list class",
+      "best_similarity": 66.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

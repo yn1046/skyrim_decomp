@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "homelab-wine": {
+      "mac-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -27,7 +27,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "44aa66311b6a699790a0b7761dc5a98076e44ee89321ffbc06a364ba312b02ed",
+        "object_sha256": "9b01c39afd76cba7779ffc5e61aac1e57f68691422817f3d8337eff47e507074",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTArray.h",
@@ -58,18 +58,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "637012ad66b86d2c3888274b93046569f4b7fbf3",
+    "base_sha": "acee8c4b442cbd991ab04c66ebf520298b97922a",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "homelab-wine",
+      "host_id": "mac-wine",
       "loader": "wine",
-      "machine": "homelab-podman",
-      "os": "linux"
+      "machine": "maintainer-mac",
+      "os": "macos"
     },
-    "head_sha": "b0cb2d65993432c91c398067ae1fe51254b00d97",
+    "head_sha": "1869ae41d066c0dc2b19e6a300542487a48fd686",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -82,10 +82,10 @@
     "recipe_sha256": "179c2bf352c7eba9488c788c3b28f0f4bff54cb03ff7355b6d4117f59afbb1a6",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53097808661,
+    "run_id": 53339304477,
     "rva": "0xc4ca40",
     "schema": 2,
-    "source_sha256": "4fb43583098826bf7bf7279ebddc84a52bb09fac3e5fdaef62f9ceac447dfc45",
+    "source_sha256": "bc14aea01c18d841c9385f496603a7a1fd2d222a41dfaf536f66933a34c06d01",
     "status": "pass",
     "symbols": [
       "?samplePartialTracks@hkaSplineCompressedAnimation@@UEBAXMIPEAUhkQsTransform@@IPEAMPEAVhkaChunkCache@@@Z"
@@ -101,9 +101,17 @@
     "unit": "reconstruction/bshavok/hkaSplineCompressedAnimation_c4ca40.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "drafter_model": "openai-codex/gpt-6.3-astra and anthropic/claude-opus-5-6",
   "function_id": "sse-steam-1-7-104-0xc4ca40",
   "match_record_schema": 2,
+  "matchers": [
+    {
+      "handle": "wyrmkeep"
+    },
+    {
+      "handle": "fullclogdestroyer"
+    }
+  ],
   "notes": [
     "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
   ],
@@ -114,14 +122,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "homelab-wine",
-      "compiled_on": "homelab-wine",
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "a3dbc62476c66e57dec4ab3813cd87bb0489b83c2d01518bebd3c27a22cbd835",
           "code_sections": 1,
-          "object_sha256": "44aa66311b6a699790a0b7761dc5a98076e44ee89321ffbc06a364ba312b02ed"
+          "object_sha256": "9b01c39afd76cba7779ffc5e61aac1e57f68691422817f3d8337eff47e507074"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -185,7 +193,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bshavok/hkaSplineCompressedAnimation_c4ca40.cpp",
-          "source_revision": "4fb43583098826bf7bf7279ebddc84a52bb09fac3e5fdaef62f9ceac447dfc45"
+          "source_revision": "bc14aea01c18d841c9385f496603a7a1fd2d222a41dfaf536f66933a34c06d01"
         },
         "symbol_map_sha256": "7cc076a320b68ce2c3eb38b0a0c1d5b0234e0d56dbf6270a8cd4d2a078765e3b",
         "target": {
@@ -198,7 +206,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bshavok/hkaSplineCompressedAnimation_c4ca40.cpp",
-    "digest": "4fb43583098826bf7bf7279ebddc84a52bb09fac3e5fdaef62f9ceac447dfc45",
+    "digest": "bc14aea01c18d841c9385f496603a7a1fd2d222a41dfaf536f66933a34c06d01",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTArray.h",
@@ -226,7 +234,7 @@
       "reconstruction/unmapped/support/NiPointer.h"
     ]
   },
-  "submitter": "fullclogdestroyer",
+  "submitter": "wyrmkeep",
   "symbol_map": {
     "path": "reports/sse-steam-1-7-104/unit-symbols/7cc076a320b68ce2c3eb38b0a0c1d5b0234e0d56dbf6270a8cd4d2a078765e3b.json",
     "sha256": "7cc076a320b68ce2c3eb38b0a0c1d5b0234e0d56dbf6270a8cd4d2a078765e3b"

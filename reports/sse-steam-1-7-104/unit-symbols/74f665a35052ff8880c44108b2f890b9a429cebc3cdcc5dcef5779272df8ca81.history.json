@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/74f665a35052ff8880c44108b2f890b9a429cebc3cdcc5dcef5779272df8ca81.json",
+  "versions": [
+    {
+      "sha256": "74f665a35052ff8880c44108b2f890b9a429cebc3cdcc5dcef5779272df8ca81",
+      "base": null,
+      "added": [
+        "?LoadGame@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@@Z",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@SavedTable_63ec10@@QEAA_NAEBUEntry_63ec10@@0AEAUNoOpPreviousValueFunctor@@@Z",
+        "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?NoOpFunctor@?$BSTScatterTable@_KUEntry_63ec10@@@@SAXAEB_KAEBUEntry_63ec10@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?LoadVariableSizedValue@Buffer_63ec10@@QEAAIXZ",
+        "?RestoreA@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@_N@Z",
+        "?RestoreB@Persistent_63ec10@@QEAAXPEAUBuffer_63ec10@@_N@Z"
+      ]
+    }
+  ]
+}

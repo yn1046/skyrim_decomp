@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/18a4506fc4bab77e91e45dce44b2b427f48dcfb969499ce2babb80410733fc6c.json",
+  "versions": [
+    {
+      "sha256": "18a4506fc4bab77e91e45dce44b2b427f48dcfb969499ce2babb80410733fc6c",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__real@3f800000",
+        "__real@358637bd",
+        "__real@bf800000",
+        "__real@3fc90fdb",
+        "__real@bfc90fdb",
+        "__real@40490fdb",
+        "__CxxFrameHandler3",
+        "?Function15725a0@@YAXPEAXMAEBUVec3_15725a0@@10@Z",
+        "?g_unitAxis20ced68@@3UVec3_15725a0@@B",
+        "asinf",
+        "__libm_sse2_sincosf_",
+        "??_7BSCapsuleConstructor@@6B@",
+        "?AddIndexedShape@@YAXPEAXPEAVBSShapeConstructor@@000@Z",
+        "??1BSShapeConstructor@@UEAA@XZ",
+        "??1BSCapsuleConstructor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d050ee4c18791f0abbf601f0139cf8c7b0ea7c479e14d8c383df50b8d01baac8.json",
+  "versions": [
+    {
+      "sha256": "d050ee4c18791f0abbf601f0139cf8c7b0ea7c479e14d8c383df50b8d01baac8",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??$_Insertion_sort_unchecked@PEAVTextRecord_13c0740@@UTextOrder_13c0740@@@std@@YAPEAVTextRecord_13c0740@@PEAV1@QEAV1@UTextOrder_13c0740@@@Z",
+        "__security_cookie",
+        "??0?$FixedString_13c0740@$0CI@$00@@QEAA@$$QEAV0@@Z",
+        "?append@?$FixedString_13c0740@$0EA@$0A@@@QEAAXPEBD_K@Z",
+        "?CompareTexts_128ec10@@YAHPEBD0@Z",
+        "??$_Move_backward_unchecked1@PEAVTextRecord_13c0740@@PEAV1@@std@@YAPEAVTextRecord_13c0740@@PEAV1@00U_General_ptr_iterator_tag@0@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?append@?$FixedString_13c0740@$0CI@$00@@QEAAXPEBD_K@Z",
+        "??4?$vector@DV?$StdAllocator@D@impl@bnet@@@std@@QEAAAEAV01@$$QEAV01@@Z",
+        "??4TextRecord_13c0740@@QEAAAEAV0@$$QEAV0@@Z",
+        "??1?$RecordText_13c0740@$0EA@$0A@@@QEAA@XZ",
+        "??1?$RecordText_13c0740@$0CI@$00@@QEAA@XZ",
+        "__security_check_cookie",
+        "??1TextRecord_13c0740@@QEAA@XZ"
+      ]
+    }
+  ]
+}

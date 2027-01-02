@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/24134765d2812626fb9c05ff6263decc7d3dbd1ac0d64546bcafb1afdb873045.json",
+  "versions": [
+    {
+      "sha256": "24134765d2812626fb9c05ff6263decc7d3dbd1ac0d64546bcafb1afdb873045",
+      "base": null,
+      "added": [
+        "__xmm@000000003f8000003f80000000000000",
+        "__real@3b2b92a6",
+        "__real@3f400000",
+        "__xmm@80000000800000008000000080000000",
+        "__real@3f800000",
+        "__real@bf800000",
+        "__CxxFrameHandler3",
+        "?Init@UI3DSceneManager_9894d0@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiCamera_9894d0@@QEAA@XZ",
+        "?g_defaultFOV20d6b88@@3MA",
+        "??0NiFrustum_9894d0@@QEAA@_N@Z",
+        "?g_farClip20bbe30@@3MA",
+        "?g_nearClip20bbe18@@3MA",
+        "?g_screenHeight33363c8@@3IA",
+        "?g_screenWidth33363c4@@3IA",
+        "tanf",
+        "?SetViewFrustum@NiCamera_9894d0@@QEAAXAEBUNiFrustum_9894d0@@@Z",
+        "?LookAtWorldPoint@NiCamera_9894d0@@QEAAXAEBUNiPoint3_9894d0@@0@Z",
+        "?UpdateObjectUpwards@NiCamera_9894d0@@QEAAXAEAUNiUpdateData_9894d0@@@Z",
+        "??0BSCullingProcess_9894d0@@QEAA@PEAX@Z",
+        "??0BSShaderAccumulator_9894d0@@QEAA@I@Z",
+        "??0ShadowSceneNode_9894d0@@QEAA@IIIIII@Z",
+        "?SetShadowSceneNode_9894d0@@YAXHPEAVShadowSceneNode_9894d0@@@Z",
+        "??0NiNode_9894d0@@QEAA@G@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

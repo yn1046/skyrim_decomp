@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/38510d121255dd4db23a6b2cc1e57ee18343c64f8ff66e386bbbac29ade2f224.json",
+  "versions": [
+    {
+      "sha256": "38510d121255dd4db23a6b2cc1e57ee18343c64f8ff66e386bbbac29ade2f224",
+      "base": null,
+      "added": [
+        "__real@358637bd",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?Update@MovementPathManagerAgentStaticAvoider@@UEAAXAEBUMovementPathManagerUpdateData@@AEAVMovementPathManagerAgentReturnData@@@Z",
+        "?g_name3350af0@@3VBSFixedString@@A",
+        "?Function1250ec0@Obj1250cd0@@QEAAXAEBUNiPoint3@@0M@Z",
+        "?g_fAcceptableErrorRatio20d4468@@3VSetting@@A",
+        "?g_fDefaultAvoidNodeCost20d4480@@3VSetting@@A",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CE@@@@array_reserve@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBUIAllocatorFunctor@array_reserve@@II@Z",
+        "?g_bStaticAvoidanceTriggerMovementBlocked20d4408@@3VSetting@@A",
+        "?g_messageInterfaceName3350a40@@3VBSFixedString@@B",
+        "?instance@?$BSTSingletonExplicit@VMovementManager@@@@2PEAVMovementManager@@EA",
+        "??0BSPathingLocation@@QEAA@XZ",
+        "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV0@@Z",
+        "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "?g_fDefaultStaticAvoidNodeRadius20d4498@@3VSetting@@A",
+        "??1?$BSTSmartPointer@VMovementMessage@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CE@@@@array_reserve@@UEAA@XZ"
+      ]
+    }
+  ]
+}

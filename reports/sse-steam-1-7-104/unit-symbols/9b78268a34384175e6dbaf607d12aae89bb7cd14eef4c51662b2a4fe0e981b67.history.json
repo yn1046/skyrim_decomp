@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9b78268a34384175e6dbaf607d12aae89bb7cd14eef4c51662b2a4fe0e981b67.json",
+  "versions": [
+    {
+      "sha256": "9b78268a34384175e6dbaf607d12aae89bb7cd14eef4c51662b2a4fe0e981b67",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PerformCellNodeAttach@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@PEAVNiNode@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetNiNode@TESObjectREFR@@QEAAPEAVNiAVObject@@XZ",
+        "?EnterReferenceListLock@TESObjectCELL@@QEAAXXZ",
+        "?GetCell3D@TESObjectCELL@@QEBAPEAVNiNode@@XZ",
+        "?g_shadowSceneNode@@3PEAVShadowSceneNode@@EA",
+        "?StageAlwaysRenderChildRemove@BSPortalGraph@@QEAAXPEAVNiAVObject@@@Z",
+        "?AttachObjectToMultibounds@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@_N1@Z",
+        "?g_actor31df300@@3PEAVTESObjectREFR@@EA",
+        "?GetLight@TESObjectREFR@@QEAAPEAUREFR_LIGHT@@XZ",
+        "?AddLight@ShadowSceneNode@@QEAAXPEAVNiLight@@_N@Z",
+        "?Function6d7510@Actor@@QEAAXPEAVShadowSceneNode@@@Z",
+        "?AttachObjectToList@ShadowSceneNode@@QEAAXPEAVNiAVObject@@_N@Z",
+        "?ExitReferenceListLock@TESObjectCELL@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

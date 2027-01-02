@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?SampleIndividualTransformTracks@hkaSplineCompressedAnimation@@UEBAXMPEBGIPEAUhkQsTransform@@@Z": {
+      "rva": 12897616,
+      "size": 635
+    },
+    "?Functionc52bd0@@YAPEAXPEADPEBIII@Z": {
+      "rva": 12921808,
+      "size": null
+    },
+    "?Functionc4d780@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEAEAUhkVector4@@@Z": {
+      "rva": 12900224,
+      "size": null
+    },
+    "?SampleRotation@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEPEAX@Z": {
+      "rva": 12900128,
+      "size": null
+    },
+    "?Functionc4d800@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEAEAUhkVector4@@@Z": {
+      "rva": 12900352,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SampleIndividualTransformTracks@hkaSplineCompressedAnimation@@UEBAXMPEBGIPEAUhkQsTransform@@@Z",
+        "rva": "0xc4cd50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionc52bd0@@YAPEAXPEADPEBIII@Z",
+        "rva": "0xc52bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionc4d780@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEAEAUhkVector4@@@Z",
+        "rva": "0xc4d780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SampleRotation@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEPEAX@Z",
+        "rva": "0xc4d720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionc4d800@hkaSplineCompressedAnimation@@QEBAXMEEHAEAPEBEAEAUhkVector4@@@Z",
+        "rva": "0xc4d800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

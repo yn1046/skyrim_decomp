@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "?Function424410@BSFaceGenAnimationData@@QEAAX_N0@Z": {
+      "rva": 4342800,
+      "size": 650
+    },
+    "?Reset@BSFaceGenAnimationData@@QEAAXM_N000@Z": {
+      "rva": 4342224,
+      "size": null
+    },
+    "?Lock@SpinLock424410@@QEAAXI@Z": {
+      "rva": 1789312,
+      "size": null
+    },
+    "?Function4249c0@BSFaceGenAnimationData@@QEAAXXZ": {
+      "rva": 4344256,
+      "size": null
+    },
+    "?Function430870@BSFaceGenKeyframeMultiple424410@@QEAA_NM@Z": {
+      "rva": 4393072,
+      "size": null
+    },
+    "?Function4246c0@BSFaceGenAnimationData@@QEAAXPEBM@Z": {
+      "rva": 4343488,
+      "size": null
+    },
+    "?Function246fe0@@YAXPEAUEntry424410@@@Z": {
+      "rva": 2387936,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function424410@BSFaceGenAnimationData@@QEAAX_N0@Z",
+        "rva": "0x424410",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reset@BSFaceGenAnimationData@@QEAAXM_N000@Z",
+        "rva": "0x4241d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lock@SpinLock424410@@QEAAXI@Z",
+        "rva": "0x1b4d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4249c0@BSFaceGenAnimationData@@QEAAXXZ",
+        "rva": "0x4249c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function430870@BSFaceGenKeyframeMultiple424410@@QEAA_NM@Z",
+        "rva": "0x430870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4246c0@BSFaceGenAnimationData@@QEAAXPEBM@Z",
+        "rva": "0x4246c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function246fe0@@YAXPEAUEntry424410@@@Z",
+        "rva": "0x246fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

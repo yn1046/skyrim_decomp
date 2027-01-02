@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46bc0444bd5cd56704644a878492ad347d2e5c02feaebd952162464a7f386817.json",
+  "versions": [
+    {
+      "sha256": "46bc0444bd5cd56704644a878492ad347d2e5c02feaebd952162464a7f386817",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function561fd0@@YAXPEAUController_561fd0@@PEAUFormBuffer_561fd0@@@Z",
+        "?LoadActorHandle_561fd0@@YAXPEAUGameBuffer_561fd0@@PEAUActorHandle_561fd0@@@Z",
+        "?GetActor@FormData_561fd0@@QEAAPEAULoadedActor_561fd0@@XZ",
+        "?GetHandle@LoadedActor_561fd0@@QEAA?AUActorHandle_561fd0@@XZ",
+        "?LoadDataEndian@GameBuffer_561fd0@@QEAAXPEAXII@Z",
+        "?g_groupManager_561fd0@@3PEAUGroupManager_561fd0@@EA",
+        "?GetGroup@GroupManager_561fd0@@QEAAPEAUGroup_561fd0@@I@Z",
+        "?LoadGame@Timer_561fd0@@QEAAXPEAUGameBuffer_561fd0@@@Z",
+        "??0SpinLockGuard_561fd0@@QEAA@PEAVBSSpinLock@@@Z",
+        "?LoadCount@GameBuffer_561fd0@@QEAAIXZ",
+        "?Allocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NII@Z",
+        "?Reallocate@?$PointerArray_561fd0@UAimController_561fd0@@@@QEAA_NIIIII@Z",
+        "?LoadObject_561fd0@@YAPEAUSavedObject_561fd0@@PEAUGameBuffer_561fd0@@@Z",
+        "?Resize@AreaArray_561fd0@@QEAAXI@Z",
+        "?Allocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NII@Z",
+        "?Reallocate@?$PointerArray_561fd0@UTargetSelector_561fd0@@@@QEAA_NIIIII@Z",
+        "?LoadGame@State_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "?LoadGame@Inventory_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "?LoadGame@Blackboard_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "?LoadGame@Behavior_561fd0@@QEAAXPEAUFormBuffer_561fd0@@@Z",
+        "??1SpinLockGuard_561fd0@@QEAA@XZ"
+      ]
+    }
+  ]
+}
