@@ -7,6 +7,8 @@
 // Adapted bodies: none
 #include "CellReferenceTable_2cfbb0.h"
 
+// Unloads the model of a reference that should not show one, and queues the model of a reference that should; marker
+// objects are left alone.
 inline BSContainer::ForEachResult Reference3DUpdater2cfbb0::operator()(NiPointer<TESObjectREFR> a_ref) const
 {
     if (a_ref) {

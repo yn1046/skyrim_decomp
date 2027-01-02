@@ -27,8 +27,8 @@ inline bool NeedsTarget(SANDBOX_PROCEDURE a_procedure)
 }
 
 // Sets the references up again after loading: marks those of handle4C and handle54, drops the entries that lost the
-// target they need, reserves the marker on the reference of handle4C or starts over without it, and reads the idle
-// time of the patrol place linked to the reference of handle14 when that was not done yet.
+// target they need, reserves the marker on the reference of handle4C or starts over without it, and, when that was not
+// done yet, reads the idle time from the patrol data of the reference of handle14, if that one has a linked reference.
 void SandBoxActorPackageData::InitLoadGame(ActorPackageLoadFormBuffer*)
 {
     constexpr std::int32_t  kNoProcedure = -1;

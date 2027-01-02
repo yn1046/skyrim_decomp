@@ -9,7 +9,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations in the included CombatBehaviorThread.h; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // CombatPath, CombatPathT, CombatPathRequestGeneric, CombatPathDestinationNone, CombatPathingRequest, CombatApproachTargetSpeedController, CombatPathSpeedController: EXE_RTTI STANDIN; only the members used here are declared
 // CombatPathDestination, CombatPathDestinationLocation, CombatPathingSearchPolicy: EXE_RTTI STANDIN; the bases without data as in CombatPathT_8e8d90.h
-// CombatPathUtilities::CreateGenericPath: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// CombatPathUtilities::CreateGenericPath, the body of CombatPathDestinationLocation::CombatPathDestinationLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // CombatPath::AddAvoidNode: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in CombatPath.h
 // BSPathingAvoidNode: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; as in CombatBehaviorContextFlee_89f020.h
 // AVOID_NODE_TYPE, kPoint, point1, point2, cost, type: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in CombatBehaviorContextFlee_89f020.h

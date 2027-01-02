@@ -35,12 +35,12 @@ extern const float    g_float19675c0;      // data at 0x19675c0, holds minus one
 
 bool IsMovementAnimationDriven(const Actor* a_subject);  // callee at 0x687ac0, declared only
 
-// The function at 0x8f20c0: a distance worked out for the actor and its target.
+// The function at 0x8f20c0; its result is used as a distance here. Its recorded unit reads the first object only.
 float Function8f20c0(Actor* a_actor, Actor* a_target);  // callee at 0x8f20c0
 
 // Goes far enough past one side of a line.
-// NOTE: the merged CombatPathingGoalPolicyFlankDistant_8939c0.h lists one more float at 1C; the constructor used here sets none there, and
-// with that member the function does not match.
+// NOTE: the size is that of the merged CombatPathingGoalPolicyFlank_893e90.h; the merged CombatPathingGoalPolicyFlankDistant_8939c0.h lists
+// one more float at 1C, which the constructor used here does not set.
 class CombatPathingGoalPolicyFlankDistant
 {
 public:
