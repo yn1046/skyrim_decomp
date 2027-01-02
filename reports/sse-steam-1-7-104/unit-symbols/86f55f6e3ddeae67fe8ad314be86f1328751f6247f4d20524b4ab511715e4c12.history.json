@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/86f55f6e3ddeae67fe8ad314be86f1328751f6247f4d20524b4ab511715e4c12.json",
+  "versions": [
+    {
+      "sha256": "86f55f6e3ddeae67fe8ad314be86f1328751f6247f4d20524b4ab511715e4c12",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?AddGraph@Objbd9ad0@@QEAAXPEAVBShkbAnimationGraph@@@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBShkbAnimationGraph@@@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

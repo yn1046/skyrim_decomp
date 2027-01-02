@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "4f618bf3e8a03ff2e56b1e923d4550a591f66939b40462e1adfbbdccff18e62b",
+        "object_sha256": "0d2b2316ed268dbb6cbb80b717d9bcf603b4792e0d3d8ae88e36b4da4bf792c9",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bshavok/FreeFunction_1051980.cpp",
@@ -46,7 +46,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "b6ae3f6cdd84403cc5ece44d3bdcf32c9354e5a5",
+    "base_sha": "57d581fe9f2f08cab27fe73039125a17a2547279",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -57,7 +57,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "05dc99bb994a4a08a7168ffccb21b6dd4ea466f8",
+    "head_sha": "93a951c98b7aa8a860adaf47497ae88efcc67794",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -70,10 +70,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 53352774401,
+    "run_id": 53356110354,
     "rva": "0x1051980",
     "schema": 2,
-    "source_sha256": "eadb994baeff7729c3c9819831e4aa52b4618037ab5873a40b39ad03422c3e2d",
+    "source_sha256": "b622aa450beb7671915eff12e8580689574b9e87aa3ce8cb30ae52695d012e41",
     "status": "pass",
     "symbols": [
       "?IsUnusableTriangle@@YA_NAEBUNiPoint3@@00M@Z"
@@ -109,7 +109,7 @@
         "candidate": {
           "code_section_sha256": "e2568e9ff8a0320d9b4c8d93418b165a420abd3bc8aa67ab80bb519671eff0bc",
           "code_sections": 1,
-          "object_sha256": "4f618bf3e8a03ff2e56b1e923d4550a591f66939b40462e1adfbbdccff18e62b"
+          "object_sha256": "0d2b2316ed268dbb6cbb80b717d9bcf603b4792e0d3d8ae88e36b4da4bf792c9"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -173,7 +173,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bshavok/FreeFunction_1051980.cpp",
-          "source_revision": "eadb994baeff7729c3c9819831e4aa52b4618037ab5873a40b39ad03422c3e2d"
+          "source_revision": "b622aa450beb7671915eff12e8580689574b9e87aa3ce8cb30ae52695d012e41"
         },
         "symbol_map_sha256": "8e7a37f48ce224c230f1d3a8d99e69c2c190fb2d8b874b2c01ffc7b202d01f92",
         "target": {
@@ -186,7 +186,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bshavok/FreeFunction_1051980.cpp",
-    "digest": "eadb994baeff7729c3c9819831e4aa52b4618037ab5873a40b39ad03422c3e2d",
+    "digest": "b622aa450beb7671915eff12e8580689574b9e87aa3ce8cb30ae52695d012e41",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bshavok/FreeFunction_1051980.cpp",
