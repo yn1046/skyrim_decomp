@@ -144,7 +144,7 @@
 // Actor::GetActorMover, Actor::GetCurrentPackageTarget, Actor::GetCurrentTarget, Actor::StopMovement, Actor::GetMountInteraction, Actor::UpdateProcessLevel, Actor::IsInDialogue, ExtraDataList::GetExtraDataUnsafe: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor::GetDetectionCalculatedValue: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger puts it on Character
 // Actor::CanSkipActorUpdate, Actor::Process: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// Actor::IsKnockedDown: GUESS(low); as in the merged skyrim_shared/actors/Actor_6767b0.h
+// Actor::IsKnockedDown: GUESS(low)
 // Actor::RestoreHealth, Actor::GetCurrentProcessType, Actor::SetInTempChangeList, Actor::IsUnconscious, Actor::GetCurrentCombatTarget: SYMBOLS(tesv-2013-map)
 // Actor::RestoreStamina: SYMBOLS(tesv-2013-map); it acts on actor value 26; that this is the function of that name is a guess
 // Actor::RestoreMagicka: SYMBOLS(tesv-2013-map); it acts on actor value 25; that this is the function of that name is a guess, the merged header with Actor_6c4730 leaves it unnamed
