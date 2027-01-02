@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; names from the public Fallout 4 sibling decompilation through the merged bsscript/ObjectBindPolicy_9bd620.h; through the included headers, community declarations, 2013 map symbol names, Fallout 4 PDB names and sibling source).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; names from the public Fallout 4 sibling decompilation through the merged bsscript/ObjectBindPolicy_9bd620.h; through the included headers, community declarations, 2013 map symbol names, Fallout 4 PDB names and sibling source).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
 // BSScript::MergedBoundScript: CRASHLOGGER_PDB(59818@2026.10.24)

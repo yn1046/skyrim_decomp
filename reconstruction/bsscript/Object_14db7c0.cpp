@@ -24,7 +24,7 @@ namespace BSScript
         void Object::Reset()
         {
             ScopedCtx_147420 context(kCompiledScriptContext14db7c0);
-            // Each QClassType gives the shared empty string.
+            // Each QClassType gives the shared empty string; guess: these two stand for the getters of the empty string that the original used.
             const BSFixedString& noClass = ClassTypeLeaf545380::QClassType();
             className = noClass;
             const BSFixedString& noParent = ClassTypeLeaf545380::QClassType();
