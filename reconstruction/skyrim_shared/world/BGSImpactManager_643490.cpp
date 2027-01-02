@@ -1,0 +1,47 @@
+// Source exposure: mixed (the public Fallout 4 decompilation f4_decomp; community headers; merged headers of this repository, one of which cites CrashLogger PDB names; the pinned image listing).
+// Code origin: KnockAreaEffect follows the cited sibling function; ApplyActorKnockEffect is original, from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
+// 0x643490 BGSImpactManager::KnockAreaEffect
+// Adapted bodies: KnockAreaEffect, from the cited sibling file (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d10000_a_f4_mbstarray-nipoint3copy.cpp:125
+// kMinMagnitude, sourceLocation, radiusSquared, player, actor, location, distance, distanceSquared, magnitude, i: GUESS(low)
+#include "BGSImpactManager_643490.h"
+
+#include <cmath>
+
+// A push that is weaker than this is left out.
+constexpr float kMinMagnitude = 0.0001f;
+
+// Makes one actor stagger when it stands inside the radius; the push gets weaker with the square of the distance.
+inline void BGSImpactManager::ApplyActorKnockEffect(Actor* apActor, const NiPoint3& arSourceLocation, float afMagnitude, float afRadiusSquared)
+{
+    const NiPoint3& location = apActor->data.location;
+    const NiPoint3 distance(location.x - arSourceLocation.x, location.y - arSourceLocation.y, location.z - arSourceLocation.z);
+    const float distanceSquared = distance.SqrLength();
+    if (distanceSquared > afRadiusSquared) {
+        return;
+    }
+    const float magnitude = (afRadiusSquared - distanceSquared) / afRadiusSquared * afMagnitude;
+    if (std::abs(magnitude) > kMinMagnitude) {
+        apActor->Function69fc00(magnitude, nullptr);
+    }
+}
+
+// Makes the actors around an object stagger. The object itself is left out, also when it is the player.
+void BGSImpactManager::KnockAreaEffect(TESObjectREFR* apRefObject, float afMagnitude, float afRadius)
+{
+    const NiPoint3 sourceLocation = apRefObject->data.location;
+    const float radiusSquared = afRadius * afRadius;
+    for (std::uint32_t i = 0; i < g_processLists219e570->highActorHandles.size(); ++i) {
+        ActorRefPtr actor(g_processLists219e570->highActorHandles[i]);
+        if (actor && actor.get() != apRefObject) {
+            ApplyActorKnockEffect(actor.get(), sourceLocation, afMagnitude, radiusSquared);
+        }
+    }
+    // the lists do not hold the player
+    PlayerCharacter* player = g_player3230778;
+    if (player && apRefObject != player) {
+        ApplyActorKnockEffect(player, sourceLocation, afMagnitude, radiusSquared);
+    }
+}
