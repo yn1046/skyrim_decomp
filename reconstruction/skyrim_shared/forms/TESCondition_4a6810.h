@@ -2,13 +2,12 @@
 // Code origin: project declarations for the condition list and its out-of-line calls.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESCondition, TESCondition::TESCondition, TESCondition::~TESCondition, TESCondition::head, TESConditionItem: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESCondition::ClearAllConditionItems, TESCondition::LoadConditions, a_file: GUESS(low)
+// TESCondition::ClearAllConditionItems: GUESS(low)
 #pragma once
 
 #include <cstddef>
 
 struct TESConditionItem;
-class TESFile;
 
 class TESCondition
 {
@@ -16,7 +15,6 @@ public:
     TESCondition();   // callee at 0x4a67f0
     ~TESCondition();  // inferred callee at 0x4a6810
     void ClearAllConditionItems();
-    void LoadConditions(TESFile* a_file);  // callee at 0x4a6870
 
     TESConditionItem* head;  // 00
 };
