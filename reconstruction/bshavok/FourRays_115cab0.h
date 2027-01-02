@@ -9,7 +9,7 @@
 #include <cstddef>
 #include <cstdint>
 
-#include "../../../../reconstruction/bshavok/KdTree_115aab0.h"
+#include "KdTree_115aab0.h"
 
 // Four vectors, one coordinate to a register.
 struct FourVectors_115cab0

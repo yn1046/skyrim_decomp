@@ -6,7 +6,7 @@
 // 0x115cab0 FourRays_115cab0::FourRays_115cab0
 // Adapted bodies: none
 // Transpose, a_rows, x, y, z, w, starts, inverses, i: GUESS(low)
-#include "include/115cab0/FourRays_115cab0.h"
+#include "FourRays_115cab0.h"
 
 namespace
 {
