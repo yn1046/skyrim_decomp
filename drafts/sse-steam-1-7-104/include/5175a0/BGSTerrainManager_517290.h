@@ -1,5 +1,6 @@
 // Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 layout hints; sibling symbol map; the public Fallout 4 decompilation f4_decomp).
 // Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
+// SPDX-License-Identifier: CC0-1.0
 // BGSTerrainManager, AllotChildNodes: CRASHLOGGER_PDB(59818@2026.10.24)
 // pChildNodeBufferCurr, pChildNodeBufferEnd: SYMBOLS(fo4-pdb)
 // BGSTerrainNode, minCellX, minCellY, maxLevel, minLevel, rootLevel, updateNodes: CRASHLOGGER_PDB(59818@2026.10.24)

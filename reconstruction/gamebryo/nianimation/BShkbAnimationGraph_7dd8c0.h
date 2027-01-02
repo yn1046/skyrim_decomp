@@ -6,7 +6,6 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/hkPlanarPrelude.h:4840 resembles hkRefPtr::hkRefPtr (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141730000_8_o2.cpp:97 resembles hkRefPtr::~hkRefPtr (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141620000_1_f4.cpp:140 (NotifyAnimationGraph and the project data; names only)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1414a0000_6_f4.cpp:226 (the set of the project data; its name and its place in the order of the members only)
 // BShkbAnimationGraph, characterInstance, boneNodes, fadeControllers, rootNode, BSFadeNode, hkbCharacter, setup, hkbCharacterSetup, hkRefPtr, _ptr, Actor, hkbGeneratorOutput, hkbBehaviorGraph: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
 // BShkNonTransformController: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // UpdateControllerTargetsbcc140, UpdateControllersbcbf70, a_output, a_other, targetsDirty, nearbyCharactersSize, nearbyCharactersCapacity, unk24, unk9E, kMemoryContext3A, GetVariableNamesbcfa30, variableIndices, a_names, GetSharedNamebd2ff0: GUESS(low)
@@ -14,9 +13,9 @@
 // BSIRagdollDriver, BSTransformDeltaEvent, BSAnimationGraphEvent: EXE_RTTI; partial views, the bases of the graph
 // projectDBData, holder, generatorOutputs, interpolationAmounts, physicsWorld, BSScrapArray: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NotifyAnimationGraph, ProjectDBData: CRASHLOGGER_PDB(59818@2026.10.24)
-// arRequest, EventIDMap, SyncAnimEvents, pCharacterData: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// unk0D0, unk130, unk240: GUESS(low)
-// BSFixedString, BSFixedStringCS, BSIntrusiveRefCounted, BSTArray, BSTEventSource, BSTHashMap, BSTSet_550ec0, hkReferencedObject, NiPointer: from the included headers, labelled there
+// arRequest, EventIDMap, pCharacterData: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// unk0D0, unk240: GUESS(low)
+// BSFixedString, BSIntrusiveRefCounted, BSTArray, BSTEventSource, BSTHashMap, hkReferencedObject, NiPointer: from the included headers, labelled there
 #pragma once
 
 #include <cstddef>
@@ -26,7 +25,6 @@
 #include "../../bscore/BSIntrusiveRefCounted.h"
 #include "../../bscore/BSTEventSource_2e1810.h"
 #include "../../bscore/BSTHashMap_3d5c70.h"
-#include "../../bscore/BSTSet_550ec0.h"
 #include "../../bshavok/hkReferencedObject_aa26b0.h"
 #include "../nimain/NiPointer_194880.h"
 
@@ -108,14 +106,11 @@ struct ProjectDBData
     std::uint64_t                           unk000[14];       // 000
     BSTHashMap<BSFixedString, std::int32_t> variableIndices;  // 070
     BSTHashMap<BSFixedString, std::int32_t> EventIDMap;       // 0A0
-    std::uint64_t                           unk0D0[6];        // 0D0
-    BSTSet_550ec0<BSFixedStringCS>          SyncAnimEvents;   // 100
-    std::uint64_t                           unk130[6];        // 130
+    std::uint64_t                           unk0D0[18];       // 0D0
     void*                                   pCharacterData;   // 160
 };
 static_assert(offsetof(ProjectDBData, variableIndices) == 0x70, "ProjectDBData::variableIndices offset");
 static_assert(offsetof(ProjectDBData, EventIDMap) == 0xA0, "ProjectDBData::EventIDMap offset");
-static_assert(offsetof(ProjectDBData, SyncAnimEvents) == 0x100, "ProjectDBData::SyncAnimEvents offset");
 static_assert(offsetof(ProjectDBData, pCharacterData) == 0x160, "ProjectDBData::pCharacterData offset");
 
 // Partial view: the slots after the destructor are left out.

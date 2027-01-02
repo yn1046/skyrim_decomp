@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x550ec0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a plain pointer to the event set, tested in the functor",
+        "getters on the graph and on the project data, with and without the test inside",
+        "about 900 combinations of the loop, the visitor and the functor"
+      ],
+      "still_differs": "two saved registers change places: the saved memory context and the one shared by the walk's answer and the event set; every other instruction agrees",
+      "suspected_cause": "the event set seems to pass through an object built from a pointer; such a class made for this function alone gives the original registers, but nothing shows which class it was",
+      "best_similarity": 84.4,
+      "similarity_basis": "instructions that agree, 114 of 135",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/550ec0.cpp"
+      }
+    }
+  ]
+}

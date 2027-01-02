@@ -152,6 +152,9 @@ static_assert(sizeof(NiNode) == 0x128, "NiNode size");
 // A named object that describes how a geometry is drawn; it adds no data of its own.
 class NiProperty : public NiObjectNET
 {
+public:
+    virtual void Slot25();  // 25
+    virtual void Slot26();  // 26
 };
 
 class NiShadeProperty : public NiProperty
@@ -208,8 +211,6 @@ public:
         BSRenderPass* head;  // 00
     };
 
-    virtual void Slot25();  // 25
-    virtual void Slot26();  // 26
     virtual void Slot27();  // 27
     virtual void Slot28();  // 28
     virtual void Slot29();  // 29

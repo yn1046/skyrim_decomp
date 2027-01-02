@@ -8,8 +8,8 @@
 
 #include <cstdint>
 
-#include "BSFixedStringCS_14dd760.h"
-#include "BSTScatterTable.h"
+#include "../../../../reconstruction/bscore/BSFixedStringCS_14dd760.h"
+#include "../../../../reconstruction/bscore/BSTScatterTable.h"
 
 // Equal pooled strings share one text, so the handles are compared.
 inline bool KeysEqual(const BSFixedStringCS& arLeft, const BSFixedStringCS& arRight)
