@@ -9,7 +9,7 @@
         "Inlined the shared directory search twice, used counted archive owners, and scanned masked file sizes with both while and for loops."
       ],
       "still_differs": "771/1166 aligned. The archive mask spills before the first test and the file scan advances a pointer rather than indexing the entry array.",
-      "suspected_cause": "The extra reload affects register pressure. Preserve the separator precondition; the original returns with the lock held if there is no separator.",
+      "suspected_cause": "The extra reload may increase register pressure. When the path lacks a separator, the original returns with the lock held.",
       "best_similarity": 66.12,
       "similarity_basis": "best aligned matching bytes over the task compares",
       "model": "gpt-6",

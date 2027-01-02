@@ -19,4 +19,4 @@ Inlined the shared directory search twice, used counted archive owners, and scan
 
 ## Spelling that fixed it
 
-Unsolved. The extra reload affects register pressure. Preserve the separator precondition; the original returns with the lock held if there is no separator.
+Unsolved. The extra reload may increase register pressure. When the path lacks a separator, the original returns with the lock held.
