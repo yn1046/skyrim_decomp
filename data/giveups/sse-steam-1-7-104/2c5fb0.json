@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c5fb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Grouped the option vector, saved individual view coordinates, tested both atomic release forms and placed mesh traversal first."
+      ],
+      "still_differs": "View access now aligns, but local storage positions and null checks around mesh destruction still differ.",
+      "suspected_cause": "The lifetime of retained mesh entries may change stack sharing and the optimizer\u2019s deletion guards.",
+      "best_similarity": 68.04,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

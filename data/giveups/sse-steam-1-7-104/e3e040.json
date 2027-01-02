@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe3e040",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried a bounded wide vs narrow comparison, grouped named references, and a shared restore path for malformed numeric references."
+      ],
+      "still_differs": "At 434/1110 the scanner inlines all six loops but lacks extra equal-character exit branches and uses a smaller frame.",
+      "suspected_cause": "A common comparator probably handles other end conditions. Duplicating the equal result without a real reason was avoided.",
+      "best_similarity": 39.1,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

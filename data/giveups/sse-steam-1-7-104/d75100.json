@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd75100",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a local or heap operation list, an event, guarded handler array growth and reverse removal on partial registration."
+      ],
+      "still_differs": "At 367/1031 the frame length agrees but the event and callback context swap places. Count and timeout registers differ.",
+      "suspected_cause": "The event and notification data likely have different lifetime boundaries near registration and the second acquisition test.",
+      "best_similarity": 35.6,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa66b80",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the event result array and a shout dispatch helper, then tested single-result warning logic and fast floating point."
+      ],
+      "still_differs": "The recognition loop uses a different set of saved registers and branch order for confidence tests.",
+      "suspected_cause": "The threshold expressions and the single-result limit likely affect live status values across calls.",
+      "best_similarity": 55.21,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
