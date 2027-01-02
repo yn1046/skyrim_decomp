@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xec7380",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Read cached data before mapping the archive. Tested separate lock and window references, inline diagnostics and a returned archive reference."
+      ],
+      "still_differs": "At 186/1063 the code length agrees but the frame is larger. The stored archive reference gets unwind coverage before the first buffered copy.",
+      "suspected_cause": "The read helper may return the reference by value. That moved cleanup closer to the map call but lost the initial empty reference store.",
+      "best_similarity": 17.5,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

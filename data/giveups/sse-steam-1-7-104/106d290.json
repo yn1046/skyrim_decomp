@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x106d290",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Transferred both velocities through local buffers, reused the world lock, and searched a typed selection list before switching motion."
+      ],
+      "still_differs": "At 1037/1100 the allocator reads its cursor earlier. Aligned velocity copies add two bytes to the first loop and shift a cleanup boundary.",
+      "suspected_cause": "The velocity type may have a separate copy operator. Byte copies restored unaligned moves but changed register assignment through both loops.",
+      "best_similarity": 94.27,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
