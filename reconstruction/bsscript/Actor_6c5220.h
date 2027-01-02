@@ -11,6 +11,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140770000_9_f4.cpp:140 (declares GetMinUseDoor)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140404b30.cpp:404 (declares AsActor)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:53 (the copy constructor of NiPoint3, and its assignment in the next line; read after the match, no other part of this file was used)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d85f40.cpp:151 (declares DoGetCurrentMaxSpeeds)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/ExtraDataList.h:81 (declares IsEmpty)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 include/TESForm.h:100 (declares IsStillLoading)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140df0000_7_f2.cpp:109
@@ -45,7 +46,7 @@
 // GetXYDistance, a_point, addedSpellsCapacity, numAddedSpells, a_unkArg, a_oldValue, a_modifierType, a_switch1, a_switch2, a_switch3, a_switch4, a_number, a_sneaking, a_includeTransitions, a_flyState, a_now, a_outDelete, a_flagB, a_flagC, a_placeToReach, a_rotationToReach, SlotNN, unkNN: GUESS(low); slots and members nothing here uses are named by their place
 // BaseExtraList, BaseExtraList::data, BaseExtraList::presence, PresenceBitfield, ExtraDataList::_extraData, ExtraDataList::_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // GetTeleportData, GetGoldValue, GetReferenceName: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
-// GetWorldCoordinates, GetAliasInstanceArray, Function15ad80, Function164eb0, Function2e4800, Function300ee0, Function553030, Function6a2350, Function672750, Function6ae5c0: GUESS(low); named as the merged units of these addresses name them, or by their addresses
+// GetWorldCoordinates, GetAliasInstanceArray, Function15ad80, Function164eb0, Function2e4800, Function300ee0, Function553030, Function6a2350, Function672750: GUESS(low); named as the merged units of these addresses name them, or by their addresses
 // BSTSmartPointerIntrusiveRefCount, RefManager, NiPoint3::operator+, NiPoint3::operator+=: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the two operators as in the merged gamebryo/nimain/NiPoint3_f23b90.h
 // SetSelectedPower: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); there a method of Actor, the base
 // IsStillLoading: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); there a method of TESForm
@@ -64,7 +65,10 @@
 // TESModel, GetModel, SetModel, a_model, GetAsModelTextureSwap, TESModelTextureSwap, BSResource::ID, TESModel::model, TESModel::textures, addons, numTextures, numAddons: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // BSTSingletonImplicit, BSTSingletonSDM, BSTSingletonSDMOpStaticBuffer: STANDIN EXE_RTTI
 // DetectionListener, IAnimationStreamWrite: EXE_RTTI
-// Character::Function6a6dd0, Character::Function6ae740, a_speeds: GUESS(low); the number is an address
+// Character::Function6ae740, a_speeds: GUESS(low); the number is an address
+// Actor::GetAnimationMovementType, Actor::GetMovementTypeIndex, Actor::FindMaxSpeeds, a_outSpeeds: GUESS(low)
+// IMovementState::DoGetMovementSpeed, IMovementState::DoGetRotationSpeed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// IMovementState::DoGetCurrentMaxSpeeds, Actor::DoGetCurrentMaxSpeeds, arSpeeds: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); slot 08 as in skyrim/ai/movement/IMovementState_122cb80.h
 // Movement::MaxSpeeds: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
 // ExtraDataList::SetMultiBound: SYMBOLS(tesv-2013-map); as in skyrim_shared/extradata/ExtraDataList_16a8a0.h
 // ExtraDataList::DropTextDisplayFrom: GUESS(low); the name of the merged skyrim_shared/extradata/ExtraDataList_163110.h
@@ -685,9 +689,14 @@ struct IMovementInterface
     virtual ~IMovementInterface();  // 00
 };
 
-// Partial view: its own virtual functions are left out.
+// Partial view: the virtual functions after the last one here are left out.
 struct IMovementState : public IMovementInterface
 {
+    virtual void Slot01(); virtual void Slot02(); virtual void Slot03(); virtual void Slot04();
+    virtual float DoGetMovementSpeed();  // 05
+    virtual float DoGetRotationSpeed();  // 06
+    virtual void Slot07();
+    virtual bool DoGetCurrentMaxSpeeds(Movement::MaxSpeeds& arSpeeds) const;  // 08
 };
 
 enum class ACTOR_LIFE_STATE : std::uint32_t
@@ -853,7 +862,10 @@ public:
 
     bool Function6a2350(Actor* a_target, DetectionListener* a_listener, std::int32_t a_priority);  // callee at 0x6a2350, lets a_listener follow how this actor detects a_target
     void Function672750(NiAVObject* a_root);  // callee at 0x672750
-    bool Function6ae5c0(Movement::TypeData& a_outType);  // callee at 0x6ae5c0
+    bool GetAnimationMovementType(Movement::TypeData& a_outType) const;  // callee at 0x6ae5c0, the movement type that the animation graph asks for
+    std::uint32_t GetMovementTypeIndex() const;  // callee at 0x6a6dd0, the place of the movement type for the way the actor moves
+    bool FindMaxSpeeds(Movement::MaxSpeeds& a_outSpeeds) const;  // the body stands in skyrim_shared/actors/Character_6ae740.h
+    bool DoGetCurrentMaxSpeeds(Movement::MaxSpeeds& arSpeeds) const override;  // compared: 0x6b5880
     void AdjustArrowsInQuiver(const BSTSmartPointer<BipedAnim>& a_biped, NiNode* a_quiver);  // callee at 0x6c8690
 
     TESActorBase* GetActorBase() const;  // the base object of the actor; the body stands in pathfinding/PathingLockData_4e26d0.h
@@ -989,7 +1001,6 @@ class Character : public Actor
 public:
     bool Function3b92f0(const TESIdleForm* a_idle, NiPoint3& a_translation, NiPoint3& a_rotation, float& a_endTime, std::uint32_t a_mode);  // compared: 0x3b92f0
     void Function6b5240();  // compared: 0x6b5240
-    std::uint32_t Function6a6dd0() const;  // callee at 0x6a6dd0, the place of the movement type for the way the character moves
     bool Function6ae740(Movement::MaxSpeeds* a_speeds);  // compared: 0x6ae740
     void SetSelectedPower(TESForm* a_newPower);  // compared: 0x6d6e90
     // Ends the character's attack: a drawn bow is lowered (with its arrow put away); any other attack is stopped through an idle action.
