@@ -23,7 +23,8 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424b0000_7_f4_mbsscraparray-bstarrayheap-bstarray.cpp:673
 // The last three files have similar sort steps; they were not opened while drafting; nothing was adapted from them; CC0-1.0.
 // TESFullName, fullName, GetFullNameLength, GetFullName, TESModel, model, textures, addons, numTextures, numAddons: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view of TESModel
-// ActorState, actorState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// ActorState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// actorState: GUESS(low); the place of that base class in an actor
 // ActorState::Function11d5f80, a_direction, a_flag: GUESS(low); as in skyrim/ai/AIProcess_7237c0.h, and the same member as GetDirectionVector of momusdigital/f4_decomp@ac7151ed (CC0-1.0)
 // TESForm, BaseFormComponent: from the included headers, labelled there
 #pragma once

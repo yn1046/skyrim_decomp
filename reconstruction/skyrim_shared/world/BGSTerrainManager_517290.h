@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 layout hints; the public Fallout 4 decompilation f4_decomp).
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 layout hints; sibling symbol map; the public Fallout 4 decompilation f4_decomp).
 // Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
 // BGSTerrainManager, AllotChildNodes: CRASHLOGGER_PDB(59818@2026.10.24)
 // pChildNodeBufferCurr, pChildNodeBufferEnd: SYMBOLS(fo4-pdb)
