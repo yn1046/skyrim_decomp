@@ -11,6 +11,8 @@
 // DelayFunctor::refCount, BSTSmartPointer::result, DelayFunctorPtr, DelayFunctorQueue: GUESS(low); the names of the merged SkyrimVM_9e7df0.h
 // BSTCommonMessageQueue::DoTryPush, BSTCommonMessageQueue::DoTryPop, BSTCommonMessageQueue::TryLock, BSTCommonMessageQueue::Unlock, a_message, a_other, released, popped, locked: GUESS(low); TryLock, Unlock and locked are the names of the merged Guarded9f7670
 // BSTCommonMessageQueue::lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Similar short helper: CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:44 resembles BSTSmartPointer::BSTSmartPointer (found by the origin check after the draft; nothing was adapted from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401a0000_6_o2.cpp:1487 resembles BSTSmartPointer::BSTSmartPointer (found by the origin check after the draft; not opened; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_142796430.cpp:121 resembles BSTSmartPointer::~BSTSmartPointer (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142760000_c_o2.cpp:311 resembles BSTCommonMessageQueue::Unlock and, at line 319, TryPop (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
