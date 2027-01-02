@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x50acd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the merged array and map classes, with the map lookup by reference and by value",
+        "the new group added through a local, a reference and a member",
+        "the order of the members set on the new group",
+        "a few hundred combinations of these"
+      ],
+      "still_differs": "four instructions: where the buffer of the array is loaded after the new group is added, and when the address of the map is taken before the group is entered into it",
+      "suspected_cause": "another inline form of adding to the array",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

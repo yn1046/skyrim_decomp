@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dbe9cf7d04797801d90fece23f4e6ca48ccb7ef74bdd97c453c70fd8539a26b7.json",
+  "versions": [
+    {
+      "sha256": "dbe9cf7d04797801d90fece23f4e6ca48ccb7ef74bdd97c453c70fd8539a26b7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetMultiBoundNode@TESObjectCELL@@QEAAPEAVBSMultiBoundNode@@V?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_multiBoundBase31df240@@3PEAVTESBoundObject@@EA",
+        "?g_multiBoundBase31df250@@3PEAVTESBoundObject@@EA",
+        "?GetMultiboundRefMap@TESObjectCELL@@QEAAPEAV?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@@XZ",
+        "?AddMultiBoundRef@TESObjectCELL@@QEAAPEAVBSMultiBoundNode@@V?$BSPointerHandle@VTESObjectREFR@@@@_N@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VBSMultiBoundNode@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -31,7 +31,7 @@
 // AttachedScript::operator=: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // VirtualMachine::SaveRunningStacks: GUESS(low)
 // IVMSaveLoadInterface::GetHandleForObject, a_object: GUESS(low)
-// IVMSaveLoadInterface::Unk_0C, IVMSaveLoadInterface::Unk_0D, IVMSaveLoadInterface::Unk_0E, IVMSaveLoadInterface::GetStackByID, IVMSaveLoadInterface::GetWritableStringTable, WritableStringTable: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// IVMSaveLoadInterface::Unk_0C, IVMSaveLoadInterface::Unk_0D, IVMSaveLoadInterface::Unk_0E, IVMSaveLoadInterface::GetStackByID, IVMSaveLoadInterface::GetWritableStringTable, IVMSaveLoadInterface::GetWritableStringTable2, WritableStringTable: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include "bsscript/LinkerProcessor_14de860.h"
@@ -147,6 +147,7 @@ namespace BSScript
         virtual bool Unk_0E(const BSStorage* a_storage, VMHandle& a_handle) = 0;                                                        // 0E
         virtual bool GetStackByID(std::uint32_t a_stackID, BSTSmartPointer<Stack>& a_stack) = 0;                                        // 0F
         virtual const WritableStringTable& GetWritableStringTable() const = 0;                                                          // 10
+        virtual WritableStringTable& GetWritableStringTable2() = 0;                                                                     // 11
     };
 
     class IVMDebugInterface

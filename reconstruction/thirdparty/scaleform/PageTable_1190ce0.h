@@ -1,8 +1,13 @@
 // Source exposure: mixed (names and declarations from the sibling decompilation; the pinned image listing).
 // Code origin: adapted from the sibling decompilation; adapted bodies are named in the .cpp.
 // SPDX-License-Identifier: CC0-1.0
-// PageTable_1190ce0::UnmapRange, UnmapRange, GetTable, Release, pStarter, pTable, RefCount, pSegment, RootTable, Heap_Lv2_PageShift, Heap_Lv3_PageShift, Heap_Lv4_PageShift, Heap_Lv5_PageShift, Heap_Lv6_PageShift, Heap_Lv2_TableSize, Heap_Lv3_TableSize, Heap_Lv4_TableSize, Heap_Lv5_TableSize: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); body and declarations adapted from the file named in the .cpp; where the sibling only has an address, the name is chosen here
+// PageTable::UnmapRange, PageTable::pStarter, PageTable::RootTable, HeapHeader::GetTable, HeapHeader::Release, HeapHeader::pTable, HeapHeader::RefCount, HeapHeader1::pSegment: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); local class names carry the unit suffix.
+// HeapPT::Heap_Lv2_PageShift, HeapPT::Heap_Lv3_PageShift, HeapPT::Heap_Lv4_PageShift, HeapPT::Heap_Lv5_PageShift, HeapPT::Heap_Lv6_PageShift, HeapPT::Heap_Lv2_TableSize, HeapPT::Heap_Lv3_TableSize, HeapPT::Heap_Lv4_TableSize, HeapPT::Heap_Lv5_TableSize: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the namespace constants are members here.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1422f0000_1_o2.cpp:730
 // PageTable_1190ce0, Starter_1190ce0, HeapSegment_1190ce0, Header1_1190ce0, Header2_1190ce0, Header3_1190ce0, Header4_1190ce0, Header5_1190ce0, mem, size, address, startIndex5, endIndex5, i5, table5, i4, endIndex4, startIndex4, table4, i3, endIndex3, startIndex3, table3, i2, endIndex2, table2, StarterFree_1190ce0, kLv2Mask, kLv3Mask, kLv4Mask, kLv5Mask, rootTable, rootRefCount, i, starter, block, align: GUESS(low); unmaps a range from the page table and frees empty sub-tables
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1422f0000_1_o2.cpp:419
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1422f0000_1_o2.cpp:451
+// HeapHeader::AddRef, PageTable::MapRange: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); members of Header_1190ce0 and PageTable_1190ce0 here
 #pragma once
 
 #include <cstdint>
@@ -21,6 +26,8 @@ template <class T, std::uint64_t N>
 struct Header_1190ce0
 {
     T* GetTable(std::uint64_t i) const { return &pTable[i]; }
+
+    bool AddRef(Starter_1190ce0* starter);
 
     void Release(Starter_1190ce0* starter)
     {
@@ -60,9 +67,10 @@ public:
         kLv5Mask = (1ULL << Heap_Lv5_PageShift) - 1,
     };
 
+    bool MapRange(void* mem, std::uint64_t size);
     void UnmapRange(void* mem, std::uint64_t size);
 
 private:
     Starter_1190ce0* pStarter;     // 00
-    Header5_1190ce0  RootTable[1]; // 08
+    Header5_1190ce0  RootTable[Heap_Lv5_TableSize]; // 08
 };

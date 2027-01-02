@@ -12,7 +12,7 @@
 // TESForm::Copy: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // TESForm::Activate, TESForm::GetEnchantment: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESSpellList::HasShout, TESSpellList::GetShout, a_index: GUESS(low)
-// TESForm::unk*, TESBoundObject::unk*, TESObjectDOOR::IsSliding, SpellData::unk*, a_extraList: GUESS(low)
+// TESForm::unk*, TESBoundObject::unk*, TESBoundObject::Function277a80, TESObjectDOOR::IsSliding, SpellData::unk*, a_extraList: GUESS(low)
 // FormType::Weapon, FormType::Tree, FormType::IdleMarker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
@@ -166,6 +166,8 @@ public:
         NiNPShortPoint3 boundMax;  // 6
     };
     static_assert(sizeof(BOUND_DATA) == 0xC, "BOUND_DATA size");
+
+    float Function277a80();  // callee at 0x277a80, half the diagonal of the bounds
 
     BOUND_DATA    boundData;  // 20
     std::uint32_t unk2C;      // 2C

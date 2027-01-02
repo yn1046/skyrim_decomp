@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2ed847b03da8e60957213259c4dab59c6bf58b12f0d28778d458e5a34e0d06b8.json",
+  "versions": [
+    {
+      "sha256": "2ed847b03da8e60957213259c4dab59c6bf58b12f0d28778d458e5a34e0d06b8",
+      "base": null,
+      "added": [
+        "__real@428bfb85",
+        "__xmm@80000000800000008000000080000000",
+        "?IsFallingFast@Actor@@QEBA_NXZ",
+        "?GetCharacterController_14067BDF0@ActorProcess@@QEBAPEAVbhkCharacterController@@XZ",
+        "?GetState@hkpCharacterContext@@QEBA?AW4hkpCharacterStateType@@XZ",
+        "?g_knockdownFallSpeed20d1980@@3MA"
+      ]
+    }
+  ]
+}

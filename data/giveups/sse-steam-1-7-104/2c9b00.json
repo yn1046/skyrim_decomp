@@ -56,6 +56,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "lookup through HasKey of the merged hash map with a found flag",
+        "early return, break and a search that returns a pointer",
+        "the map as a function static inside a memory context scope"
+      ],
+      "still_differs": "Exact only with a memory context scope around a static map. Review refused it: the map has no constructor, so nothing is built in the scope, and main declares the same map as a global.",
+      "suspected_cause": "An unused thread-local read is left in the function. Its real origin is an accessor or a scope that has not been found.",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the exact form that was refused",
+      "model": "claude-opus-5-6",
+      "harness": "omp",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

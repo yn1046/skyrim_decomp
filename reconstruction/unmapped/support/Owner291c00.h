@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSSpinLockGuard, BSSpinLock: declared in bscore/BSSpinLockGuard_199fa0.h and bscore/BSSpinLock.h
 // CRC32Calculator: declared in bscore/BSTScatterTable.h
-// Owner291c00, Owner291c00::Function291c00, Owner291c00::lock, Owner291c00::cellTimes, CellTimeMap291c00, CellTimeMap291c00::Entry, Find, capacity, freeCount, freeIndex, sentinel, entries, cell, time, next, g_counterValue3275610, unk*, a_x, a_y, a_cell: GUESS(low) STANDIN
+// Owner291c00, Owner291c00::Function291c00, Owner291c00::Function291cf0, Owner291c00::lock, Owner291c00::cellTimes, CellTimeMap291c00, CellTimeMap291c00::Entry, Find, capacity, freeCount, freeIndex, sentinel, entries, cell, time, next, g_counterValue3275610, unk*, a_x, a_y, a_cell: GUESS(low) STANDIN
 #pragma once
 
 #include <cstddef>
@@ -60,6 +60,8 @@ class Owner291c00
 public:
     // Whether the time kept for the cell is over. False when none is kept.
     bool Function291c00(std::int32_t a_x, std::int32_t a_y);  // compared: 0x291c00
+    // The same, but false for a cell outside the second grid, and false when that grid is not larger than the grid to load.
+    bool Function291cf0(std::int32_t a_x, std::int32_t a_y);  // compared: 0x291cf0
 
     std::uint8_t      unk00[0x90];  // 00
     BSSpinLock        lock;         // 90

@@ -11,8 +11,8 @@
 
 ## What differed
 
-The public draft (`drafts/sse-steam-1-7-104/7580c0.cpp`) differed in three ways: it indexed the shout
-variations through an unsigned `std::size_t` helper reading `.spell` directly (blocking signed
+The public draft (`drafts/sse-steam-1-7-104/7580c0.cpp`) differed in three ways: it read
+`variations[a_index].spell` directly instead of through `Variation::GetSpell()` (blocking signed
 induction-variable widening, pointer strength reduction, and reuse of the shout pointer's slot for
 the spell pointer), it used `>= 0` instead of `> -1`, and it used early returns across the speech,
 voice-state, and null-shout branches, which let the compiler merge two `-1` exits before
@@ -20,8 +20,8 @@ shrink-wrapping and hoist the zero constant out of the cast-check loop.
 
 ## Spellings tried that did not help
 
-- Signed `std::int32_t` variation lookup reading `variations[i].spell` directly: jump-threaded the
-  out-of-range branch past the null check and changed the pointer setup.
+- Reading `variations[i].spell` directly (with either signed or unsigned range checks): jump-threaded
+  the out-of-range branch past the null check and changed the pointer setup.
 - Returning directly from the speech-recognition, voice-state, and null-shout branches (including
   `switch`, `for`, `do`-`while`, and per-branch helpers): hoisted the zero constant out of the loop
   and forced an extra frame slot plus early saves.
@@ -30,9 +30,10 @@ shrink-wrapping and hoist the zero constant out of the cast-check loop.
 
 ## Spelling that fixed it
 
-Expose `TESShout::Variation::GetSpell()` as an inline accessor called from a signed-index range check
-(`a_index >= 0 && a_index < 4`), loop with `while (result > -1)`, and assign a single `result` local
-initialized to `-1` across every branch (including the base-class delegation) with one `return result;`
+Expose `TESShout::Variation::GetSpell()` and `TESShout::GetVariationSpell(std::size_t)` in shared
+`TESShout.h` checking `a_index <= kTotal` (an original off-by-one against `variations[kTotal]` also
+present in `0x6d8df0`, with no unreachable negative-index test), loop with `while (result > -1)`,
+and assign a single `result` local initialized to `-1` across every branch with one `return result;`
 at the end:
 
 ```cpp

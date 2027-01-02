@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetCurrentShoutLevel@PlayerCharacter@@UEAAHXZ": {
+      "rva": 7700672,
+      "size": 314
+    },
+    "?g_speechRecognition32113e8@@3PEAUSpeechRecognition7580c0@@EA": {
+      "rva": 52499432,
+      "size": null
+    },
+    "?GetCurrentShoutLevel@Actor@@UEAAHXZ": {
+      "rva": 7181040,
+      "size": null
+    },
+    "?g_playerControls31a5698@@3PEAVPlayerControls@@EA": {
+      "rva": 52057752,
+      "size": null
+    },
+    "?Function7ae0c0@PlayerControls@@QEAA_NXZ": {
+      "rva": 8052928,
+      "size": null
+    },
+    "?Function6d9250@Actor@@QEAAHXZ": {
+      "rva": 7180880,
+      "size": null
+    },
+    "?GetCurrentShout@Actor@@QEAAPEAVTESShout@@XZ": {
+      "rva": 7180912,
+      "size": null
+    },
+    "?Function387df0@TESShout@@QEBAHXZ": {
+      "rva": 3702256,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetCurrentShoutLevel@PlayerCharacter@@UEAAHXZ",
+        "rva": "0x7580c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_speechRecognition32113e8@@3PEAUSpeechRecognition7580c0@@EA",
+        "rva": "0x32113e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCurrentShoutLevel@Actor@@UEAAHXZ",
+        "rva": "0x6d92f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_playerControls31a5698@@3PEAVPlayerControls@@EA",
+        "rva": "0x31a5698",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function7ae0c0@PlayerControls@@QEAA_NXZ",
+        "rva": "0x7ae0c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6d9250@Actor@@QEAAHXZ",
+        "rva": "0x6d9250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCurrentShout@Actor@@QEAAPEAVTESShout@@XZ",
+        "rva": "0x6d9270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function387df0@TESShout@@QEBAHXZ",
+        "rva": "0x387df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -21,7 +21,7 @@
 // TESFile::unk024: GUESS(low); the word at 0x24 is used as the file position while unk018 is set
 // BSFile: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the two position members
 // BSFile::auxTrueFilePos, ::trueFilePos: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG declares auxTrueFilePos as std::int32_t, read here as an unsigned position
-// Function1cdf30, GetReadPart: GUESS(low)
+// Function1cdf30, Function1cee60, GetReadPart: GUESS(low)
 // TESFile::OpenInternal, ::ReadFormHeader, ::ReadChunkHeader, ::SeekRaw, ::DuplicateForThread: GUESS; callees at 0x1ca490, 0x1cf0f0, 0x1cf2e0, 0x1cfcf0, 0x1cf680 (image RVAs) with no community name
 // TESFile::EnsureOpen, ::IsCompressed, ::IsOpen, ::FindMaster, ::GetRootFile, ::QueryFilePosition: GUESS; inline helpers with no address of their own, named for what they do
 // ConvertFormType: GUESS; the callee at RVA 0x1e5c10 maps a form record type to a FormType
@@ -98,6 +98,7 @@ private:
     bool     OpenInternal(char* a_path, char* a_fileName, NiFile::OpenMode a_mode, bool a_lock);
     bool     ReadFormHeader();
     bool     ReadChunkHeader();
+    void     Function1cee60();  // callee at 0x1cee60, unpacks the current record into decompressedFormBuffer
     void     SeekRaw(std::uint32_t a_offset, std::uint32_t a_origin);
     TESFile* DuplicateForThread(std::uint32_t a_threadID, std::uint32_t a_cacheSize);
 

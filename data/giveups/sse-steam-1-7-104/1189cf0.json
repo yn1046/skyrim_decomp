@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1189cf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Expanded each bitmap into six textured vertices, tried a layout lookup keyed by format, and varied the color argument of the corner setter."
+      ],
+      "still_differs": "Indexing the layouts by format fixes the initial difference. Each corner then keeps its horizontal position and packed color in opposite temporaries.",
+      "suspected_cause": "The vertex setter may accept a packed color object and a pair of texture coordinates with a different value lifetime.",
+      "best_similarity": 91.13,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

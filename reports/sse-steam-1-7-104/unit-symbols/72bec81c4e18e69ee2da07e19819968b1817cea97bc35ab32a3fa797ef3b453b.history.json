@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/72bec81c4e18e69ee2da07e19819968b1817cea97bc35ab32a3fa797ef3b453b.json",
+  "versions": [
+    {
+      "sha256": "72bec81c4e18e69ee2da07e19819968b1817cea97bc35ab32a3fa797ef3b453b",
+      "base": null,
+      "added": [
+        "?packGlyph@GlyphQueue@Render@Scaleform@@AEAAPEAUGlyphNode@23@IIPEAUGlyphSlot@23@@Z",
+        "?initNewSlot@GlyphQueue@Render@Scaleform@@AEAAPEAUGlyphSlot@23@PEAUGlyphBand@23@II@Z",
+        "?PackGlyphInNode_ea0f60@Render@Scaleform@@YAPEAUGlyphNode@12@PEAVGlyphQueue@12@IIPEAU312@@Z",
+        "?TrySlot@GlyphQueue@Render@Scaleform@@AEAAPEAUGlyphNode@23@II@Z"
+      ]
+    }
+  ]
+}

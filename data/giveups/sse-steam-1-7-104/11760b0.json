@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11760b0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared stream, pooled load arguments, a state loop with a completion flag and an inline read into the named record."
+      ],
+      "still_differs": "At 480/1062 the stack frame omits its base pointer. The path survives in a saved register across the retry loop. Timing ran out after the second score.",
+      "suspected_cause": "The path may be a mutable local updated from the stream on a successful exchange. This would change its lifetime across resource creation.",
+      "best_similarity": 45.2,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x77fe30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried scoped handle resolution, cached actor pointers and separate exits for the notification paths."
+      ],
+      "still_differs": "The compiler uses additional reference cleanup on loop exits and different temporaries around the actor filter.",
+      "suspected_cause": "The lifetime of returned smart pointers and copies across the notification branches may cause extra cleanup.",
+      "best_similarity": 51.27,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

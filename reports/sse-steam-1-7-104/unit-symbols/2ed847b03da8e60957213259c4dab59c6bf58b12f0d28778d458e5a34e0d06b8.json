@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@428bfb85": {
+      "rva": 25117244,
+      "size": null
+    },
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "?IsFallingFast@Actor@@QEBA_NXZ": {
+      "rva": 6768784,
+      "size": 138
+    },
+    "?GetCharacterController_14067BDF0@ActorProcess@@QEBAPEAVbhkCharacterController@@XZ": {
+      "rva": 7479568,
+      "size": null
+    },
+    "?GetState@hkpCharacterContext@@QEBA?AW4hkpCharacterStateType@@XZ": {
+      "rva": 12155008,
+      "size": null
+    },
+    "?g_knockdownFallSpeed20d1980@@3MA": {
+      "rva": 34412928,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@428bfb85",
+        "rva": "0x17f423c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsFallingFast@Actor@@QEBA_NXZ",
+        "rva": "0x674890",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCharacterController_14067BDF0@ActorProcess@@QEBAPEAVbhkCharacterController@@XZ",
+        "rva": "0x722110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetState@hkpCharacterContext@@QEBA?AW4hkpCharacterStateType@@XZ",
+        "rva": "0xb97880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_knockdownFallSpeed20d1980@@3MA",
+        "rva": "0x20d1980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

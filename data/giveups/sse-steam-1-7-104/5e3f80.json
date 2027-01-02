@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5e3f80",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the inverse of the rotation left out",
+        "the inverse used for the offset in place of the transposed rotation"
+      ],
+      "still_differs": "nothing in the bytes; the original computes the inverse of the rotation and never uses it",
+      "suspected_cause": "a leftover of the original source",
+      "best_similarity": 100.0,
+      "similarity_basis": "matching bytes of the last compare",
+      "model": "claude-opus-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/5e3f80.cpp"
+      }
+    }
+  ]
+}

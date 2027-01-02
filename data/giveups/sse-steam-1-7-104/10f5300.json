@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10f5300",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared mesh lists, two inline array growth paths, a pointer map for solid hulls and an index fan for a plane."
+      ],
+      "still_differs": "Triangle generation agrees. Both vertex loops store the position directly, and the face count and mode use different saved locals.",
+      "suspected_cause": "Both cases may use an inline position accessor which constructs a vector at the destination and returns it by reference.",
+      "best_similarity": 80.15,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

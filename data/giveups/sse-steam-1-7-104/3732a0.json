@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3732a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Parsed pairs with formatted stream extraction, tried both stream status checks and factored the pair read into a helper."
+      ],
+      "still_differs": "The separator extraction remains an external call and the stream cleanup uses a smaller frame.",
+      "suspected_cause": "Different library inlining choices may explain the missing separator handling and associated stream cleanup.",
+      "best_similarity": 15.48,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
