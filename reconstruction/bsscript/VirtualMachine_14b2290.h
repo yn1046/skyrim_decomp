@@ -4,7 +4,7 @@
 // VirtualMachine, SetCallableFromTasklets1, a_className, a_stateName, a_fnName, a_callable: from VirtualMachine_14b0e40.h, labelled there
 // BSFixedString, NonNullString, BSTSmartPointer, BSSpinLockGuard, FormatString, emptyStateName33d3aa8, ClassTypeLeaf17eed0, do_find, GetCRC32: from the included headers, labelled there
 // g_noFunctionText1b2a430, g_noStateFunctionText1b2a4b0, g_noTypeText1b2a520, g_noTypeStateText1b2a590: GUESS(low)
-// stateName, className, fnName, type, guard, function, message, kMessageSize: GUESS(low)
+// stateName, className, fnName, type, guard, function, message: GUESS(low)
 #pragma once
 
 #include "bsscript/VirtualMachine_14b0c30.h"

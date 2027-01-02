@@ -13,6 +13,7 @@
 // Adapted bodies, run from the included headers: BSTArray::size, capacity and data and the BSScrapArray destructor (bscore/BSScrapArray.h); AutoMemContext::AutoMemContext (bscore/AutoMemContext.h); NiPointer and the table members are credited in their own headers. The handle lookup runs through the merged skyrim_shared/refs/BSPointerHandleLookup.h, whose own lines credit it.
 // The adapted bodies and the names that came with them: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // AddUnchecked follows a body that came through a merged unit: SIBLING(fo4-private@1b765c70, author-permission)
+// ReserveMore, a_array, a_count: GUESS(low); the step of BSScrapArray::ReserveMore in bscore/BSScrapArray.h, for a heap array
 #include "BGSDynamicPersistenceManager_2044e0.h"
 
 // Appends a copy of an item to a heap or scrap array; like BSTArray::AddUnchecked it does not look whether there was memory.
@@ -21,6 +22,15 @@ static inline void AddUnchecked(Array& a_array, const T& a_item)
 {
     const std::uint32_t index = a_array.AddUninitialized(BSTArrayAllocatorFunctor<Allocator>(&a_array), a_array.capacity(), sizeof(T));
     new (&a_array.data()[index]) T(a_item);
+}
+
+// Makes room for a number of items beyond those that an array holds.
+template <class Array>
+static inline void ReserveMore(Array& a_array, std::uint32_t a_count)
+{
+    if (a_count + a_array.size() > a_array.capacity()) {
+        a_array.Reserve(a_count + a_array.size());
+    }
 }
 
 // Promotes the references of a list for an owner and collects the handles of those that were taken. References that are not
@@ -33,9 +43,7 @@ void BGSDynamicPersistenceManager::PromoteReferences(const BSTArray<UnloadedRefD
     a_promotedReferences.clear(false);
 
     BSScrapArray<const UnloadedRefData*> unloadedRefs;
-    if (a_refDataArray.size() + a_promotedReferences.size() > a_promotedReferences.capacity()) {
-        a_promotedReferences.Reserve(a_refDataArray.size() + a_promotedReferences.size());
-    }
+    ReserveMore(a_promotedReferences, a_refDataArray.size());
 
     RefIDMap refIDsToLoad;
     for (std::uint32_t i = 0; i < a_refDataArray.size(); ++i) {

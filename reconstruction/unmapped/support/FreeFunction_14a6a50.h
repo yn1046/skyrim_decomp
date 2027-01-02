@@ -3,7 +3,9 @@
 // Code origin: original reconstruction from the pinned image listing.
 // MemoryManager, MemoryManager::GetThreadScrapHeap, ScrapHeap: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function14a6a50, Parser14a6a50, Source14a6a50, ErrorLogger14a6a50, Type14a6a50, String14a6a50, Array14a6a50, Tail14a6a50, FormatText118990, Parse14dac00, Swap14a97b0, GetName, Report, Slot00 to Slot07, SetUpOnce, CurrentScrapHeap, g_memoryManager, g_memoryManagerState, kTextFormat_1b267e0, kTextFormat_1b26808, errorLogger, source, count, isNative, kBoth, unk*: GUESS(low)
-// ScriptStringTable14a6a50, ReadString, ReadDocString, a_source, stringTable, unk18: GUESS(low)
+// ReadableStringTable: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged bsscript/CompiledScriptLoader_14a40b0.h
+// ReadableStringTable::entries, indexSize: CRASHLOGGER_PDB(59818@2026.10.24); as in the same header
+// ReadString, ReadDocString, a_source, stringTable, unk14, unk18: GUESS(low)
 // SkipString, Parser14a6a50::ReadProperty: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); ReadableStringTable::SkipString and CompiledScriptLoader::ReadProperty there
 // functionType: GUESS(low); eFunctionType in the sibling
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_142722fe0.cpp:56 and :76 and :115 (only these names; CC0-1.0)
@@ -116,16 +118,29 @@ public:
     virtual const char* const& GetName();  // 08
 };
 
-// The string table of a compiled script.
-class ScriptStringTable14a6a50
+namespace BSScript
 {
-public:
-    bool ReadString(Source14a6a50* a_source, BSFixedString& a_out);     // callee at 0x14aaa10
-    bool ReadDocString(Source14a6a50* a_source, BSFixedString& a_out);  // callee at 0x14aa930
-    bool SkipString(Source14a6a50* a_source);                           // callee at 0x14aab30
+    namespace Internal
+    {
+        // The string table of a compiled script, with the members of the merged bsscript/CompiledScriptLoader_14a40b0.h. That header
+        // brings a smart pointer of its own and the class below under its run-time type name, so it is not included.
+        class ReadableStringTable
+        {
+        public:
+            ReadableStringTable();  // callee at 0x14aa4e0
 
-    std::uint8_t unk00[0x18];  // 00
-};
+            bool ReadString(Source14a6a50* a_source, BSFixedString& a_out);     // callee at 0x14aaa10
+            bool ReadDocString(Source14a6a50* a_source, BSFixedString& a_out);  // callee at 0x14aa930
+            bool SkipString(Source14a6a50* a_source);                           // callee at 0x14aab30
+
+            void*         unk00;      // 00
+            void*         entries;    // 08
+            std::uint32_t indexSize;  // 10
+            std::uint32_t unk14;      // 14
+        };
+        static_assert(sizeof(ReadableStringTable) == 0x18, "ReadableStringTable size");
+    }
+}
 
 struct ScriptProperty14db4f0;
 
@@ -150,7 +165,7 @@ public:
     std::uint64_t       unk00;        // 00
     ErrorLogger14a6a50* errorLogger;  // 08
     Source14a6a50*      source;       // 10
-    ScriptStringTable14a6a50 stringTable;  // 18
+    BSScript::Internal::ReadableStringTable stringTable;  // 18
     bool                unk30;        // 30
     bool                unk31;        // 31
     std::uint8_t        unk32;        // 32

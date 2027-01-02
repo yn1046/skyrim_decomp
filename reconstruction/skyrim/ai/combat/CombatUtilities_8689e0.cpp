@@ -14,6 +14,7 @@
 // The bits of a collision filter that hold the layer.
 constexpr std::uint32_t kLayerMask = 0x7F;
 
+// Only a form of the actor type becomes an actor.
 inline Actor* TESForm::AsActor()
 {
     return formType == FormType::ActorCharacter ? static_cast<Actor*>(this) : nullptr;

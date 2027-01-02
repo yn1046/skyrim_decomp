@@ -68,6 +68,7 @@ bool Parser14a6a50::ReadProperty(BSFixedString& a_name, ScriptProperty14db4f0*& 
                             property.readFunction->functionType = kGetFunction;
                         }
                     }
+                    // NOTE: original: this answer replaces the one for the function that reads, also when that one failed.
                     if (writable) {
                         ok = Function14a6a50(a_name.value, property.writeFunction) && property.writeFunction;
                         if (ok) {
