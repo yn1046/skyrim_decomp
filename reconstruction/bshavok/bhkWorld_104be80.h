@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // bhkWorld, ahkpWorld, bhkWorld::PickObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in bhkWorld.h and bhkWorld_104ac30.h
 // Guard104be80, Cast, CopyHit, g_pickTimer, g_limit, g_altLimit, g_pickEnabled, g_useAlt, g_zeroRay, g_epsilon: GUESS(low)
-// WorldLockMode, kRead, kWrite, kReleased, mode, world, g_worldLockEnabled, g_stepTime3336520, Sort, kXYZ, kMagnitude: GUESS(low)
+// WorldLockMode, kRead, kWrite, mode, world, g_worldLockEnabled, g_stepTime3336520, Sort, kXYZ, kMagnitude: GUESS(low)
 // ahkpWorld::userData, hkpShapeRayCastOutput: CRASHLOGGER_PDB(59818@2026.10.24); same owner field as bhkWorld_104ac30.h, also confirmed in powerof3/CommonLibSSE@654e55f include/RE/A/ahkpWorld.h:18
 // hkpWorldRayCastOutput::Reset, bhkWorld::Unk_32: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the latter takes flags as in bhkWorld_104ac30.h
 // Adapted bodies: Guard104be80 follows WorldLock from bshavok/bhkWorld_104ac30.h (MIT), with the world accessors from bhkSerializable_1082510.h.

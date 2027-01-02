@@ -29,10 +29,12 @@ bool PageTable_1190ce0::MapRange(void* mem, std::uint64_t size)
         std::uint64_t i4 = 0;
         std::uint64_t endIndex4 = Heap_Lv4_TableSize - 1;
 
-        if (i5 == startIndex5)
+        if (i5 == startIndex5) {
             i4 = (address & kLv5Mask) >> Heap_Lv4_PageShift;
-        if (i5 == endIndex5)
+        }
+        if (i5 == endIndex5) {
             endIndex4 = ((address + size - 1) & kLv5Mask) >> Heap_Lv4_PageShift;
+        }
 
         const std::uint64_t startIndex4 = i4;
 
@@ -49,10 +51,12 @@ bool PageTable_1190ce0::MapRange(void* mem, std::uint64_t size)
             std::uint64_t i3 = 0;
             std::uint64_t endIndex3 = Heap_Lv3_TableSize - 1;
 
-            if (i4 == startIndex4)
+            if (i4 == startIndex4) {
                 i3 = (address & kLv4Mask) >> Heap_Lv3_PageShift;
-            if (i4 == endIndex4)
+            }
+            if (i4 == endIndex4) {
                 endIndex3 = ((address + size - 1) & kLv4Mask) >> Heap_Lv3_PageShift;
+            }
 
             const std::uint64_t startIndex3 = i3;
 
@@ -70,10 +74,12 @@ bool PageTable_1190ce0::MapRange(void* mem, std::uint64_t size)
                 std::uint64_t i2 = 0;
                 std::uint64_t endIndex2 = Heap_Lv2_TableSize - 1;
 
-                if (i3 == startIndex3)
+                if (i3 == startIndex3) {
                     i2 = (address & kLv3Mask) >> Heap_Lv2_PageShift;
-                if (i3 == endIndex3)
+                }
+                if (i3 == endIndex3) {
                     endIndex2 = ((address + size - 1) & kLv3Mask) >> Heap_Lv2_PageShift;
+                }
 
                 const std::uint64_t startIndex2 = i2;
 
