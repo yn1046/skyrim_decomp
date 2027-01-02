@@ -27,7 +27,8 @@ template <int IndexBits, int AgeBits>
 class BSUntypedPointerHandle
 {
 public:
-    // The community headers declare these members as well.
+    // A new handle names nothing and a copy names the same reference. Letting a handle go changes nothing; the community
+    // headers clear the value there, which leaves no trace in the units that use this one.
     BSUntypedPointerHandle() : value(0) {}
     BSUntypedPointerHandle(const BSUntypedPointerHandle& a_other) : value(a_other.value) {}
     ~BSUntypedPointerHandle() {}
