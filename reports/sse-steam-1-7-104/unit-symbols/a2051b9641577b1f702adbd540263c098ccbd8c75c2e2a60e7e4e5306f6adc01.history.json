@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a2051b9641577b1f702adbd540263c098ccbd8c75c2e2a60e7e4e5306f6adc01.json",
+  "versions": [
+    {
+      "sha256": "a2051b9641577b1f702adbd540263c098ccbd8c75c2e2a60e7e4e5306f6adc01",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function544ab0@EventVisitor544ab0@@QEAA?AW4ForEachResult@BSContainer@@AEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z",
+        "?EmptyString17eed0@@YAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?HashKeyce25f0@@YAXAEAIPEBX@Z",
+        "?HasValue@BSFixedString@@QEBAHXZ",
+        "?g_defaultFiles32045d8@@3V?$BSTArray@UID@BSResource@@VBSTArrayHeapAllocator@@@@A",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@III@Z",
+        "?Function544050@AnimationSets544050@@QEBAIAEBVBSFixedString@@IAEBUContext544050@@@Z",
+        "?Function544ec0@@YA_NPEBUSource544ec0@@PEAV?$BSTArray@UID@BSResource@@VBSScrapArrayAllocator@@@@@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

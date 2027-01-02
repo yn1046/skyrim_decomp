@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4c5100663e0aaabdcf6b4bad4cb80036cefca05518d47bd9cfb8a991301e26b.json",
+  "versions": [
+    {
+      "sha256": "f4c5100663e0aaabdcf6b4bad4cb80036cefca05518d47bd9cfb8a991301e26b",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?ScriptRectangleClone@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?CheckThisPtr_d0c840@GASFnCall@@QEBA_NW4ScriptObjectType@@@Z",
+        "?g_className_1a2d4e8@@3QBDB",
+        "?ThisPtrError_d0dd80@GASFnCall@@QEBAXPEBD0H@Z",
+        "??0RectangleObject_da9060@@QEAA@PEAVGASEnvironment@@@Z",
+        "?GetValues_da8f10@GASRectangleObject@@QEAAXPEAVGASStringContext@@PEAVGASValue@@@Z",
+        "?SetValues_da9970@GASRectangleObject@@QEAAXPEAVGASStringContext@@PEBVGASValue@@@Z",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}
